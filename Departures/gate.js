@@ -10309,6 +10309,1146 @@ let Gate_Info = `
   "display_gate": "E10"
  },
  {
+  "Flight": "AY6611",
+  "Dest": "KUL",
+  "AirlineCode": "AY",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "RJ3807",
+  "Dest": "DOH",
+  "AirlineCode": "RJ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0315",
+  "display_date": "2026-12-28",
+  "display_time": "0315",
+  "display_terminal": "1",
+  "display_gate": "C25"
+ },
+ {
+  "Flight": "SQ241",
+  "Dest": "SYD",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0705",
+  "display_date": "2026-12-28",
+  "display_time": "0705",
+  "display_terminal": "3",
+  "display_gate": "A1"
+ },
+ {
+  "Flight": "FY7328",
+  "Dest": "KUL",
+  "AirlineCode": "FY",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "AI8162",
+  "Dest": "HND",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0805",
+  "display_date": "2026-12-28",
+  "display_time": "0805",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "AI8218",
+  "Dest": "LAX",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0920",
+  "display_date": "2026-12-28",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "TR982",
+  "Dest": "HKG",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1600",
+  "display_date": "2026-12-28",
+  "display_time": "1600",
+  "display_terminal": "1",
+  "display_gate": "C1"
+ },
+ {
+  "Flight": "KL4092",
+  "Dest": "KUL",
+  "AirlineCode": "KL",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "TR248",
+  "Dest": "YIA",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0800",
+  "display_date": "2026-12-28",
+  "display_time": "0800",
+  "display_terminal": "1",
+  "display_gate": "C16"
+ },
+ {
+  "Flight": "QF5189",
+  "Dest": "KUL",
+  "AirlineCode": "QF",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "FJ5947",
+  "Dest": "LAX",
+  "AirlineCode": "FJ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0920",
+  "display_date": "2026-12-28",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "KE648",
+  "Dest": "ICN",
+  "AirlineCode": "KE",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1030",
+  "display_date": "2026-12-28",
+  "display_time": "1030",
+  "display_terminal": "4",
+  "display_gate": "G19"
+ },
+ {
+  "Flight": "NH6252",
+  "Dest": "LAX",
+  "AirlineCode": "NH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0920",
+  "display_date": "2026-12-28",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "QR5500",
+  "Dest": "KUL",
+  "AirlineCode": "QR",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "TR682",
+  "Dest": "KBV",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1055",
+  "display_date": "2026-12-28",
+  "display_time": "1055",
+  "display_terminal": "1",
+  "display_gate": "D30"
+ },
+ {
+  "Flight": "MM774",
+  "Dest": "KIX",
+  "AirlineCode": "MM",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0215",
+  "display_date": "2026-12-28",
+  "display_time": "0215",
+  "display_terminal": "2",
+  "display_gate": "F40"
+ },
+ {
+  "Flight": "JL712",
+  "Dest": "NRT",
+  "AirlineCode": "JL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "6E3815",
+  "Dest": "NRT",
+  "AirlineCode": "6E",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "AA8413",
+  "Dest": "NRT",
+  "AirlineCode": "AA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "GA9740",
+  "Dest": "DPS",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0645",
+  "display_date": "2026-12-28",
+  "display_time": "0645",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "PG4702",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0700",
+  "display_date": "2026-12-28",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "SQ8430",
+  "Dest": "CAN",
+  "AirlineCode": "SQ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0520",
+  "display_date": "2026-12-28",
+  "display_time": "0550",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "NZ3446",
+  "Dest": "BKK",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0700",
+  "display_date": "2026-12-28",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "AS7352",
+  "Dest": "NRT",
+  "AirlineCode": "AS",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "FJ5963",
+  "Dest": "HND",
+  "AirlineCode": "FJ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0805",
+  "display_date": "2026-12-28",
+  "display_time": "0805",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "CX710",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "0730",
+  "display_date": "2026-12-28",
+  "display_time": "0730",
+  "display_terminal": "4",
+  "display_gate": "G18"
+ },
+ {
+  "Flight": "NH6250",
+  "Dest": "HND",
+  "AirlineCode": "NH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0805",
+  "display_date": "2026-12-28",
+  "display_time": "0805",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "ID7152",
+  "Dest": "CGK",
+  "AirlineCode": "ID",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "2130",
+  "display_date": "2026-12-28",
+  "display_time": "2130",
+  "display_terminal": "4",
+  "display_gate": "G1"
+ },
+ {
+  "Flight": "AI8144",
+  "Dest": "DPS",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0820",
+  "display_date": "2026-12-28",
+  "display_time": "0820",
+  "display_terminal": "2",
+  "display_gate": "D41"
+ },
+ {
+  "Flight": "SQ892",
+  "Dest": "HKG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0955",
+  "display_date": "2026-12-28",
+  "display_time": "0955",
+  "display_terminal": "3",
+  "display_gate": "A10"
+ },
+ {
+  "Flight": "SQ446",
+  "Dest": "DAC",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2040",
+  "display_date": "2026-12-28",
+  "display_time": "2040",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "OD9114",
+  "Dest": "CGK",
+  "AirlineCode": "OD",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "2130",
+  "display_date": "2026-12-28",
+  "display_time": "2130",
+  "display_terminal": "4",
+  "display_gate": "G1"
+ },
+ {
+  "Flight": "HO1606",
+  "Dest": "PVG",
+  "AirlineCode": "HO",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "2325",
+  "display_date": "2026-12-28",
+  "display_time": "2325",
+  "display_terminal": "4",
+  "display_gate": "G9"
+ },
+ {
+  "Flight": "OM5502",
+  "Dest": "NRT",
+  "AirlineCode": "OM",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "QF4021",
+  "Dest": "NRT",
+  "AirlineCode": "QF",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "AY5915",
+  "Dest": "SYD",
+  "AirlineCode": "AY",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2005",
+  "display_date": "2026-12-28",
+  "display_time": "2005",
+  "display_terminal": "1",
+  "display_gate": "C26"
+ },
+ {
+  "Flight": "TR894",
+  "Dest": "NRT",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2330",
+  "display_date": "2026-12-28",
+  "display_time": "2330",
+  "display_terminal": "1",
+  "display_gate": "D36"
+ },
+ {
+  "Flight": "UL3354",
+  "Dest": "NRT",
+  "AirlineCode": "UL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "SQ281",
+  "Dest": "AKL",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0845",
+  "display_date": "2026-12-28",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "B5"
+ },
+ {
+  "Flight": "WS5933",
+  "Dest": "NRT",
+  "AirlineCode": "WS",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "NZ3490",
+  "Dest": "HKT",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0655",
+  "display_date": "2026-12-28",
+  "display_time": "0655",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "SQ7430",
+  "Dest": "CVG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1415",
+  "display_date": "2026-12-28",
+  "display_time": "1415",
+  "display_terminal": "3",
+  "display_gate": "A6F"
+ },
+ {
+  "Flight": "AC5841",
+  "Dest": "DAC",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2040",
+  "display_date": "2026-12-28",
+  "display_time": "2040",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "OD9113",
+  "Dest": "CGK",
+  "AirlineCode": "OD",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1615",
+  "display_date": "2026-12-28",
+  "display_time": "1630",
+  "display_terminal": "4",
+  "display_gate": "G7"
+ },
+ {
+  "Flight": "TR450",
+  "Dest": "KUL",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0900",
+  "display_date": "2026-12-28",
+  "display_time": "0900",
+  "display_terminal": "1",
+  "display_gate": "D30"
+ },
+ {
+  "Flight": "TR866",
+  "Dest": "NRT",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0055",
+  "display_date": "2026-12-28",
+  "display_time": "0145",
+  "display_terminal": "1",
+  "display_gate": "D32"
+ },
+ {
+  "Flight": "MU2578",
+  "Dest": "WUH",
+  "AirlineCode": "MU",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1530",
+  "display_date": "2026-12-28",
+  "display_time": "1530",
+  "display_terminal": "3",
+  "display_gate": "A9"
+ },
+ {
+  "Flight": "TR58",
+  "Dest": "MEL",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0145",
+  "display_date": "2026-12-28",
+  "display_time": "0145",
+  "display_terminal": "1",
+  "display_gate": "C15"
+ },
+ {
+  "Flight": "ID7146",
+  "Dest": "KNO",
+  "AirlineCode": "ID",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1400",
+  "display_date": "2026-12-28",
+  "display_time": "1400",
+  "display_terminal": "4",
+  "display_gate": ""
+ },
+ {
+  "Flight": "TG402",
+  "Dest": "BKK",
+  "AirlineCode": "TG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "E20"
+ },
+ {
+  "Flight": "QF8756",
+  "Dest": "MAA",
+  "AirlineCode": "QF",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0540",
+  "display_date": "2026-12-28",
+  "display_time": "0540",
+  "display_terminal": "2",
+  "display_gate": "F36"
+ },
+ {
+  "Flight": "IX629",
+  "Dest": "MAA",
+  "AirlineCode": "IX",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2100",
+  "display_date": "2026-12-28",
+  "display_time": "2100",
+  "display_terminal": "2",
+  "display_gate": "F37"
+ },
+ {
+  "Flight": "NH844",
+  "Dest": "HND",
+  "AirlineCode": "NH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2220",
+  "display_date": "2026-12-28",
+  "display_time": "2220",
+  "display_terminal": "2",
+  "display_gate": "F42"
+ },
+ {
+  "Flight": "OS8612",
+  "Dest": "BKK",
+  "AirlineCode": "OS",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "E20"
+ },
+ {
+  "Flight": "AC6227",
+  "Dest": "HND",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2220",
+  "display_date": "2026-12-28",
+  "display_time": "2220",
+  "display_terminal": "2",
+  "display_gate": "F42"
+ },
+ {
+  "Flight": "SQ5906",
+  "Dest": "HND",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2220",
+  "display_date": "2026-12-28",
+  "display_time": "2220",
+  "display_terminal": "2",
+  "display_gate": "F42"
+ },
+ {
+  "Flight": "PG4802",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "E20"
+ },
+ {
+  "Flight": "AF257",
+  "Dest": "CDG",
+  "AirlineCode": "AF",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2250",
+  "display_date": "2026-12-28",
+  "display_time": "2250",
+  "display_terminal": "1",
+  "display_gate": "C22"
+ },
+ {
+  "Flight": "CA5255",
+  "Dest": "CKG",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "SQ706",
+  "Dest": "BKK",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0700",
+  "display_date": "2026-12-28",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "AC5887",
+  "Dest": "BKK",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0700",
+  "display_date": "2026-12-28",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "LX9066",
+  "Dest": "BKK",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0700",
+  "display_date": "2026-12-28",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "SQ392",
+  "Dest": "IST",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0150",
+  "display_date": "2026-12-28",
+  "display_time": "0150",
+  "display_terminal": "3",
+  "display_gate": "B4"
+ },
+ {
+  "Flight": "CZ8118",
+  "Dest": "SZX",
+  "AirlineCode": "CZ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1315",
+  "display_date": "2026-12-28",
+  "display_time": "1315",
+  "display_terminal": "1",
+  "display_gate": "D40"
+ },
+ {
+  "Flight": "SQ306",
+  "Dest": "LHR",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0110",
+  "display_date": "2026-12-28",
+  "display_time": "0110",
+  "display_terminal": "3",
+  "display_gate": "C22"
+ },
+ {
+  "Flight": "OQ2096",
+  "Dest": "CKG",
+  "AirlineCode": "OQ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1435",
+  "display_date": "2026-12-28",
+  "display_time": "1435",
+  "display_terminal": "1",
+  "display_gate": "C20"
+ },
+ {
+  "Flight": "SQ846",
+  "Dest": "TFU",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0210",
+  "display_date": "2026-12-28",
+  "display_time": "0210",
+  "display_terminal": "3",
+  "display_gate": "A16"
+ },
+ {
+  "Flight": "BS308",
+  "Dest": "DAC",
+  "AirlineCode": "BS",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0530",
+  "display_date": "2026-12-28",
+  "display_time": "0530",
+  "display_terminal": "3",
+  "display_gate": "A9"
+ },
+ {
+  "Flight": "TR418",
+  "Dest": "BKI",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1630",
+  "display_date": "2026-12-28",
+  "display_time": "1630",
+  "display_terminal": "1",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "SQ806",
+  "Dest": "PEK",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1655",
+  "display_date": "2026-12-28",
+  "display_time": "1655",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "AK704",
+  "Dest": "KUL",
+  "AirlineCode": "AK",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1000",
+  "display_date": "2026-12-28",
+  "display_time": "1545",
+  "display_terminal": "4",
+  "display_gate": "G1"
+ },
+ {
+  "Flight": "LA5921",
+  "Dest": "MEL",
+  "AirlineCode": "LA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2340",
+  "display_date": "2026-12-28",
+  "display_time": "2340",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "PG4527",
+  "Dest": "MEL",
+  "AirlineCode": "PG",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2340",
+  "display_date": "2026-12-28",
+  "display_time": "2340",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "UL3374",
+  "Dest": "MEL",
+  "AirlineCode": "UL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2340",
+  "display_date": "2026-12-28",
+  "display_time": "2340",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "FX18",
+  "Dest": "MEM",
+  "AirlineCode": "FX",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1730",
+  "display_date": "2026-12-28",
+  "display_time": "1730",
+  "display_terminal": "1",
+  "display_gate": "A6F"
+ },
+ {
+  "Flight": "CA970",
+  "Dest": "PEK",
+  "AirlineCode": "CA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "1",
+  "display_gate": "D48"
+ },
+ {
+  "Flight": "SQ5870",
+  "Dest": "PEK",
+  "AirlineCode": "SQ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "1",
+  "display_gate": "D48"
+ },
+ {
+  "Flight": "LH9763",
+  "Dest": "JFK",
+  "AirlineCode": "LH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B4"
+ },
+ {
+  "Flight": "ET1334",
+  "Dest": "HAN",
+  "AirlineCode": "ET",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0905",
+  "display_date": "2026-12-28",
+  "display_time": "0905",
+  "display_terminal": "2",
+  "display_gate": "E8"
+ },
+ {
+  "Flight": "OD9112",
+  "Dest": "CGK",
+  "AirlineCode": "OD",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1445",
+  "display_date": "2026-12-28",
+  "display_time": "1445",
+  "display_terminal": "4",
+  "display_gate": "G13"
+ },
+ {
+  "Flight": "NZ3232",
+  "Dest": "PEN",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "SQ724",
+  "Dest": "HKT",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0655",
+  "display_date": "2026-12-28",
+  "display_time": "0655",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "LX9090",
+  "Dest": "HKT",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0655",
+  "display_date": "2026-12-28",
+  "display_time": "0655",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "SQ277",
+  "Dest": "ADL",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0805",
+  "display_date": "2026-12-28",
+  "display_time": "0835",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "SQ223",
+  "Dest": "PER",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0930",
+  "display_date": "2026-12-28",
+  "display_time": "0930",
+  "display_terminal": "3",
+  "display_gate": "A16"
+ },
+ {
+  "Flight": "AF5008",
+  "Dest": "HKT",
+  "AirlineCode": "AF",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1250",
+  "display_date": "2026-12-28",
+  "display_time": "1250",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
+  "Flight": "GA8950",
+  "Dest": "CGK",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0650",
+  "display_date": "2026-12-28",
+  "display_time": "0650",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "AI8254",
+  "Dest": "SGN",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0945",
+  "display_date": "2026-12-28",
+  "display_time": "0945",
+  "display_terminal": "2",
+  "display_gate": "F40"
+ },
+ {
+  "Flight": "MF866",
+  "Dest": "FOC",
+  "AirlineCode": "MF",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1530",
+  "display_date": "2026-12-28",
+  "display_time": "1530",
+  "display_terminal": "1",
+  "display_gate": "C24"
+ },
+ {
+  "Flight": "NZ3494",
+  "Dest": "HKT",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1250",
+  "display_date": "2026-12-28",
+  "display_time": "1250",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
+  "Flight": "GA9733",
+  "Dest": "FOC",
+  "AirlineCode": "GA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1530",
+  "display_date": "2026-12-28",
+  "display_time": "1530",
+  "display_terminal": "1",
+  "display_gate": "C24"
+ },
+ {
+  "Flight": "MU4904",
+  "Dest": "FOC",
+  "AirlineCode": "MU",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1530",
+  "display_date": "2026-12-28",
+  "display_time": "1530",
+  "display_terminal": "1",
+  "display_gate": "C24"
+ },
+ {
+  "Flight": "GN3M",
+  "Dest": "XSP",
+  "AirlineCode": "GN",
+  "DTerm": "0",
+  "Date": "2026-12-28",
+  "Time": "1300",
+  "display_date": "2026-12-29",
+  "display_time": "0800",
+  "display_terminal": "0",
+  "display_gate": ""
+ },
+ {
+  "Flight": "GA9192",
+  "Dest": "BLR",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0845",
+  "display_date": "2026-12-28",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "B8"
+ },
+ {
+  "Flight": "NZ3492",
+  "Dest": "HKT",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0815",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
   "Flight": "TR572",
   "Dest": "ILO",
   "AirlineCode": "TR",
@@ -10523,534 +11663,6 @@ let Gate_Info = `
   "display_time": "0900",
   "display_terminal": "3",
   "display_gate": "A2"
- },
- {
-  "Flight": "TR596",
-  "Dest": "SGN",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1540",
-  "display_date": "2026-12-28",
-  "display_time": "1540",
-  "display_terminal": "1",
-  "display_gate": "D32"
- },
- {
-  "Flight": "MH5854",
-  "Dest": "KUL",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0825",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F42"
- },
- {
-  "Flight": "TG404",
-  "Dest": "BKK",
-  "AirlineCode": "TG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1225",
-  "display_date": "2026-12-28",
-  "display_time": "1225",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "PG4804",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1225",
-  "display_date": "2026-12-28",
-  "display_time": "1225",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "LH9794",
-  "Dest": "SAI",
-  "AirlineCode": "LH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0840",
-  "display_date": "2026-12-28",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "E6"
- },
- {
-  "Flight": "TR564",
-  "Dest": "DVO",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1540",
-  "display_date": "2026-12-28",
-  "display_time": "1540",
-  "display_terminal": "1",
-  "display_gate": "D42"
- },
- {
-  "Flight": "AI8222",
-  "Dest": "PEN",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "SN7802",
-  "Dest": "BRU",
-  "AirlineCode": "SN",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B9"
- },
- {
-  "Flight": "SQ508",
-  "Dest": "BLR",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0845",
-  "display_date": "2026-12-28",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "B8"
- },
- {
-  "Flight": "AI8280",
-  "Dest": "BLR",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0845",
-  "display_date": "2026-12-28",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "B8"
- },
- {
-  "Flight": "TG414",
-  "Dest": "BKK",
-  "AirlineCode": "TG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1555",
-  "display_date": "2026-12-28",
-  "display_time": "1555",
-  "display_terminal": "2",
-  "display_gate": "F40"
- },
- {
-  "Flight": "VA5638",
-  "Dest": "BLR",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0845",
-  "display_date": "2026-12-28",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "B8"
- },
- {
-  "Flight": "PG4814",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1555",
-  "display_date": "2026-12-28",
-  "display_time": "1555",
-  "display_terminal": "2",
-  "display_gate": "F40"
- },
- {
-  "Flight": "VA5452",
-  "Dest": "PEN",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "MH5738",
-  "Dest": "PEN",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "LX9056",
-  "Dest": "PEN",
-  "AirlineCode": "LX",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "AC5906",
-  "Dest": "PEN",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "AA6836",
-  "Dest": "LHR",
-  "AirlineCode": "AA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2315",
-  "display_date": "2026-12-28",
-  "display_time": "2315",
-  "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
-  "Flight": "IB3501",
-  "Dest": "LHR",
-  "AirlineCode": "IB",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2315",
-  "display_date": "2026-12-28",
-  "display_time": "2315",
-  "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
-  "Flight": "VA5670",
-  "Dest": "ICN",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0830",
-  "display_date": "2026-12-28",
-  "display_time": "0830",
-  "display_terminal": "2",
-  "display_gate": "D42"
- },
- {
-  "Flight": "AC5879",
-  "Dest": "ICN",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0830",
-  "display_date": "2026-12-28",
-  "display_time": "0830",
-  "display_terminal": "2",
-  "display_gate": "D42"
- },
- {
-  "Flight": "CA5271",
-  "Dest": "KNO",
-  "AirlineCode": "CA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1900",
-  "display_date": "2026-12-28",
-  "display_time": "1900",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "SQ295",
-  "Dest": "CHC",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0900",
-  "display_date": "2026-12-28",
-  "display_time": "0900",
-  "display_terminal": "3",
-  "display_gate": "A1"
- },
- {
-  "Flight": "VA5694",
-  "Dest": "KNO",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1900",
-  "display_date": "2026-12-28",
-  "display_time": "1900",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "UA7677",
-  "Dest": "CGK",
-  "AirlineCode": "UA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0920",
-  "display_date": "2026-12-28",
-  "display_time": "0920",
-  "display_terminal": "2",
-  "display_gate": "F50"
- },
- {
-  "Flight": "MH5742",
-  "Dest": "PEN",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1305",
-  "display_date": "2026-12-28",
-  "display_time": "1305",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "QR5496",
-  "Dest": "KUL",
-  "AirlineCode": "QR",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1340",
-  "display_date": "2026-12-28",
-  "display_time": "1340",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "CA5265",
-  "Dest": "PVG",
-  "AirlineCode": "CA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0920",
-  "display_date": "2026-12-28",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "A4"
- },
- {
-  "Flight": "AY6611",
-  "Dest": "KUL",
-  "AirlineCode": "AY",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "TR682",
-  "Dest": "KBV",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1055",
-  "display_date": "2026-12-28",
-  "display_time": "1055",
-  "display_terminal": "1",
-  "display_gate": "D30"
- },
- {
-  "Flight": "MM774",
-  "Dest": "KIX",
-  "AirlineCode": "MM",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0215",
-  "display_date": "2026-12-28",
-  "display_time": "0215",
-  "display_terminal": "2",
-  "display_gate": "F40"
- },
- {
-  "Flight": "JL712",
-  "Dest": "NRT",
-  "AirlineCode": "JL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "SQ277",
-  "Dest": "ADL",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0805",
-  "display_date": "2026-12-28",
-  "display_time": "0835",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
-  "Flight": "SQ223",
-  "Dest": "PER",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0930",
-  "display_date": "2026-12-28",
-  "display_time": "0930",
-  "display_terminal": "3",
-  "display_gate": "A16"
- },
- {
-  "Flight": "AF5008",
-  "Dest": "HKT",
-  "AirlineCode": "AF",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1250",
-  "display_date": "2026-12-28",
-  "display_time": "1250",
-  "display_terminal": "2",
-  "display_gate": "E6"
- },
- {
-  "Flight": "GA8950",
-  "Dest": "CGK",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0650",
-  "display_date": "2026-12-28",
-  "display_time": "0650",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "AI8254",
-  "Dest": "SGN",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0945",
-  "display_date": "2026-12-28",
-  "display_time": "0945",
-  "display_terminal": "2",
-  "display_gate": "F40"
- },
- {
-  "Flight": "MF866",
-  "Dest": "FOC",
-  "AirlineCode": "MF",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1530",
-  "display_date": "2026-12-28",
-  "display_time": "1530",
-  "display_terminal": "1",
-  "display_gate": "C24"
- },
- {
-  "Flight": "NZ3494",
-  "Dest": "HKT",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1250",
-  "display_date": "2026-12-28",
-  "display_time": "1250",
-  "display_terminal": "2",
-  "display_gate": "E6"
- },
- {
-  "Flight": "GA9733",
-  "Dest": "FOC",
-  "AirlineCode": "GA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1530",
-  "display_date": "2026-12-28",
-  "display_time": "1530",
-  "display_terminal": "1",
-  "display_gate": "C24"
- },
- {
-  "Flight": "MU4904",
-  "Dest": "FOC",
-  "AirlineCode": "MU",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1530",
-  "display_date": "2026-12-28",
-  "display_time": "1530",
-  "display_terminal": "1",
-  "display_gate": "C24"
- },
- {
-  "Flight": "GN3M",
-  "Dest": "XSP",
-  "AirlineCode": "GN",
-  "DTerm": "0",
-  "Date": "2026-12-28",
-  "Time": "1300",
-  "display_date": "2026-12-29",
-  "display_time": "0800",
-  "display_terminal": "0",
-  "display_gate": ""
- },
- {
-  "Flight": "GA9192",
-  "Dest": "BLR",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0845",
-  "display_date": "2026-12-28",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "B8"
- },
- {
-  "Flight": "NZ3492",
-  "Dest": "HKT",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "F52"
  },
  {
   "Flight": "GA8970",
@@ -11341,6 +11953,90 @@ let Gate_Info = `
   "display_gate": "A20"
  },
  {
+  "Flight": "TR596",
+  "Dest": "SGN",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1540",
+  "display_date": "2026-12-28",
+  "display_time": "1540",
+  "display_terminal": "1",
+  "display_gate": "D32"
+ },
+ {
+  "Flight": "MH5854",
+  "Dest": "KUL",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0825",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "F42"
+ },
+ {
+  "Flight": "TG404",
+  "Dest": "BKK",
+  "AirlineCode": "TG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1225",
+  "display_date": "2026-12-28",
+  "display_time": "1225",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "PG4804",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1225",
+  "display_date": "2026-12-28",
+  "display_time": "1225",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "LH9794",
+  "Dest": "SAI",
+  "AirlineCode": "LH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0840",
+  "display_date": "2026-12-28",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
+  "Flight": "TR564",
+  "Dest": "DVO",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1540",
+  "display_date": "2026-12-28",
+  "display_time": "1540",
+  "display_terminal": "1",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "AI8222",
+  "Dest": "PEN",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
   "Flight": "BA12",
   "Dest": "LHR",
   "AirlineCode": "BA",
@@ -11425,40 +12121,520 @@ let Gate_Info = `
   "display_gate": "G5"
  },
  {
-  "Flight": "RJ3807",
-  "Dest": "DOH",
-  "AirlineCode": "RJ",
-  "DTerm": "1",
+  "Flight": "A31201",
+  "Dest": "JFK",
+  "AirlineCode": "A3",
+  "DTerm": "3",
   "Date": "2026-12-28",
-  "Time": "0315",
+  "Time": "2355",
   "display_date": "2026-12-28",
-  "display_time": "0315",
-  "display_terminal": "1",
-  "display_gate": "C25"
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B4"
  },
  {
-  "Flight": "SQ241",
-  "Dest": "SYD",
+  "Flight": "TR238",
+  "Dest": "DPS",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1225",
+  "display_date": "2026-12-28",
+  "display_time": "1225",
+  "display_terminal": "1",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "GA8958",
+  "Dest": "CGK",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1230",
+  "display_date": "2026-12-28",
+  "display_time": "1230",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "SQ620",
+  "Dest": "KIX",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0825",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E28"
+ },
+ {
+  "Flight": "AI8178",
+  "Dest": "KIX",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0825",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E28"
+ },
+ {
+  "Flight": "FJ5965",
+  "Dest": "KIX",
+  "AirlineCode": "FJ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0825",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E28"
+ },
+ {
+  "Flight": "NH6266",
+  "Dest": "KIX",
+  "AirlineCode": "NH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0825",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E28"
+ },
+ {
+  "Flight": "AC5888",
+  "Dest": "HKG",
+  "AirlineCode": "AC",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0955",
+  "display_date": "2026-12-28",
+  "display_time": "0955",
+  "display_terminal": "3",
+  "display_gate": "A10"
+ },
+ {
+  "Flight": "SQ818",
+  "Dest": "CKG",
   "AirlineCode": "SQ",
   "DTerm": "3",
   "Date": "2026-12-28",
-  "Time": "0705",
+  "Time": "0815",
   "display_date": "2026-12-28",
-  "display_time": "0705",
+  "display_time": "0815",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "SQ762",
+  "Dest": "RGN",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0725",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "NH6296",
+  "Dest": "RGN",
+  "AirlineCode": "NH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0725",
+  "display_date": "2026-12-28",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "SQ876",
+  "Dest": "TPE",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0820",
+  "display_date": "2026-12-28",
+  "display_time": "0820",
+  "display_terminal": "3",
+  "display_gate": "C24"
+ },
+ {
+  "Flight": "CA5284",
+  "Dest": "PEK",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0845",
+  "display_date": "2026-12-28",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A12"
+ },
+ {
+  "Flight": "SQ958",
+  "Dest": "CGK",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1230",
+  "display_date": "2026-12-28",
+  "display_time": "1230",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "AI8128",
+  "Dest": "CGK",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1230",
+  "display_date": "2026-12-28",
+  "display_time": "1230",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "SQ304",
+  "Dest": "BRU",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B9"
+ },
+ {
+  "Flight": "UA7678",
+  "Dest": "CGK",
+  "AirlineCode": "UA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1230",
+  "display_date": "2026-12-28",
+  "display_time": "1230",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "AC5895",
+  "Dest": "BRU",
+  "AirlineCode": "AC",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B9"
+ },
+ {
+  "Flight": "LX9215",
+  "Dest": "BRU",
+  "AirlineCode": "LX",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B9"
+ },
+ {
+  "Flight": "MH5821",
+  "Dest": "BRU",
+  "AirlineCode": "MH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B9"
+ },
+ {
+  "Flight": "VA5826",
+  "Dest": "CGK",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1230",
+  "display_date": "2026-12-28",
+  "display_time": "1230",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "SQ132",
+  "Dest": "PEN",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "SN7802",
+  "Dest": "BRU",
+  "AirlineCode": "SN",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "B9"
+ },
+ {
+  "Flight": "SQ508",
+  "Dest": "BLR",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0845",
+  "display_date": "2026-12-28",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "B8"
+ },
+ {
+  "Flight": "AI8280",
+  "Dest": "BLR",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0845",
+  "display_date": "2026-12-28",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "B8"
+ },
+ {
+  "Flight": "TG414",
+  "Dest": "BKK",
+  "AirlineCode": "TG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1555",
+  "display_date": "2026-12-28",
+  "display_time": "1555",
+  "display_terminal": "2",
+  "display_gate": "F40"
+ },
+ {
+  "Flight": "VA5638",
+  "Dest": "BLR",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0845",
+  "display_date": "2026-12-28",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "B8"
+ },
+ {
+  "Flight": "PG4814",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1555",
+  "display_date": "2026-12-28",
+  "display_time": "1555",
+  "display_terminal": "2",
+  "display_gate": "F40"
+ },
+ {
+  "Flight": "VA5452",
+  "Dest": "PEN",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "MH5738",
+  "Dest": "PEN",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "LX9056",
+  "Dest": "PEN",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "AC5906",
+  "Dest": "PEN",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0745",
+  "display_date": "2026-12-28",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "AA6836",
+  "Dest": "LHR",
+  "AirlineCode": "AA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2315",
+  "display_date": "2026-12-28",
+  "display_time": "2315",
+  "display_terminal": "1",
+  "display_gate": "C26"
+ },
+ {
+  "Flight": "IB3501",
+  "Dest": "LHR",
+  "AirlineCode": "IB",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2315",
+  "display_date": "2026-12-28",
+  "display_time": "2315",
+  "display_terminal": "1",
+  "display_gate": "C26"
+ },
+ {
+  "Flight": "VA5670",
+  "Dest": "ICN",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0830",
+  "display_date": "2026-12-28",
+  "display_time": "0830",
+  "display_terminal": "2",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "AC5879",
+  "Dest": "ICN",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0830",
+  "display_date": "2026-12-28",
+  "display_time": "0830",
+  "display_terminal": "2",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "CA5271",
+  "Dest": "KNO",
+  "AirlineCode": "CA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1900",
+  "display_date": "2026-12-28",
+  "display_time": "1900",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "SQ295",
+  "Dest": "CHC",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0900",
+  "display_date": "2026-12-28",
+  "display_time": "0900",
   "display_terminal": "3",
   "display_gate": "A1"
  },
  {
-  "Flight": "FY7328",
-  "Dest": "KUL",
-  "AirlineCode": "FY",
+  "Flight": "VA5694",
+  "Dest": "KNO",
+  "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "2120",
+  "Time": "1900",
   "display_date": "2026-12-28",
-  "display_time": "2120",
+  "display_time": "1900",
   "display_terminal": "2",
-  "display_gate": "E10"
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "UA7677",
+  "Dest": "CGK",
+  "AirlineCode": "UA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0920",
+  "display_date": "2026-12-28",
+  "display_time": "0920",
+  "display_terminal": "2",
+  "display_gate": "F50"
+ },
+ {
+  "Flight": "MH5742",
+  "Dest": "PEN",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1305",
+  "display_date": "2026-12-28",
+  "display_time": "1305",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "QR5496",
+  "Dest": "KUL",
+  "AirlineCode": "QR",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1340",
+  "display_date": "2026-12-28",
+  "display_time": "1340",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "CA5265",
+  "Dest": "PVG",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0920",
+  "display_date": "2026-12-28",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "A4"
  },
  {
   "Flight": "VA5782",
@@ -12025,858 +13201,6 @@ let Gate_Info = `
   "display_gate": "F60"
  },
  {
-  "Flight": "AI8162",
-  "Dest": "HND",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0805",
-  "display_date": "2026-12-28",
-  "display_time": "0805",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "AI8218",
-  "Dest": "LAX",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0920",
-  "display_date": "2026-12-28",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "TR982",
-  "Dest": "HKG",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1600",
-  "display_date": "2026-12-28",
-  "display_time": "1600",
-  "display_terminal": "1",
-  "display_gate": "C1"
- },
- {
-  "Flight": "KL4092",
-  "Dest": "KUL",
-  "AirlineCode": "KL",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "TR248",
-  "Dest": "YIA",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0800",
-  "display_date": "2026-12-28",
-  "display_time": "0800",
-  "display_terminal": "1",
-  "display_gate": "C16"
- },
- {
-  "Flight": "QF5189",
-  "Dest": "KUL",
-  "AirlineCode": "QF",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "FJ5947",
-  "Dest": "LAX",
-  "AirlineCode": "FJ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0920",
-  "display_date": "2026-12-28",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "KE648",
-  "Dest": "ICN",
-  "AirlineCode": "KE",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "1030",
-  "display_date": "2026-12-28",
-  "display_time": "1030",
-  "display_terminal": "4",
-  "display_gate": "G19"
- },
- {
-  "Flight": "NH6252",
-  "Dest": "LAX",
-  "AirlineCode": "NH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0920",
-  "display_date": "2026-12-28",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "QR5500",
-  "Dest": "KUL",
-  "AirlineCode": "QR",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "6E3815",
-  "Dest": "NRT",
-  "AirlineCode": "6E",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "AA8413",
-  "Dest": "NRT",
-  "AirlineCode": "AA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "GA9740",
-  "Dest": "DPS",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0645",
-  "display_date": "2026-12-28",
-  "display_time": "0645",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "PG4702",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0700",
-  "display_date": "2026-12-28",
-  "display_time": "0700",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "SQ8430",
-  "Dest": "CAN",
-  "AirlineCode": "SQ",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0520",
-  "display_date": "2026-12-28",
-  "display_time": "0550",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "NZ3446",
-  "Dest": "BKK",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0700",
-  "display_date": "2026-12-28",
-  "display_time": "0700",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "AS7352",
-  "Dest": "NRT",
-  "AirlineCode": "AS",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "FJ5963",
-  "Dest": "HND",
-  "AirlineCode": "FJ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0805",
-  "display_date": "2026-12-28",
-  "display_time": "0805",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "CX710",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "0730",
-  "display_date": "2026-12-28",
-  "display_time": "0730",
-  "display_terminal": "4",
-  "display_gate": "G18"
- },
- {
-  "Flight": "NH6250",
-  "Dest": "HND",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0805",
-  "display_date": "2026-12-28",
-  "display_time": "0805",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "ID7152",
-  "Dest": "CGK",
-  "AirlineCode": "ID",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "2130",
-  "display_date": "2026-12-28",
-  "display_time": "2130",
-  "display_terminal": "4",
-  "display_gate": "G1"
- },
- {
-  "Flight": "AI8144",
-  "Dest": "DPS",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0820",
-  "display_date": "2026-12-28",
-  "display_time": "0820",
-  "display_terminal": "2",
-  "display_gate": "D41"
- },
- {
-  "Flight": "SQ892",
-  "Dest": "HKG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0955",
-  "display_date": "2026-12-28",
-  "display_time": "0955",
-  "display_terminal": "3",
-  "display_gate": "A10"
- },
- {
-  "Flight": "SQ446",
-  "Dest": "DAC",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2040",
-  "display_date": "2026-12-28",
-  "display_time": "2040",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "OD9114",
-  "Dest": "CGK",
-  "AirlineCode": "OD",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "2130",
-  "display_date": "2026-12-28",
-  "display_time": "2130",
-  "display_terminal": "4",
-  "display_gate": "G1"
- },
- {
-  "Flight": "A31201",
-  "Dest": "JFK",
-  "AirlineCode": "A3",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B4"
- },
- {
-  "Flight": "TR238",
-  "Dest": "DPS",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1225",
-  "display_date": "2026-12-28",
-  "display_time": "1225",
-  "display_terminal": "1",
-  "display_gate": "D42"
- },
- {
-  "Flight": "GA8958",
-  "Dest": "CGK",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1230",
-  "display_date": "2026-12-28",
-  "display_time": "1230",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "SQ620",
-  "Dest": "KIX",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0825",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "AI8178",
-  "Dest": "KIX",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0825",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "FJ5965",
-  "Dest": "KIX",
-  "AirlineCode": "FJ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0825",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "NH6266",
-  "Dest": "KIX",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0825",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "AC5888",
-  "Dest": "HKG",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0955",
-  "display_date": "2026-12-28",
-  "display_time": "0955",
-  "display_terminal": "3",
-  "display_gate": "A10"
- },
- {
-  "Flight": "SQ818",
-  "Dest": "CKG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "SQ762",
-  "Dest": "RGN",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0725",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
-  "Flight": "NH6296",
-  "Dest": "RGN",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0725",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
-  "Flight": "SQ876",
-  "Dest": "TPE",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0820",
-  "display_date": "2026-12-28",
-  "display_time": "0820",
-  "display_terminal": "3",
-  "display_gate": "C24"
- },
- {
-  "Flight": "CA5284",
-  "Dest": "PEK",
-  "AirlineCode": "CA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0845",
-  "display_date": "2026-12-28",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A12"
- },
- {
-  "Flight": "SQ958",
-  "Dest": "CGK",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1230",
-  "display_date": "2026-12-28",
-  "display_time": "1230",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "AI8128",
-  "Dest": "CGK",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1230",
-  "display_date": "2026-12-28",
-  "display_time": "1230",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "SQ304",
-  "Dest": "BRU",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B9"
- },
- {
-  "Flight": "UA7678",
-  "Dest": "CGK",
-  "AirlineCode": "UA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1230",
-  "display_date": "2026-12-28",
-  "display_time": "1230",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "AC5895",
-  "Dest": "BRU",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B9"
- },
- {
-  "Flight": "LX9215",
-  "Dest": "BRU",
-  "AirlineCode": "LX",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B9"
- },
- {
-  "Flight": "MH5821",
-  "Dest": "BRU",
-  "AirlineCode": "MH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B9"
- },
- {
-  "Flight": "VA5826",
-  "Dest": "CGK",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1230",
-  "display_date": "2026-12-28",
-  "display_time": "1230",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "SQ132",
-  "Dest": "PEN",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "AK716",
-  "Dest": "KUL",
-  "AirlineCode": "AK",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "1835",
-  "display_date": "2026-12-28",
-  "display_time": "1835",
-  "display_terminal": "4",
-  "display_gate": "G2"
- },
- {
-  "Flight": "VA5698",
-  "Dest": "SUB",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1640",
-  "display_date": "2026-12-28",
-  "display_time": "1640",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
-  "Flight": "NZ3328",
-  "Dest": "MUC",
-  "AirlineCode": "NZ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0025",
-  "display_date": "2026-12-28",
-  "display_time": "0025",
-  "display_terminal": "3",
-  "display_gate": "A3"
- },
- {
-  "Flight": "OU5813",
-  "Dest": "MUC",
-  "AirlineCode": "OU",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0025",
-  "display_date": "2026-12-28",
-  "display_time": "0025",
-  "display_terminal": "3",
-  "display_gate": "A3"
- },
- {
-  "Flight": "VA5736",
-  "Dest": "HKT",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1610",
-  "display_date": "2026-12-28",
-  "display_time": "1610",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "GA9906",
-  "Dest": "SUB",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1640",
-  "display_date": "2026-12-28",
-  "display_time": "1640",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
-  "Flight": "6E1458",
-  "Dest": "BLR",
-  "AirlineCode": "6E",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1930",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "CA826",
-  "Dest": "PVG",
-  "AirlineCode": "CA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1750",
-  "display_date": "2026-12-28",
-  "display_time": "1750",
-  "display_terminal": "1",
-  "display_gate": "D41"
- },
- {
-  "Flight": "SQ504",
-  "Dest": "AMD",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1840",
-  "display_date": "2026-12-28",
-  "display_time": "1840",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "QF5985",
-  "Dest": "BLR",
-  "AirlineCode": "QF",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1930",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "AI8290",
-  "Dest": "AMD",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1840",
-  "display_date": "2026-12-28",
-  "display_time": "1840",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "PG968",
-  "Dest": "USM",
-  "AirlineCode": "PG",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1720",
-  "display_date": "2026-12-28",
-  "display_time": "1720",
-  "display_terminal": "1",
-  "display_gate": "C16"
- },
- {
-  "Flight": "GA9920",
-  "Dest": "AMD",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1840",
-  "display_date": "2026-12-28",
-  "display_time": "1840",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "NH6292",
-  "Dest": "AMD",
-  "AirlineCode": "NH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1840",
-  "display_date": "2026-12-28",
-  "display_time": "1840",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "VA5634",
-  "Dest": "AMD",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1840",
-  "display_date": "2026-12-28",
-  "display_time": "1840",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "TK7613",
-  "Dest": "USM",
-  "AirlineCode": "TK",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1720",
-  "display_date": "2026-12-28",
-  "display_time": "1720",
-  "display_terminal": "1",
-  "display_gate": "C16"
- },
- {
-  "Flight": "WY6992",
-  "Dest": "USM",
-  "AirlineCode": "WY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1720",
-  "display_date": "2026-12-28",
-  "display_time": "1720",
-  "display_terminal": "1",
-  "display_gate": "C16"
- },
- {
-  "Flight": "CX636",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "2020",
-  "display_date": "2026-12-28",
-  "display_time": "2020",
-  "display_terminal": "4",
-  "display_gate": "G18"
- },
- {
-  "Flight": "ET1323",
-  "Dest": "HKG",
-  "AirlineCode": "ET",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1855",
-  "display_date": "2026-12-28",
-  "display_time": "1855",
-  "display_terminal": "3",
-  "display_gate": "A16"
- },
- {
-  "Flight": "6E1028",
-  "Dest": "HYD",
-  "AirlineCode": "6E",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1855",
-  "display_date": "2026-12-28",
-  "display_time": "1855",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "PG4712",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1835",
-  "display_date": "2026-12-28",
-  "display_time": "1835",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "AK714",
-  "Dest": "KUL",
-  "AirlineCode": "AK",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "1625",
-  "display_date": "2026-12-28",
-  "display_time": "1625",
-  "display_terminal": "4",
-  "display_gate": "G17"
- },
- {
-  "Flight": "SQ312",
-  "Dest": "LGW",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "OS8072",
-  "Dest": "BKK",
-  "AirlineCode": "OS",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1835",
-  "display_date": "2026-12-28",
-  "display_time": "1835",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
   "Flight": "SQ4283",
   "Dest": "AKL",
   "AirlineCode": "SQ",
@@ -13415,210 +13739,6 @@ let Gate_Info = `
   "display_time": "1545",
   "display_terminal": "3",
   "display_gate": "B6"
- },
- {
-  "Flight": "HO1606",
-  "Dest": "PVG",
-  "AirlineCode": "HO",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "2325",
-  "display_date": "2026-12-28",
-  "display_time": "2325",
-  "display_terminal": "4",
-  "display_gate": "G9"
- },
- {
-  "Flight": "OM5502",
-  "Dest": "NRT",
-  "AirlineCode": "OM",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "QF4021",
-  "Dest": "NRT",
-  "AirlineCode": "QF",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "AY5915",
-  "Dest": "SYD",
-  "AirlineCode": "AY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2005",
-  "display_date": "2026-12-28",
-  "display_time": "2005",
-  "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
-  "Flight": "TR894",
-  "Dest": "NRT",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2330",
-  "display_date": "2026-12-28",
-  "display_time": "2330",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
-  "Flight": "UL3354",
-  "Dest": "NRT",
-  "AirlineCode": "UL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "SQ281",
-  "Dest": "AKL",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0845",
-  "display_date": "2026-12-28",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "B5"
- },
- {
-  "Flight": "WS5933",
-  "Dest": "NRT",
-  "AirlineCode": "WS",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "NZ3490",
-  "Dest": "HKT",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0655",
-  "display_date": "2026-12-28",
-  "display_time": "0655",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "SQ7430",
-  "Dest": "CVG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1415",
-  "display_date": "2026-12-28",
-  "display_time": "1415",
-  "display_terminal": "3",
-  "display_gate": "A6F"
- },
- {
-  "Flight": "AC5841",
-  "Dest": "DAC",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2040",
-  "display_date": "2026-12-28",
-  "display_time": "2040",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "OD9113",
-  "Dest": "CGK",
-  "AirlineCode": "OD",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "1615",
-  "display_date": "2026-12-28",
-  "display_time": "1630",
-  "display_terminal": "4",
-  "display_gate": "G7"
- },
- {
-  "Flight": "TR450",
-  "Dest": "KUL",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0900",
-  "display_date": "2026-12-28",
-  "display_time": "0900",
-  "display_terminal": "1",
-  "display_gate": "D30"
- },
- {
-  "Flight": "TR866",
-  "Dest": "NRT",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0055",
-  "display_date": "2026-12-28",
-  "display_time": "0145",
-  "display_terminal": "1",
-  "display_gate": "D32"
- },
- {
-  "Flight": "MU2578",
-  "Dest": "WUH",
-  "AirlineCode": "MU",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1530",
-  "display_date": "2026-12-28",
-  "display_time": "1530",
-  "display_terminal": "3",
-  "display_gate": "A9"
- },
- {
-  "Flight": "TR58",
-  "Dest": "MEL",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0145",
-  "display_date": "2026-12-28",
-  "display_time": "0145",
-  "display_terminal": "1",
-  "display_gate": "C15"
- },
- {
-  "Flight": "ID7146",
-  "Dest": "KNO",
-  "AirlineCode": "ID",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "1400",
-  "display_date": "2026-12-28",
-  "display_time": "1400",
-  "display_terminal": "4",
-  "display_gate": ""
  },
  {
   "Flight": "SQ5804",
@@ -14173,748 +14293,244 @@ let Gate_Info = `
   "display_gate": "C19"
  },
  {
-  "Flight": "NZ3312",
-  "Dest": "LGW",
+  "Flight": "AK716",
+  "Dest": "KUL",
+  "AirlineCode": "AK",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "4",
+  "display_gate": "G2"
+ },
+ {
+  "Flight": "VA5698",
+  "Dest": "SUB",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1640",
+  "display_date": "2026-12-28",
+  "display_time": "1640",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "NZ3328",
+  "Dest": "MUC",
   "AirlineCode": "NZ",
   "DTerm": "3",
   "Date": "2026-12-28",
-  "Time": "2355",
+  "Time": "0025",
   "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "TP8424",
-  "Dest": "LGW",
-  "AirlineCode": "TP",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "VA5766",
-  "Dest": "SZX",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "AC5883",
-  "Dest": "NRT",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
-  "Flight": "AI8220",
-  "Dest": "NRT",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
-  "Flight": "PR3856",
-  "Dest": "MNL",
-  "AirlineCode": "PR",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1910",
-  "display_date": "2026-12-28",
-  "display_time": "1910",
-  "display_terminal": "2",
-  "display_gate": "F54"
- },
- {
-  "Flight": "AI8276",
-  "Dest": "BLR",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
+  "display_time": "0025",
   "display_terminal": "3",
   "display_gate": "A3"
  },
  {
-  "Flight": "QF36",
-  "Dest": "MEL",
-  "AirlineCode": "QF",
-  "DTerm": "1",
+  "Flight": "OU5813",
+  "Dest": "MUC",
+  "AirlineCode": "OU",
+  "DTerm": "3",
   "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "6E4604",
-  "Dest": "MEL",
-  "AirlineCode": "6E",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "AY5013",
-  "Dest": "MEL",
-  "AirlineCode": "AY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "BA7464",
-  "Dest": "MEL",
-  "AirlineCode": "BA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "MH5844",
-  "Dest": "KUL",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1830",
+  "Time": "0025",
   "display_date": "2026-12-28",
-  "display_time": "1850",
-  "display_terminal": "2",
-  "display_gate": "F58"
+  "display_time": "0025",
+  "display_terminal": "3",
+  "display_gate": "A3"
  },
  {
-  "Flight": "EK5036",
-  "Dest": "MEL",
-  "AirlineCode": "EK",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "AF5018",
-  "Dest": "KUL",
-  "AirlineCode": "AF",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1830",
-  "display_date": "2026-12-28",
-  "display_time": "1850",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
-  "Flight": "KL4886",
-  "Dest": "MEL",
-  "AirlineCode": "KL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "PG4541",
-  "Dest": "MEL",
-  "AirlineCode": "PG",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "UL3378",
-  "Dest": "MEL",
-  "AirlineCode": "UL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "NH6270",
-  "Dest": "FUK",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0120",
-  "display_date": "2026-12-28",
-  "display_time": "0120",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "AI8216",
-  "Dest": "NGO",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0120",
-  "display_date": "2026-12-28",
-  "display_time": "0120",
-  "display_terminal": "2",
-  "display_gate": "E26"
- },
- {
-  "Flight": "SQ720",
-  "Dest": "BKK",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1835",
-  "display_date": "2026-12-28",
-  "display_time": "1835",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "VA5726",
-  "Dest": "BKK",
+  "Flight": "VA5736",
+  "Dest": "HKT",
   "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "1835",
+  "Time": "1610",
   "display_date": "2026-12-28",
-  "display_time": "1835",
+  "display_time": "1610",
   "display_terminal": "2",
-  "display_gate": "F41"
+  "display_gate": "E10"
  },
  {
-  "Flight": "ET1307",
-  "Dest": "BKK",
-  "AirlineCode": "ET",
+  "Flight": "GA9906",
+  "Dest": "SUB",
+  "AirlineCode": "GA",
   "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "1835",
+  "Time": "1640",
   "display_date": "2026-12-28",
-  "display_time": "1835",
+  "display_time": "1640",
   "display_terminal": "2",
-  "display_gate": "F41"
+  "display_gate": "E22"
  },
  {
-  "Flight": "NZ3454",
-  "Dest": "BKK",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1835",
-  "display_date": "2026-12-28",
-  "display_time": "1835",
-  "display_terminal": "2",
-  "display_gate": "F41"
- },
- {
-  "Flight": "NZ3424",
-  "Dest": "PEN",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1905",
-  "display_date": "2026-12-28",
-  "display_time": "1905",
-  "display_terminal": "2",
-  "display_gate": "F37"
- },
- {
-  "Flight": "SQ255",
-  "Dest": "BNE",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0055",
-  "display_date": "2026-12-28",
-  "display_time": "0055",
-  "display_terminal": "3",
-  "display_gate": "B1"
- },
- {
-  "Flight": "SQ856",
-  "Dest": "SZX",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "ZH3565",
-  "Dest": "SZX",
-  "AirlineCode": "ZH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "SQ247",
-  "Dest": "MEL",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1925",
-  "display_date": "2026-12-28",
-  "display_time": "1925",
-  "display_terminal": "3",
-  "display_gate": "B1"
- },
- {
-  "Flight": "KU6843",
-  "Dest": "AUH",
-  "AirlineCode": "KU",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1925",
-  "display_date": "2026-12-28",
-  "display_time": "1925",
-  "display_terminal": "2",
-  "display_gate": "E11"
- },
- {
-  "Flight": "QF8353",
-  "Dest": "DXB",
-  "AirlineCode": "QF",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0030",
-  "display_date": "2026-12-28",
-  "display_time": "0030",
-  "display_terminal": "1",
-  "display_gate": "C25"
- },
- {
-  "Flight": "6E1204",
-  "Dest": "DEL",
+  "Flight": "6E1458",
+  "Dest": "BLR",
   "AirlineCode": "6E",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1930",
+  "display_date": "2026-12-28",
+  "display_time": "1930",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "AI2108",
+  "Dest": "BOM",
+  "AirlineCode": "AI",
   "DTerm": "2",
   "Date": "2026-12-28",
   "Time": "1940",
   "display_date": "2026-12-28",
   "display_time": "1940",
   "display_terminal": "2",
-  "display_gate": "E24"
+  "display_gate": "F35"
  },
  {
-  "Flight": "A31207",
-  "Dest": "MUC",
-  "AirlineCode": "A3",
-  "DTerm": "3",
+  "Flight": "ET1344",
+  "Dest": "NRT",
+  "AirlineCode": "ET",
+  "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "0025",
+  "Time": "2355",
   "display_date": "2026-12-28",
-  "display_time": "0025",
-  "display_terminal": "3",
-  "display_gate": "A3"
+  "display_time": "2355",
+  "display_terminal": "2",
+  "display_gate": "F59"
  },
  {
-  "Flight": "AI8306",
-  "Dest": "HYD",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
-  "Flight": "VA5652",
-  "Dest": "HYD",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
-  "Flight": "NZ3252",
-  "Dest": "HYD",
-  "AirlineCode": "NZ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
-  "Flight": "FJ5985",
-  "Dest": "HEL",
+  "Flight": "FJ5923",
+  "Dest": "NRT",
   "AirlineCode": "FJ",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2205",
-  "display_date": "2026-12-28",
-  "display_time": "2205",
-  "display_terminal": "1",
-  "display_gate": "D41"
- },
- {
-  "Flight": "MH5806",
-  "Dest": "ZRH",
-  "AirlineCode": "MH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0130",
-  "display_date": "2026-12-28",
-  "display_time": "0130",
-  "display_terminal": "3",
-  "display_gate": "A11"
- },
- {
-  "Flight": "TR838",
-  "Dest": "CJU",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0025",
-  "display_date": "2026-12-28",
-  "display_time": "0025",
-  "display_terminal": "1",
-  "display_gate": "D42"
- },
- {
-  "Flight": "IX657",
-  "Dest": "TRZ",
-  "AirlineCode": "IX",
   "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "0025",
+  "Time": "2355",
   "display_date": "2026-12-28",
-  "display_time": "0025",
+  "display_time": "2355",
   "display_terminal": "2",
-  "display_gate": "F37"
+  "display_gate": "F59"
  },
  {
-  "Flight": "SQ352",
-  "Dest": "CPH",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0025",
-  "display_date": "2026-12-28",
-  "display_time": "0025",
-  "display_terminal": "3",
-  "display_gate": "A5"
- },
- {
-  "Flight": "B66533",
-  "Dest": "DOH",
-  "AirlineCode": "B6",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2015",
-  "display_date": "2026-12-28",
-  "display_time": "2015",
-  "display_terminal": "1",
-  "display_gate": "D48"
- },
- {
-  "Flight": "LA6068",
-  "Dest": "DOH",
-  "AirlineCode": "LA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2015",
-  "display_date": "2026-12-28",
-  "display_time": "2015",
-  "display_terminal": "1",
-  "display_gate": "D48"
- },
- {
-  "Flight": "WB1118",
-  "Dest": "DOH",
-  "AirlineCode": "WB",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2015",
-  "display_date": "2026-12-28",
-  "display_time": "2015",
-  "display_terminal": "1",
-  "display_gate": "D48"
- },
- {
-  "Flight": "SQ826",
-  "Dest": "PVG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0115",
-  "display_date": "2026-12-28",
-  "display_time": "0115",
-  "display_terminal": "3",
-  "display_gate": "B5"
- },
- {
-  "Flight": "TG402",
-  "Dest": "BKK",
-  "AirlineCode": "TG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "E20"
- },
- {
-  "Flight": "QF8756",
-  "Dest": "MAA",
+  "Flight": "QF72",
+  "Dest": "PER",
   "AirlineCode": "QF",
-  "DTerm": "2",
+  "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "0540",
+  "Time": "1845",
   "display_date": "2026-12-28",
-  "display_time": "0540",
-  "display_terminal": "2",
-  "display_gate": "F36"
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
  },
  {
-  "Flight": "IX629",
-  "Dest": "MAA",
-  "AirlineCode": "IX",
-  "DTerm": "2",
+  "Flight": "6E4608",
+  "Dest": "PER",
+  "AirlineCode": "6E",
+  "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "2100",
+  "Time": "1845",
   "display_date": "2026-12-28",
-  "display_time": "2100",
-  "display_terminal": "2",
-  "display_gate": "F37"
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
  },
  {
-  "Flight": "NH844",
-  "Dest": "HND",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2220",
-  "display_date": "2026-12-28",
-  "display_time": "2220",
-  "display_terminal": "2",
-  "display_gate": "F42"
- },
- {
-  "Flight": "OS8612",
-  "Dest": "BKK",
-  "AirlineCode": "OS",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "E20"
- },
- {
-  "Flight": "AC6227",
-  "Dest": "HND",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2220",
-  "display_date": "2026-12-28",
-  "display_time": "2220",
-  "display_terminal": "2",
-  "display_gate": "F42"
- },
- {
-  "Flight": "SQ5906",
-  "Dest": "HND",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2220",
-  "display_date": "2026-12-28",
-  "display_time": "2220",
-  "display_terminal": "2",
-  "display_gate": "F42"
- },
- {
-  "Flight": "PG4802",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "E20"
- },
- {
-  "Flight": "AF257",
-  "Dest": "CDG",
+  "Flight": "AF9669",
+  "Dest": "PER",
   "AirlineCode": "AF",
   "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "2250",
+  "Time": "1845",
   "display_date": "2026-12-28",
-  "display_time": "2250",
+  "display_time": "1845",
   "display_terminal": "1",
-  "display_gate": "C22"
+  "display_gate": "C18"
  },
  {
-  "Flight": "CA5255",
-  "Dest": "CKG",
-  "AirlineCode": "CA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0815",
-  "display_date": "2026-12-28",
-  "display_time": "0815",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "SQ706",
-  "Dest": "BKK",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0700",
-  "display_date": "2026-12-28",
-  "display_time": "0700",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "AC5887",
-  "Dest": "BKK",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0700",
-  "display_date": "2026-12-28",
-  "display_time": "0700",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "LX9066",
-  "Dest": "BKK",
-  "AirlineCode": "LX",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0700",
-  "display_date": "2026-12-28",
-  "display_time": "0700",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "SQ392",
-  "Dest": "IST",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0150",
-  "display_date": "2026-12-28",
-  "display_time": "0150",
-  "display_terminal": "3",
-  "display_gate": "B4"
- },
- {
-  "Flight": "CZ8118",
-  "Dest": "SZX",
-  "AirlineCode": "CZ",
+  "Flight": "AY5009",
+  "Dest": "PER",
+  "AirlineCode": "AY",
   "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "1315",
+  "Time": "1845",
   "display_date": "2026-12-28",
-  "display_time": "1315",
+  "display_time": "1845",
   "display_terminal": "1",
-  "display_gate": "D40"
+  "display_gate": "C18"
  },
  {
-  "Flight": "SQ306",
-  "Dest": "LHR",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0110",
-  "display_date": "2026-12-28",
-  "display_time": "0110",
-  "display_terminal": "3",
-  "display_gate": "C22"
- },
- {
-  "Flight": "OQ2096",
-  "Dest": "CKG",
-  "AirlineCode": "OQ",
+  "Flight": "BA7466",
+  "Dest": "PER",
+  "AirlineCode": "BA",
   "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "1435",
+  "Time": "1845",
   "display_date": "2026-12-28",
-  "display_time": "1435",
+  "display_time": "1845",
   "display_terminal": "1",
-  "display_gate": "C20"
+  "display_gate": "C18"
  },
  {
-  "Flight": "SQ846",
-  "Dest": "TFU",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
+  "Flight": "EK5058",
+  "Dest": "PER",
+  "AirlineCode": "EK",
+  "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "0210",
+  "Time": "1845",
   "display_date": "2026-12-28",
-  "display_time": "0210",
-  "display_terminal": "3",
-  "display_gate": "A16"
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "FJ5331",
+  "Dest": "PER",
+  "AirlineCode": "FJ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "JL7887",
+  "Dest": "PER",
+  "AirlineCode": "JL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "KL4885",
+  "Dest": "PER",
+  "AirlineCode": "KL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
+ },
+ {
+  "Flight": "UL3386",
+  "Dest": "PER",
+  "AirlineCode": "UL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "1",
+  "display_gate": "C18"
  },
  {
   "Flight": "SQ126",
@@ -15277,6 +14893,498 @@ let Gate_Info = `
   "display_gate": "F58"
  },
  {
+  "Flight": "CA826",
+  "Dest": "PVG",
+  "AirlineCode": "CA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1750",
+  "display_date": "2026-12-28",
+  "display_time": "1750",
+  "display_terminal": "1",
+  "display_gate": "D41"
+ },
+ {
+  "Flight": "SQ504",
+  "Dest": "AMD",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1840",
+  "display_date": "2026-12-28",
+  "display_time": "1840",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "QF5985",
+  "Dest": "BLR",
+  "AirlineCode": "QF",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1930",
+  "display_date": "2026-12-28",
+  "display_time": "1930",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "AI8290",
+  "Dest": "AMD",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1840",
+  "display_date": "2026-12-28",
+  "display_time": "1840",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "PG968",
+  "Dest": "USM",
+  "AirlineCode": "PG",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1720",
+  "display_date": "2026-12-28",
+  "display_time": "1720",
+  "display_terminal": "1",
+  "display_gate": "C16"
+ },
+ {
+  "Flight": "GA9920",
+  "Dest": "AMD",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1840",
+  "display_date": "2026-12-28",
+  "display_time": "1840",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "NH6292",
+  "Dest": "AMD",
+  "AirlineCode": "NH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1840",
+  "display_date": "2026-12-28",
+  "display_time": "1840",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "VA5634",
+  "Dest": "AMD",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1840",
+  "display_date": "2026-12-28",
+  "display_time": "1840",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "TK7613",
+  "Dest": "USM",
+  "AirlineCode": "TK",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1720",
+  "display_date": "2026-12-28",
+  "display_time": "1720",
+  "display_terminal": "1",
+  "display_gate": "C16"
+ },
+ {
+  "Flight": "WY6992",
+  "Dest": "USM",
+  "AirlineCode": "WY",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1720",
+  "display_date": "2026-12-28",
+  "display_time": "1720",
+  "display_terminal": "1",
+  "display_gate": "C16"
+ },
+ {
+  "Flight": "CX636",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "2020",
+  "display_date": "2026-12-28",
+  "display_time": "2020",
+  "display_terminal": "4",
+  "display_gate": "G18"
+ },
+ {
+  "Flight": "ET1323",
+  "Dest": "HKG",
+  "AirlineCode": "ET",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1855",
+  "display_date": "2026-12-28",
+  "display_time": "1855",
+  "display_terminal": "3",
+  "display_gate": "A16"
+ },
+ {
+  "Flight": "6E1028",
+  "Dest": "HYD",
+  "AirlineCode": "6E",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1855",
+  "display_date": "2026-12-28",
+  "display_time": "1855",
+  "display_terminal": "2",
+  "display_gate": "F36"
+ },
+ {
+  "Flight": "PG4712",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "AK714",
+  "Dest": "KUL",
+  "AirlineCode": "AK",
+  "DTerm": "4",
+  "Date": "2026-12-28",
+  "Time": "1625",
+  "display_date": "2026-12-28",
+  "display_time": "1625",
+  "display_terminal": "4",
+  "display_gate": "G17"
+ },
+ {
+  "Flight": "SQ312",
+  "Dest": "LGW",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "OS8072",
+  "Dest": "BKK",
+  "AirlineCode": "OS",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "NZ3312",
+  "Dest": "LGW",
+  "AirlineCode": "NZ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "TP8424",
+  "Dest": "LGW",
+  "AirlineCode": "TP",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "VA5766",
+  "Dest": "SZX",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "AC5883",
+  "Dest": "NRT",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "AI8220",
+  "Dest": "NRT",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2355",
+  "display_date": "2026-12-28",
+  "display_time": "2355",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "PR3856",
+  "Dest": "MNL",
+  "AirlineCode": "PR",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1910",
+  "display_date": "2026-12-28",
+  "display_time": "1910",
+  "display_terminal": "2",
+  "display_gate": "F54"
+ },
+ {
+  "Flight": "AI8276",
+  "Dest": "BLR",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A3"
+ },
+ {
+  "Flight": "QF36",
+  "Dest": "MEL",
+  "AirlineCode": "QF",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "6E4604",
+  "Dest": "MEL",
+  "AirlineCode": "6E",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "AY5013",
+  "Dest": "MEL",
+  "AirlineCode": "AY",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "BA7464",
+  "Dest": "MEL",
+  "AirlineCode": "BA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "MH5844",
+  "Dest": "KUL",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1830",
+  "display_date": "2026-12-28",
+  "display_time": "1850",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "EK5036",
+  "Dest": "MEL",
+  "AirlineCode": "EK",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "AF5018",
+  "Dest": "KUL",
+  "AirlineCode": "AF",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1830",
+  "display_date": "2026-12-28",
+  "display_time": "1850",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
+  "Flight": "KL4886",
+  "Dest": "MEL",
+  "AirlineCode": "KL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "PG4541",
+  "Dest": "MEL",
+  "AirlineCode": "PG",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "UL3378",
+  "Dest": "MEL",
+  "AirlineCode": "UL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "NH6270",
+  "Dest": "FUK",
+  "AirlineCode": "NH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0120",
+  "display_date": "2026-12-28",
+  "display_time": "0120",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "AI8216",
+  "Dest": "NGO",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0120",
+  "display_date": "2026-12-28",
+  "display_time": "0120",
+  "display_terminal": "2",
+  "display_gate": "E26"
+ },
+ {
+  "Flight": "SQ720",
+  "Dest": "BKK",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "VA5726",
+  "Dest": "BKK",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "ET1307",
+  "Dest": "BKK",
+  "AirlineCode": "ET",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "NZ3454",
+  "Dest": "BKK",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1835",
+  "display_date": "2026-12-28",
+  "display_time": "1835",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "NZ3424",
+  "Dest": "PEN",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1905",
+  "display_date": "2026-12-28",
+  "display_time": "1905",
+  "display_terminal": "2",
+  "display_gate": "F37"
+ },
+ {
   "Flight": "PG962",
   "Dest": "USM",
   "AirlineCode": "PG",
@@ -15445,64 +15553,580 @@ let Gate_Info = `
   "display_gate": "D46"
  },
  {
-  "Flight": "BS308",
-  "Dest": "DAC",
-  "AirlineCode": "BS",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "0530",
-  "display_date": "2026-12-28",
-  "display_time": "0530",
-  "display_terminal": "3",
-  "display_gate": "A9"
- },
- {
-  "Flight": "TR418",
-  "Dest": "BKI",
-  "AirlineCode": "TR",
+  "Flight": "AY5003",
+  "Dest": "SYD",
+  "AirlineCode": "AY",
   "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "1630",
+  "Time": "1940",
   "display_date": "2026-12-28",
-  "display_time": "1630",
+  "display_time": "1940",
   "display_terminal": "1",
-  "display_gate": "D42"
+  "display_gate": "D46"
  },
  {
-  "Flight": "SQ806",
-  "Dest": "PEK",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
+  "Flight": "FJ5321",
+  "Dest": "SYD",
+  "AirlineCode": "FJ",
+  "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "1655",
+  "Time": "1940",
   "display_date": "2026-12-28",
-  "display_time": "1655",
-  "display_terminal": "3",
-  "display_gate": "A11"
+  "display_time": "1940",
+  "display_terminal": "1",
+  "display_gate": "D46"
  },
  {
-  "Flight": "AK704",
-  "Dest": "KUL",
+  "Flight": "PG4537",
+  "Dest": "SYD",
+  "AirlineCode": "PG",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-28",
+  "display_time": "1940",
+  "display_terminal": "1",
+  "display_gate": "D46"
+ },
+ {
+  "Flight": "AY6941",
+  "Dest": "USM",
+  "AirlineCode": "AY",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2010",
+  "display_date": "2026-12-28",
+  "display_time": "2010",
+  "display_terminal": "1",
+  "display_gate": "C15"
+ },
+ {
+  "Flight": "JL7897",
+  "Dest": "BNE",
+  "AirlineCode": "JL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1955",
+  "display_date": "2026-12-28",
+  "display_time": "1955",
+  "display_terminal": "1",
+  "display_gate": "D32"
+ },
+ {
+  "Flight": "BA2172",
+  "Dest": "USM",
+  "AirlineCode": "BA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2010",
+  "display_date": "2026-12-28",
+  "display_time": "2010",
+  "display_terminal": "1",
+  "display_gate": "C15"
+ },
+ {
+  "Flight": "EY7740",
+  "Dest": "USM",
+  "AirlineCode": "EY",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2010",
+  "display_date": "2026-12-28",
+  "display_time": "2010",
+  "display_terminal": "1",
+  "display_gate": "C15"
+ },
+ {
+  "Flight": "VA5616",
+  "Dest": "DAC",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2040",
+  "display_date": "2026-12-28",
+  "display_time": "2040",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "AK1724",
+  "Dest": "PEN",
   "AirlineCode": "AK",
   "DTerm": "4",
   "Date": "2026-12-28",
-  "Time": "1000",
+  "Time": "1755",
   "display_date": "2026-12-28",
-  "display_time": "1545",
+  "display_time": "1925",
   "display_terminal": "4",
   "display_gate": "G1"
  },
  {
-  "Flight": "LA5921",
+  "Flight": "AA8233",
+  "Dest": "DOH",
+  "AirlineCode": "AA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2015",
+  "display_date": "2026-12-28",
+  "display_time": "2015",
+  "display_terminal": "1",
+  "display_gate": "D48"
+ },
+ {
+  "Flight": "TP6935",
+  "Dest": "AUH",
+  "AirlineCode": "TP",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1925",
+  "display_date": "2026-12-28",
+  "display_time": "1925",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "TR234",
+  "Dest": "UPG",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0330",
+  "display_date": "2026-12-28",
+  "display_time": "0330",
+  "display_terminal": "1",
+  "display_gate": "D38"
+ },
+ {
+  "Flight": "UX2718",
+  "Dest": "AUH",
+  "AirlineCode": "UX",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1925",
+  "display_date": "2026-12-28",
+  "display_time": "1925",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "MH610",
+  "Dest": "KUL",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "BA7904",
+  "Dest": "KUL",
+  "AirlineCode": "BA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "SQ5610",
+  "Dest": "KUL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "WY5605",
+  "Dest": "KUL",
+  "AirlineCode": "WY",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2120",
+  "display_date": "2026-12-28",
+  "display_time": "2120",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "SQ128",
+  "Dest": "KUL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1955",
+  "display_date": "2026-12-28",
+  "display_time": "1955",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "SK8097",
+  "Dest": "KUL",
+  "AirlineCode": "SK",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1955",
+  "display_date": "2026-12-28",
+  "display_time": "1955",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "SQ215",
+  "Dest": "PER",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1900",
+  "display_date": "2026-12-28",
+  "display_time": "1930",
+  "display_terminal": "3",
+  "display_gate": "A12"
+ },
+ {
+  "Flight": "JL7891",
   "Dest": "MEL",
+  "AirlineCode": "JL",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-29",
+  "display_time": "0000",
+  "display_terminal": "1",
+  "display_gate": "D34"
+ },
+ {
+  "Flight": "PG4810",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "2100",
+  "display_date": "2026-12-28",
+  "display_time": "2100",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "TR496",
+  "Dest": "KUL",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1945",
+  "display_date": "2026-12-28",
+  "display_time": "1945",
+  "display_terminal": "1",
+  "display_gate": "C22"
+ },
+ {
+  "Flight": "BA15",
+  "Dest": "SYD",
+  "AirlineCode": "BA",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2005",
+  "display_date": "2026-12-28",
+  "display_time": "2005",
+  "display_terminal": "1",
+  "display_gate": "C26"
+ },
+ {
+  "Flight": "IB3502",
+  "Dest": "SYD",
+  "AirlineCode": "IB",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2005",
+  "display_date": "2026-12-28",
+  "display_time": "2005",
+  "display_terminal": "1",
+  "display_gate": "C26"
+ },
+ {
+  "Flight": "TR434",
+  "Dest": "KCH",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1955",
+  "display_date": "2026-12-28",
+  "display_time": "1955",
+  "display_terminal": "1",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "VN656",
+  "Dest": "SGN",
+  "AirlineCode": "VN",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2045",
+  "display_date": "2026-12-28",
+  "display_time": "2045",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "GA9940",
+  "Dest": "SGN",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2045",
+  "display_date": "2026-12-28",
+  "display_time": "2045",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "SQ255",
+  "Dest": "BNE",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0055",
+  "display_date": "2026-12-28",
+  "display_time": "0055",
+  "display_terminal": "3",
+  "display_gate": "B1"
+ },
+ {
+  "Flight": "SQ856",
+  "Dest": "SZX",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "ZH3565",
+  "Dest": "SZX",
+  "AirlineCode": "ZH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1845",
+  "display_date": "2026-12-28",
+  "display_time": "1845",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "SQ247",
+  "Dest": "MEL",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "1925",
+  "display_date": "2026-12-28",
+  "display_time": "1925",
+  "display_terminal": "3",
+  "display_gate": "B1"
+ },
+ {
+  "Flight": "KU6843",
+  "Dest": "AUH",
+  "AirlineCode": "KU",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1925",
+  "display_date": "2026-12-28",
+  "display_time": "1925",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "QF8353",
+  "Dest": "DXB",
+  "AirlineCode": "QF",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0030",
+  "display_date": "2026-12-28",
+  "display_time": "0030",
+  "display_terminal": "1",
+  "display_gate": "C25"
+ },
+ {
+  "Flight": "6E1204",
+  "Dest": "DEL",
+  "AirlineCode": "6E",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-28",
+  "display_time": "1940",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "A31207",
+  "Dest": "MUC",
+  "AirlineCode": "A3",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0025",
+  "display_date": "2026-12-28",
+  "display_time": "0025",
+  "display_terminal": "3",
+  "display_gate": "A3"
+ },
+ {
+  "Flight": "AI8306",
+  "Dest": "HYD",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "VA5652",
+  "Dest": "HYD",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "NZ3252",
+  "Dest": "HYD",
+  "AirlineCode": "NZ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "FJ5985",
+  "Dest": "HEL",
+  "AirlineCode": "FJ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2205",
+  "display_date": "2026-12-28",
+  "display_time": "2205",
+  "display_terminal": "1",
+  "display_gate": "D41"
+ },
+ {
+  "Flight": "MH5806",
+  "Dest": "ZRH",
+  "AirlineCode": "MH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0130",
+  "display_date": "2026-12-28",
+  "display_time": "0130",
+  "display_terminal": "3",
+  "display_gate": "A11"
+ },
+ {
+  "Flight": "TR838",
+  "Dest": "CJU",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "0025",
+  "display_date": "2026-12-28",
+  "display_time": "0025",
+  "display_terminal": "1",
+  "display_gate": "D42"
+ },
+ {
+  "Flight": "IX657",
+  "Dest": "TRZ",
+  "AirlineCode": "IX",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "0025",
+  "display_date": "2026-12-28",
+  "display_time": "0025",
+  "display_terminal": "2",
+  "display_gate": "F37"
+ },
+ {
+  "Flight": "SQ352",
+  "Dest": "CPH",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0025",
+  "display_date": "2026-12-28",
+  "display_time": "0025",
+  "display_terminal": "3",
+  "display_gate": "A5"
+ },
+ {
+  "Flight": "B66533",
+  "Dest": "DOH",
+  "AirlineCode": "B6",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2015",
+  "display_date": "2026-12-28",
+  "display_time": "2015",
+  "display_terminal": "1",
+  "display_gate": "D48"
+ },
+ {
+  "Flight": "LA6068",
+  "Dest": "DOH",
   "AirlineCode": "LA",
   "DTerm": "1",
   "Date": "2026-12-28",
-  "Time": "2340",
+  "Time": "2015",
   "display_date": "2026-12-28",
-  "display_time": "2340",
+  "display_time": "2015",
   "display_terminal": "1",
-  "display_gate": "C18"
+  "display_gate": "D48"
+ },
+ {
+  "Flight": "WB1118",
+  "Dest": "DOH",
+  "AirlineCode": "WB",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "2015",
+  "display_date": "2026-12-28",
+  "display_time": "2015",
+  "display_terminal": "1",
+  "display_gate": "D48"
+ },
+ {
+  "Flight": "SQ826",
+  "Dest": "PVG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "0115",
+  "display_date": "2026-12-28",
+  "display_time": "0115",
+  "display_terminal": "3",
+  "display_gate": "B5"
  },
  {
   "Flight": "SQ2929",
@@ -15707,378 +16331,6 @@ let Gate_Info = `
   "display_time": "0000",
   "display_terminal": "1",
   "display_gate": "D34"
- },
- {
-  "Flight": "AI2108",
-  "Dest": "BOM",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-28",
-  "display_time": "1940",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
-  "Flight": "ET1344",
-  "Dest": "NRT",
-  "AirlineCode": "ET",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
-  "Flight": "FJ5923",
-  "Dest": "NRT",
-  "AirlineCode": "FJ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
-  "Flight": "QF72",
-  "Dest": "PER",
-  "AirlineCode": "QF",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "6E4608",
-  "Dest": "PER",
-  "AirlineCode": "6E",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "AF9669",
-  "Dest": "PER",
-  "AirlineCode": "AF",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "AY5009",
-  "Dest": "PER",
-  "AirlineCode": "AY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "BA7466",
-  "Dest": "PER",
-  "AirlineCode": "BA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "EK5058",
-  "Dest": "PER",
-  "AirlineCode": "EK",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "FJ5331",
-  "Dest": "PER",
-  "AirlineCode": "FJ",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "JL7887",
-  "Dest": "PER",
-  "AirlineCode": "JL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "KL4885",
-  "Dest": "PER",
-  "AirlineCode": "KL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "UL3386",
-  "Dest": "PER",
-  "AirlineCode": "UL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1845",
-  "display_date": "2026-12-28",
-  "display_time": "1845",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "AY6643",
-  "Dest": "CMB",
-  "AirlineCode": "AY",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1950",
-  "display_date": "2026-12-28",
-  "display_time": "1950",
-  "display_terminal": "3",
-  "display_gate": "B6"
- },
- {
-  "Flight": "KU6013",
-  "Dest": "CMB",
-  "AirlineCode": "KU",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1950",
-  "display_date": "2026-12-28",
-  "display_time": "1950",
-  "display_terminal": "3",
-  "display_gate": "B6"
- },
- {
-  "Flight": "TR652",
-  "Dest": "HKT",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1815",
-  "display_date": "2026-12-28",
-  "display_time": "1920",
-  "display_terminal": "1",
-  "display_gate": "D47"
- },
- {
-  "Flight": "TR134",
-  "Dest": "XIY",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1915",
-  "display_date": "2026-12-28",
-  "display_time": "1915",
-  "display_terminal": "1",
-  "display_gate": "C17"
- },
- {
-  "Flight": "SQ8374",
-  "Dest": "XIY",
-  "AirlineCode": "SQ",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1915",
-  "display_date": "2026-12-28",
-  "display_time": "1915",
-  "display_terminal": "1",
-  "display_gate": "C17"
- },
- {
-  "Flight": "BA7902",
-  "Dest": "KUL",
-  "AirlineCode": "BA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1930",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
-  "Flight": "SQ5616",
-  "Dest": "KUL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1930",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
-  "Flight": "WY5613",
-  "Dest": "KUL",
-  "AirlineCode": "WY",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1930",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
-  "Flight": "PG4808",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1915",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
-  "Flight": "TR620",
-  "Dest": "BKK",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-28",
-  "display_time": "1940",
-  "display_terminal": "1",
-  "display_gate": "D38"
- },
- {
-  "Flight": "LX9052",
-  "Dest": "KUL",
-  "AirlineCode": "LX",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1955",
-  "display_date": "2026-12-28",
-  "display_time": "1955",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "VA5640",
-  "Dest": "BLR",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A3"
- },
- {
-  "Flight": "NZ3208",
-  "Dest": "BLR",
-  "AirlineCode": "NZ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A3"
- },
- {
-  "Flight": "NH6280",
-  "Dest": "BLR",
-  "AirlineCode": "NH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A3"
- },
- {
-  "Flight": "GA9458",
-  "Dest": "HYD",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2000",
-  "display_date": "2026-12-28",
-  "display_time": "2000",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
-  "Flight": "AY5003",
-  "Dest": "SYD",
-  "AirlineCode": "AY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-28",
-  "display_time": "1940",
-  "display_terminal": "1",
-  "display_gate": "D46"
- },
- {
-  "Flight": "FJ5321",
-  "Dest": "SYD",
-  "AirlineCode": "FJ",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-28",
-  "display_time": "1940",
-  "display_terminal": "1",
-  "display_gate": "D46"
- },
- {
-  "Flight": "PG4537",
-  "Dest": "SYD",
-  "AirlineCode": "PG",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-28",
-  "display_time": "1940",
-  "display_terminal": "1",
-  "display_gate": "D46"
  },
  {
   "Flight": "QF2",
@@ -16585,78 +16837,6 @@ let Gate_Info = `
   "display_gate": "A3"
  },
  {
-  "Flight": "PG4527",
-  "Dest": "MEL",
-  "AirlineCode": "PG",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2340",
-  "display_date": "2026-12-28",
-  "display_time": "2340",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "UL3374",
-  "Dest": "MEL",
-  "AirlineCode": "UL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2340",
-  "display_date": "2026-12-28",
-  "display_time": "2340",
-  "display_terminal": "1",
-  "display_gate": "C18"
- },
- {
-  "Flight": "FX18",
-  "Dest": "MEM",
-  "AirlineCode": "FX",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1730",
-  "display_date": "2026-12-28",
-  "display_time": "1730",
-  "display_terminal": "1",
-  "display_gate": "A6F"
- },
- {
-  "Flight": "CA970",
-  "Dest": "PEK",
-  "AirlineCode": "CA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "1",
-  "display_gate": "D48"
- },
- {
-  "Flight": "SQ5870",
-  "Dest": "PEK",
-  "AirlineCode": "SQ",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "1",
-  "display_gate": "D48"
- },
- {
-  "Flight": "LH9763",
-  "Dest": "JFK",
-  "AirlineCode": "LH",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2355",
-  "display_date": "2026-12-28",
-  "display_time": "2355",
-  "display_terminal": "3",
-  "display_gate": "B4"
- },
- {
   "Flight": "SQ852",
   "Dest": "CAN",
   "AirlineCode": "SQ",
@@ -16765,64 +16945,184 @@ let Gate_Info = `
   "display_gate": "F40"
  },
  {
-  "Flight": "ET1334",
-  "Dest": "HAN",
-  "AirlineCode": "ET",
-  "DTerm": "2",
+  "Flight": "AY6643",
+  "Dest": "CMB",
+  "AirlineCode": "AY",
+  "DTerm": "3",
   "Date": "2026-12-28",
-  "Time": "0905",
+  "Time": "1950",
   "display_date": "2026-12-28",
-  "display_time": "0905",
-  "display_terminal": "2",
-  "display_gate": "E8"
+  "display_time": "1950",
+  "display_terminal": "3",
+  "display_gate": "B6"
  },
  {
-  "Flight": "OD9112",
-  "Dest": "CGK",
-  "AirlineCode": "OD",
-  "DTerm": "4",
+  "Flight": "KU6013",
+  "Dest": "CMB",
+  "AirlineCode": "KU",
+  "DTerm": "3",
   "Date": "2026-12-28",
-  "Time": "1445",
+  "Time": "1950",
   "display_date": "2026-12-28",
-  "display_time": "1445",
-  "display_terminal": "4",
-  "display_gate": "G13"
+  "display_time": "1950",
+  "display_terminal": "3",
+  "display_gate": "B6"
  },
  {
-  "Flight": "NZ3232",
-  "Dest": "PEN",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "0745",
-  "display_date": "2026-12-28",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "SQ724",
+  "Flight": "TR652",
   "Dest": "HKT",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1815",
+  "display_date": "2026-12-28",
+  "display_time": "1920",
+  "display_terminal": "1",
+  "display_gate": "D47"
+ },
+ {
+  "Flight": "TR134",
+  "Dest": "XIY",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1915",
+  "display_date": "2026-12-28",
+  "display_time": "1915",
+  "display_terminal": "1",
+  "display_gate": "C17"
+ },
+ {
+  "Flight": "SQ8374",
+  "Dest": "XIY",
+  "AirlineCode": "SQ",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1915",
+  "display_date": "2026-12-28",
+  "display_time": "1915",
+  "display_terminal": "1",
+  "display_gate": "C17"
+ },
+ {
+  "Flight": "BA7902",
+  "Dest": "KUL",
+  "AirlineCode": "BA",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1930",
+  "display_date": "2026-12-28",
+  "display_time": "1930",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "SQ5616",
+  "Dest": "KUL",
   "AirlineCode": "SQ",
   "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "0655",
+  "Time": "1930",
   "display_date": "2026-12-28",
-  "display_time": "0655",
+  "display_time": "1930",
   "display_terminal": "2",
-  "display_gate": "E24"
+  "display_gate": "E22"
  },
  {
-  "Flight": "LX9090",
-  "Dest": "HKT",
+  "Flight": "WY5613",
+  "Dest": "KUL",
+  "AirlineCode": "WY",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1930",
+  "display_date": "2026-12-28",
+  "display_time": "1930",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "PG4808",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-28",
+  "Time": "1915",
+  "display_date": "2026-12-28",
+  "display_time": "1930",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "TR620",
+  "Dest": "BKK",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-28",
+  "Time": "1940",
+  "display_date": "2026-12-28",
+  "display_time": "1940",
+  "display_terminal": "1",
+  "display_gate": "D38"
+ },
+ {
+  "Flight": "LX9052",
+  "Dest": "KUL",
   "AirlineCode": "LX",
   "DTerm": "2",
   "Date": "2026-12-28",
-  "Time": "0655",
+  "Time": "1955",
   "display_date": "2026-12-28",
-  "display_time": "0655",
+  "display_time": "1955",
   "display_terminal": "2",
-  "display_gate": "E24"
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "VA5640",
+  "Dest": "BLR",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A3"
+ },
+ {
+  "Flight": "NZ3208",
+  "Dest": "BLR",
+  "AirlineCode": "NZ",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A3"
+ },
+ {
+  "Flight": "NH6280",
+  "Dest": "BLR",
+  "AirlineCode": "NH",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A3"
+ },
+ {
+  "Flight": "GA9458",
+  "Dest": "HYD",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-28",
+  "Time": "2000",
+  "display_date": "2026-12-28",
+  "display_time": "2000",
+  "display_terminal": "3",
+  "display_gate": "A13"
  },
  {
   "Flight": "VJ882",
@@ -16957,306 +17257,6 @@ let Gate_Info = `
   "display_gate": "A1"
  },
  {
-  "Flight": "AY6941",
-  "Dest": "USM",
-  "AirlineCode": "AY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2010",
-  "display_date": "2026-12-28",
-  "display_time": "2010",
-  "display_terminal": "1",
-  "display_gate": "C15"
- },
- {
-  "Flight": "JL7897",
-  "Dest": "BNE",
-  "AirlineCode": "JL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1955",
-  "display_date": "2026-12-28",
-  "display_time": "1955",
-  "display_terminal": "1",
-  "display_gate": "D32"
- },
- {
-  "Flight": "BA2172",
-  "Dest": "USM",
-  "AirlineCode": "BA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2010",
-  "display_date": "2026-12-28",
-  "display_time": "2010",
-  "display_terminal": "1",
-  "display_gate": "C15"
- },
- {
-  "Flight": "EY7740",
-  "Dest": "USM",
-  "AirlineCode": "EY",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2010",
-  "display_date": "2026-12-28",
-  "display_time": "2010",
-  "display_terminal": "1",
-  "display_gate": "C15"
- },
- {
-  "Flight": "VA5616",
-  "Dest": "DAC",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2040",
-  "display_date": "2026-12-28",
-  "display_time": "2040",
-  "display_terminal": "2",
-  "display_gate": "E27"
- },
- {
-  "Flight": "AK1724",
-  "Dest": "PEN",
-  "AirlineCode": "AK",
-  "DTerm": "4",
-  "Date": "2026-12-28",
-  "Time": "1755",
-  "display_date": "2026-12-28",
-  "display_time": "1925",
-  "display_terminal": "4",
-  "display_gate": "G1"
- },
- {
-  "Flight": "AA8233",
-  "Dest": "DOH",
-  "AirlineCode": "AA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2015",
-  "display_date": "2026-12-28",
-  "display_time": "2015",
-  "display_terminal": "1",
-  "display_gate": "D48"
- },
- {
-  "Flight": "TP6935",
-  "Dest": "AUH",
-  "AirlineCode": "TP",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1925",
-  "display_date": "2026-12-28",
-  "display_time": "1925",
-  "display_terminal": "2",
-  "display_gate": "E11"
- },
- {
-  "Flight": "TR234",
-  "Dest": "UPG",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "0330",
-  "display_date": "2026-12-28",
-  "display_time": "0330",
-  "display_terminal": "1",
-  "display_gate": "D38"
- },
- {
-  "Flight": "UX2718",
-  "Dest": "AUH",
-  "AirlineCode": "UX",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1925",
-  "display_date": "2026-12-28",
-  "display_time": "1925",
-  "display_terminal": "2",
-  "display_gate": "E11"
- },
- {
-  "Flight": "MH610",
-  "Dest": "KUL",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "BA7904",
-  "Dest": "KUL",
-  "AirlineCode": "BA",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "SQ5610",
-  "Dest": "KUL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "WY5605",
-  "Dest": "KUL",
-  "AirlineCode": "WY",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2120",
-  "display_date": "2026-12-28",
-  "display_time": "2120",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "SQ128",
-  "Dest": "KUL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1955",
-  "display_date": "2026-12-28",
-  "display_time": "1955",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "SK8097",
-  "Dest": "KUL",
-  "AirlineCode": "SK",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "1955",
-  "display_date": "2026-12-28",
-  "display_time": "1955",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "SQ215",
-  "Dest": "PER",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "1900",
-  "display_date": "2026-12-28",
-  "display_time": "1930",
-  "display_terminal": "3",
-  "display_gate": "A12"
- },
- {
-  "Flight": "JL7891",
-  "Dest": "MEL",
-  "AirlineCode": "JL",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1940",
-  "display_date": "2026-12-29",
-  "display_time": "0000",
-  "display_terminal": "1",
-  "display_gate": "D34"
- },
- {
-  "Flight": "PG4810",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-28",
-  "Time": "2100",
-  "display_date": "2026-12-28",
-  "display_time": "2100",
-  "display_terminal": "2",
-  "display_gate": "E11"
- },
- {
-  "Flight": "TR496",
-  "Dest": "KUL",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1945",
-  "display_date": "2026-12-28",
-  "display_time": "1945",
-  "display_terminal": "1",
-  "display_gate": "C22"
- },
- {
-  "Flight": "BA15",
-  "Dest": "SYD",
-  "AirlineCode": "BA",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2005",
-  "display_date": "2026-12-28",
-  "display_time": "2005",
-  "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
-  "Flight": "IB3502",
-  "Dest": "SYD",
-  "AirlineCode": "IB",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "2005",
-  "display_date": "2026-12-28",
-  "display_time": "2005",
-  "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
-  "Flight": "TR434",
-  "Dest": "KCH",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-28",
-  "Time": "1955",
-  "display_date": "2026-12-28",
-  "display_time": "1955",
-  "display_terminal": "1",
-  "display_gate": "D42"
- },
- {
-  "Flight": "VN656",
-  "Dest": "SGN",
-  "AirlineCode": "VN",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2045",
-  "display_date": "2026-12-28",
-  "display_time": "2045",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "GA9940",
-  "Dest": "SGN",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-28",
-  "Time": "2045",
-  "display_date": "2026-12-28",
-  "display_time": "2045",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
   "Flight": "LH7214",
   "Dest": "CEB",
   "AirlineCode": "LH",
@@ -17317,6 +17317,18 @@ let Gate_Info = `
   "display_gate": "E6"
  },
  {
+  "Flight": "SQ223",
+  "Dest": "PER",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0930",
+  "display_date": "2026-12-29",
+  "display_time": "0930",
+  "display_terminal": "3",
+  "display_gate": "B1"
+ },
+ {
   "Flight": "CA490",
   "Dest": "CKG",
   "AirlineCode": "CA",
@@ -17339,6 +17351,18 @@ let Gate_Info = `
   "display_time": "1450",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "CX710",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "0730",
+  "display_date": "2026-12-29",
+  "display_time": "0730",
+  "display_terminal": "4",
+  "display_gate": "G18"
  },
  {
   "Flight": "OU5801",
@@ -17365,18 +17389,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "VA5676",
-  "Dest": "ICN",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1435",
-  "display_date": "2026-12-29",
-  "display_time": "1435",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "TP8418",
   "Dest": "LHR",
   "AirlineCode": "TP",
@@ -17389,16 +17401,16 @@ let Gate_Info = `
   "display_gate": "B6"
  },
  {
-  "Flight": "AI8170",
-  "Dest": "ICN",
-  "AirlineCode": "AI",
+  "Flight": "GA8952",
+  "Dest": "CGK",
+  "AirlineCode": "GA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1435",
+  "Time": "0740",
   "display_date": "2026-12-29",
-  "display_time": "1435",
+  "display_time": "0740",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F40"
  },
  {
   "Flight": "TR508",
@@ -17413,18 +17425,6 @@ let Gate_Info = `
   "display_gate": "D47"
  },
  {
-  "Flight": "VA5424",
-  "Dest": "KUL",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0705",
-  "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
   "Flight": "IX659",
   "Dest": "TRZ",
   "AirlineCode": "IX",
@@ -17432,7 +17432,7 @@ let Gate_Info = `
   "Date": "2026-12-29",
   "Time": "1120",
   "display_date": "2026-12-29",
-  "display_time": "1120",
+  "display_time": "1220",
   "display_terminal": "2",
   "display_gate": "F56"
  },
@@ -17461,42 +17461,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI2116",
-  "Dest": "DEL",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1310",
-  "display_date": "2026-12-29",
-  "display_time": "1310",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
-  "Flight": "SQ4806",
-  "Dest": "DEL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1310",
-  "display_date": "2026-12-29",
-  "display_time": "1310",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
-  "Flight": "NZ4316",
-  "Dest": "DEL",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1310",
-  "display_date": "2026-12-29",
-  "display_time": "1310",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
   "Flight": "NZ3326",
   "Dest": "FRA",
   "AirlineCode": "NZ",
@@ -17507,18 +17471,6 @@ let Gate_Info = `
   "display_time": "1250",
   "display_terminal": "3",
   "display_gate": "A12"
- },
- {
-  "Flight": "BR3711",
-  "Dest": "DEL",
-  "AirlineCode": "BR",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1310",
-  "display_date": "2026-12-29",
-  "display_time": "1310",
-  "display_terminal": "2",
-  "display_gate": "F52"
  },
  {
   "Flight": "SQ128",
@@ -17653,54 +17605,6 @@ let Gate_Info = `
   "display_gate": "D36"
  },
  {
-  "Flight": "UL3354",
-  "Dest": "NRT",
-  "AirlineCode": "UL",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
-  "Flight": "ID7146",
-  "Dest": "KNO",
-  "AirlineCode": "ID",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1400",
-  "display_date": "2026-12-29",
-  "display_time": "1400",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "OD9118",
-  "Dest": "KNO",
-  "AirlineCode": "OD",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1400",
-  "display_date": "2026-12-29",
-  "display_time": "1400",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5748",
-  "Dest": "PVG",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0720",
-  "display_date": "2026-12-29",
-  "display_time": "0720",
-  "display_terminal": "3",
-  "display_gate": "A12"
- },
- {
   "Flight": "TR866",
   "Dest": "NRT",
   "AirlineCode": "TR",
@@ -17785,18 +17689,6 @@ let Gate_Info = `
   "display_gate": "C18"
  },
  {
-  "Flight": "MH5758",
-  "Dest": "LHR",
-  "AirlineCode": "MH",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0900",
-  "display_date": "2026-12-29",
-  "display_time": "0900",
-  "display_terminal": "3",
-  "display_gate": "A2"
- },
- {
   "Flight": "AC5871",
   "Dest": "CMB",
   "AirlineCode": "AC",
@@ -17819,18 +17711,6 @@ let Gate_Info = `
   "display_time": "2255",
   "display_terminal": "2",
   "display_gate": ""
- },
- {
-  "Flight": "AK700",
-  "Dest": "KUL",
-  "AirlineCode": "AK",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "0755",
-  "display_date": "2026-12-29",
-  "display_time": "0755",
-  "display_terminal": "4",
-  "display_gate": "G10"
  },
  {
   "Flight": "MU7674",
@@ -17917,6 +17797,30 @@ let Gate_Info = `
   "display_gate": "A6F"
  },
  {
+  "Flight": "MH5758",
+  "Dest": "LHR",
+  "AirlineCode": "MH",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0900",
+  "display_date": "2026-12-29",
+  "display_time": "0900",
+  "display_terminal": "3",
+  "display_gate": "A2"
+ },
+ {
+  "Flight": "SQ762",
+  "Dest": "RGN",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0725",
+  "display_date": "2026-12-29",
+  "display_time": "0725",
+  "display_terminal": "2",
+  "display_gate": "F58"
+ },
+ {
   "Flight": "EK353",
   "Dest": "DXB",
   "AirlineCode": "EK",
@@ -17965,16 +17869,16 @@ let Gate_Info = `
   "display_gate": "C23"
  },
  {
-  "Flight": "LX9044",
-  "Dest": "KUL",
-  "AirlineCode": "LX",
+  "Flight": "NH6296",
+  "Dest": "RGN",
+  "AirlineCode": "NH",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0705",
+  "Time": "0725",
   "display_date": "2026-12-29",
-  "display_time": "0705",
+  "display_time": "0725",
   "display_terminal": "2",
-  "display_gate": "F35"
+  "display_gate": "F58"
  },
  {
   "Flight": "SK8045",
@@ -17987,18 +17891,6 @@ let Gate_Info = `
   "display_time": "0820",
   "display_terminal": "2",
   "display_gate": "A16"
- },
- {
-  "Flight": "AI8324",
-  "Dest": "PVG",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0720",
-  "display_date": "2026-12-29",
-  "display_time": "0720",
-  "display_terminal": "3",
-  "display_gate": "A12"
  },
  {
   "Flight": "TP6356",
@@ -18059,18 +17951,6 @@ let Gate_Info = `
   "display_time": "1735",
   "display_terminal": "1",
   "display_gate": ""
- },
- {
-  "Flight": "VN3092",
-  "Dest": "DAD",
-  "AirlineCode": "VN",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0910",
-  "display_date": "2026-12-29",
-  "display_time": "0910",
-  "display_terminal": "2",
-  "display_gate": "E24"
  },
  {
   "Flight": "SQ402",
@@ -18193,6 +18073,18 @@ let Gate_Info = `
   "display_gate": "A11"
  },
  {
+  "Flight": "PG4704",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
   "Flight": "VN654",
   "Dest": "SGN",
   "AirlineCode": "VN",
@@ -18215,6 +18107,18 @@ let Gate_Info = `
   "display_time": "1050",
   "display_terminal": "4",
   "display_gate": "G2"
+ },
+ {
+  "Flight": "NZ3448",
+  "Dest": "BKK",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "E11"
  },
  {
   "Flight": "KJ386",
@@ -18265,16 +18169,16 @@ let Gate_Info = `
   "display_gate": "D40"
  },
  {
-  "Flight": "CA5299",
+  "Flight": "VA5758",
   "Dest": "PVG",
-  "AirlineCode": "CA",
+  "AirlineCode": "VA",
   "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0720",
+  "Time": "0920",
   "display_date": "2026-12-29",
-  "display_time": "0720",
+  "display_time": "0920",
   "display_terminal": "3",
-  "display_gate": "A12"
+  "display_gate": "A10"
  },
  {
   "Flight": "QF8764",
@@ -18287,18 +18191,6 @@ let Gate_Info = `
   "display_time": "1940",
   "display_terminal": "2",
   "display_gate": ""
- },
- {
-  "Flight": "AI8168",
-  "Dest": "ICN",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0830",
-  "display_date": "2026-12-29",
-  "display_time": "0830",
-  "display_terminal": "2",
-  "display_gate": "E22"
  },
  {
   "Flight": "VA5720",
@@ -18469,18 +18361,6 @@ let Gate_Info = `
   "display_gate": "B2"
  },
  {
-  "Flight": "6E3815",
-  "Dest": "NRT",
-  "AirlineCode": "6E",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
   "Flight": "SQ5806",
   "Dest": "TPE",
   "AirlineCode": "SQ",
@@ -18637,18 +18517,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ108",
-  "Dest": "KUL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "D41"
- },
- {
   "Flight": "GA9602",
   "Dest": "SGN",
   "AirlineCode": "GA",
@@ -18719,30 +18587,6 @@ let Gate_Info = `
   "display_time": "1930",
   "display_terminal": "2",
   "display_gate": ""
- },
- {
-  "Flight": "AI8190",
-  "Dest": "KUL",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "D41"
- },
- {
-  "Flight": "MH5724",
-  "Dest": "KUL",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "D41"
  },
  {
   "Flight": "6E1164",
@@ -18889,16 +18733,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ828",
-  "Dest": "PVG",
+  "Flight": "SQ606",
+  "Dest": "ICN",
   "AirlineCode": "SQ",
-  "DTerm": "3",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0720",
+  "Time": "1435",
   "display_date": "2026-12-29",
-  "display_time": "0720",
-  "display_terminal": "3",
-  "display_gate": "A12"
+  "display_time": "1435",
+  "display_terminal": "2",
+  "display_gate": "F42"
+ },
+ {
+  "Flight": "VA5676",
+  "Dest": "ICN",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1435",
+  "display_date": "2026-12-29",
+  "display_time": "1435",
+  "display_terminal": "2",
+  "display_gate": "F42"
  },
  {
   "Flight": "SQ5610",
@@ -18949,6 +18805,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "TR590",
+  "Dest": "MNL",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1435",
+  "display_date": "2026-12-29",
+  "display_time": "1435",
+  "display_terminal": "1",
+  "display_gate": "D42"
+ },
+ {
   "Flight": "NZ3464",
   "Dest": "BKK",
   "AirlineCode": "NZ",
@@ -18959,6 +18827,18 @@ let Gate_Info = `
   "display_time": "1710",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "TR280",
+  "Dest": "DPS",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0715",
+  "display_date": "2026-12-29",
+  "display_time": "0715",
+  "display_terminal": "1",
+  "display_gate": "D34"
  },
  {
   "Flight": "SQ714",
@@ -19009,16 +18889,16 @@ let Gate_Info = `
   "display_gate": "E12"
  },
  {
-  "Flight": "AC5893",
-  "Dest": "HKT",
-  "AirlineCode": "AC",
+  "Flight": "SQ1050",
+  "Dest": "YVR",
+  "AirlineCode": "SQ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0815",
+  "Time": "0840",
   "display_date": "2026-12-29",
-  "display_time": "0815",
+  "display_time": "0840",
   "display_terminal": "2",
-  "display_gate": "F52"
+  "display_gate": "E26"
  },
  {
   "Flight": "EK348",
@@ -19033,6 +18913,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "SQ164",
+  "Dest": "SAI",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
   "Flight": "SQ478",
   "Dest": "CPT",
   "AirlineCode": "SQ",
@@ -19045,6 +18937,42 @@ let Gate_Info = `
   "display_gate": "A16"
  },
  {
+  "Flight": "NZ3484",
+  "Dest": "SAI",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
+  "Flight": "LX9092",
+  "Dest": "SAI",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
+  "Flight": "LH9794",
+  "Dest": "SAI",
+  "AirlineCode": "LH",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
   "Flight": "SA7231",
   "Dest": "CPT",
   "AirlineCode": "SA",
@@ -19055,6 +18983,18 @@ let Gate_Info = `
   "display_time": "0125",
   "display_terminal": "3",
   "display_gate": "A16"
+ },
+ {
+  "Flight": "AI8250",
+  "Dest": "SAI",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "2",
+  "display_gate": "F35"
  },
  {
   "Flight": "MH608",
@@ -19357,6 +19297,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "TR490",
+  "Dest": "BKI",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "1",
+  "display_gate": "C11"
+ },
+ {
   "Flight": "6E1030",
   "Dest": "VGA",
   "AirlineCode": "6E",
@@ -19475,18 +19427,6 @@ let Gate_Info = `
   "display_time": "1010",
   "display_terminal": "3",
   "display_gate": "B3"
- },
- {
-  "Flight": "TR640",
-  "Dest": "USM",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0700",
-  "display_date": "2026-12-29",
-  "display_time": "0700",
-  "display_terminal": "1",
-  "display_gate": "C3"
  },
  {
   "Flight": "PG968",
@@ -19645,6 +19585,18 @@ let Gate_Info = `
   "display_gate": "E6"
  },
  {
+  "Flight": "SQ192",
+  "Dest": "HAN",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0905",
+  "display_date": "2026-12-29",
+  "display_time": "0905",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
   "Flight": "UA7704",
   "Dest": "DPS",
   "AirlineCode": "UA",
@@ -19705,6 +19657,18 @@ let Gate_Info = `
   "display_gate": "E12"
  },
  {
+  "Flight": "SQ990",
+  "Dest": "KNO",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0725",
+  "display_date": "2026-12-29",
+  "display_time": "0725",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
   "Flight": "ET1334",
   "Dest": "HAN",
   "AirlineCode": "ET",
@@ -19741,16 +19705,40 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR366",
-  "Dest": "LOP",
-  "AirlineCode": "TR",
-  "DTerm": "1",
+  "Flight": "VA5690",
+  "Dest": "KNO",
+  "AirlineCode": "VA",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0655",
+  "Time": "0725",
   "display_date": "2026-12-29",
-  "display_time": "0655",
-  "display_terminal": "1",
-  "display_gate": "D33"
+  "display_time": "0725",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "AI8182",
+  "Dest": "KNO",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0725",
+  "display_date": "2026-12-29",
+  "display_time": "0725",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "LX9004",
+  "Dest": "KNO",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0725",
+  "display_date": "2026-12-29",
+  "display_time": "0725",
+  "display_terminal": "2",
+  "display_gate": "E24"
  },
  {
   "Flight": "LH7224",
@@ -19797,42 +19785,6 @@ let Gate_Info = `
   "Time": "1240",
   "display_date": "2026-12-29",
   "display_time": "1240",
-  "display_terminal": "3",
-  "display_gate": "A20"
- },
- {
-  "Flight": "VA5638",
-  "Dest": "BLR",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A20"
- },
- {
-  "Flight": "NZ3214",
-  "Dest": "BLR",
-  "AirlineCode": "NZ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A20"
- },
- {
-  "Flight": "AC5843",
-  "Dest": "BLR",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
   "display_terminal": "3",
   "display_gate": "A20"
  },
@@ -19981,16 +19933,16 @@ let Gate_Info = `
   "display_gate": "B2"
  },
  {
-  "Flight": "TR892",
-  "Dest": "CTS",
-  "AirlineCode": "TR",
-  "DTerm": "1",
+  "Flight": "AI8170",
+  "Dest": "ICN",
+  "AirlineCode": "AI",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0610",
+  "Time": "1435",
   "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "1",
-  "display_gate": "D32"
+  "display_time": "1435",
+  "display_terminal": "2",
+  "display_gate": "F42"
  },
  {
   "Flight": "MY386",
@@ -20053,18 +20005,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "GA8821",
-  "Dest": "XMN",
-  "AirlineCode": "GA",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0855",
-  "display_date": "2026-12-29",
-  "display_time": "0855",
-  "display_terminal": "1",
-  "display_gate": "C3"
- },
- {
   "Flight": "UL3338",
   "Dest": "HND",
   "AirlineCode": "UL",
@@ -20075,18 +20015,6 @@ let Gate_Info = `
   "display_time": "0220",
   "display_terminal": "1",
   "display_gate": "D48"
- },
- {
-  "Flight": "MU4902",
-  "Dest": "XMN",
-  "AirlineCode": "MU",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0855",
-  "display_date": "2026-12-29",
-  "display_time": "0855",
-  "display_terminal": "1",
-  "display_gate": "C3"
  },
  {
   "Flight": "TK7566",
@@ -20101,6 +20029,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "SQ166",
+  "Dest": "SAI",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1440",
+  "display_date": "2026-12-29",
+  "display_time": "1440",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
   "Flight": "NH6252",
   "Dest": "LAX",
   "AirlineCode": "NH",
@@ -20111,6 +20051,30 @@ let Gate_Info = `
   "display_time": "0920",
   "display_terminal": "3",
   "display_gate": "B4"
+ },
+ {
+  "Flight": "VA5484",
+  "Dest": "SAI",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1440",
+  "display_date": "2026-12-29",
+  "display_time": "1440",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
+  "Flight": "NZ3486",
+  "Dest": "SAI",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1440",
+  "display_date": "2026-12-29",
+  "display_time": "1440",
+  "display_terminal": "2",
+  "display_gate": "E6"
  },
  {
   "Flight": "KL4092",
@@ -20125,16 +20089,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "UA7992",
-  "Dest": "HND",
-  "AirlineCode": "UA",
+  "Flight": "AI8252",
+  "Dest": "SAI",
+  "AirlineCode": "AI",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1045",
+  "Time": "1440",
   "display_date": "2026-12-29",
-  "display_time": "1045",
+  "display_time": "1440",
   "display_terminal": "2",
-  "display_gate": "E12"
+  "display_gate": "E6"
  },
  {
   "Flight": "TR548",
@@ -20221,16 +20185,16 @@ let Gate_Info = `
   "display_gate": "B2"
  },
  {
-  "Flight": "CX710",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
+  "Flight": "NZ3438",
+  "Dest": "MNL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0730",
+  "Time": "1210",
   "display_date": "2026-12-29",
-  "display_time": "0730",
-  "display_terminal": "4",
-  "display_gate": "G18"
+  "display_time": "1210",
+  "display_terminal": "2",
+  "display_gate": "E27"
  },
  {
   "Flight": "AK702",
@@ -20243,18 +20207,6 @@ let Gate_Info = `
   "display_time": "0855",
   "display_terminal": "4",
   "display_gate": "G2"
- },
- {
-  "Flight": "NZ3438",
-  "Dest": "MNL",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1210",
-  "display_date": "2026-12-29",
-  "display_time": "1210",
-  "display_terminal": "2",
-  "display_gate": "E27"
  },
  {
   "Flight": "QF5189",
@@ -20677,18 +20629,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "CI754",
-  "Dest": "TPE",
-  "AirlineCode": "CI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1425",
-  "display_date": "2026-12-29",
-  "display_time": "1425",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
   "Flight": "UL3392",
   "Dest": "SYD",
   "AirlineCode": "UL",
@@ -20989,18 +20929,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "MU6056",
-  "Dest": "FOC",
-  "AirlineCode": "MU",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1410",
-  "display_date": "2026-12-29",
-  "display_time": "1410",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
   "Flight": "AY5007",
   "Dest": "BNE",
   "AirlineCode": "AY",
@@ -21095,6 +21023,18 @@ let Gate_Info = `
   "display_time": "2015",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "5X167",
+  "Dest": "HKG",
+  "AirlineCode": "5X",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "1",
+  "display_gate": "A6F"
  },
  {
   "Flight": "WS6030",
@@ -21313,18 +21253,6 @@ let Gate_Info = `
   "display_gate": "A18"
  },
  {
-  "Flight": "UA7698",
-  "Dest": "MLE",
-  "AirlineCode": "UA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1005",
-  "display_date": "2026-12-29",
-  "display_time": "1005",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
   "Flight": "SQ432",
   "Dest": "MLE",
   "AirlineCode": "SQ",
@@ -21347,18 +21275,6 @@ let Gate_Info = `
   "display_time": "1955",
   "display_terminal": "1",
   "display_gate": ""
- },
- {
-  "Flight": "CA5260",
-  "Dest": "DPS",
-  "AirlineCode": "CA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0820",
-  "display_date": "2026-12-29",
-  "display_time": "0820",
-  "display_terminal": "2",
-  "display_gate": "A16"
  },
  {
   "Flight": "TR450",
@@ -21385,18 +21301,6 @@ let Gate_Info = `
   "display_gate": "A6F"
  },
  {
-  "Flight": "SQ876",
-  "Dest": "TPE",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0820",
-  "display_date": "2026-12-29",
-  "display_time": "0820",
-  "display_terminal": "3",
-  "display_gate": "B2"
- },
- {
   "Flight": "TR552",
   "Dest": "SGN",
   "AirlineCode": "TR",
@@ -21409,40 +21313,16 @@ let Gate_Info = `
   "display_gate": "C17"
  },
  {
-  "Flight": "AI2381",
-  "Dest": "DEL",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0800",
-  "display_date": "2026-12-29",
-  "display_time": "0800",
-  "display_terminal": "2",
-  "display_gate": "E6"
- },
- {
-  "Flight": "SQ4801",
-  "Dest": "DEL",
+  "Flight": "SQ876",
+  "Dest": "TPE",
   "AirlineCode": "SQ",
-  "DTerm": "2",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0800",
+  "Time": "0820",
   "display_date": "2026-12-29",
-  "display_time": "0800",
-  "display_terminal": "2",
-  "display_gate": "E6"
- },
- {
-  "Flight": "NZ4341",
-  "Dest": "DEL",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0800",
-  "display_date": "2026-12-29",
-  "display_time": "0800",
-  "display_terminal": "2",
-  "display_gate": "E6"
+  "display_time": "0820",
+  "display_terminal": "3",
+  "display_gate": "B2"
  },
  {
   "Flight": "TR118",
@@ -21467,18 +21347,6 @@ let Gate_Info = `
   "display_time": "1955",
   "display_terminal": "1",
   "display_gate": ""
- },
- {
-  "Flight": "CZ352",
-  "Dest": "CAN",
-  "AirlineCode": "CZ",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0800",
-  "display_date": "2026-12-29",
-  "display_time": "0800",
-  "display_terminal": "1",
-  "display_gate": "D43"
  },
  {
   "Flight": "KL4884",
@@ -21661,6 +21529,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "TR570",
+  "Dest": "CEB",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0820",
+  "display_date": "2026-12-29",
+  "display_time": "0820",
+  "display_terminal": "1",
+  "display_gate": "D47"
+ },
+ {
   "Flight": "TR262",
   "Dest": "SUB",
   "AirlineCode": "TR",
@@ -21671,18 +21551,6 @@ let Gate_Info = `
   "display_time": "1700",
   "display_terminal": "1",
   "display_gate": ""
- },
- {
-  "Flight": "UA2",
-  "Dest": "SFO",
-  "AirlineCode": "UA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1010",
-  "display_date": "2026-12-29",
-  "display_time": "1010",
-  "display_terminal": "2",
-  "display_gate": "F50"
  },
  {
   "Flight": "TR206",
@@ -21733,18 +21601,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR490",
-  "Dest": "BKI",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "1",
-  "display_gate": "C11"
- },
- {
   "Flight": "SQ800",
   "Dest": "PEK",
   "AirlineCode": "SQ",
@@ -21793,30 +21649,6 @@ let Gate_Info = `
   "display_gate": "F52"
  },
  {
-  "Flight": "SQ892",
-  "Dest": "HKG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0955",
-  "display_date": "2026-12-29",
-  "display_time": "0955",
-  "display_terminal": "3",
-  "display_gate": "C23"
- },
- {
-  "Flight": "VA5732",
-  "Dest": "HKT",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0900",
-  "display_date": "2026-12-29",
-  "display_time": "0900",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
   "Flight": "VA5786",
   "Dest": "PEK",
   "AirlineCode": "VA",
@@ -21829,18 +21661,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AC5888",
-  "Dest": "HKG",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0955",
-  "display_date": "2026-12-29",
-  "display_time": "0955",
-  "display_terminal": "3",
-  "display_gate": "C23"
- },
- {
   "Flight": "VA5782",
   "Dest": "HKG",
   "AirlineCode": "VA",
@@ -21850,19 +21670,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "0955",
   "display_terminal": "3",
-  "display_gate": "C23"
- },
- {
-  "Flight": "MH5722",
-  "Dest": "KUL",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0705",
-  "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "2",
-  "display_gate": "F35"
+  "display_gate": "B7"
  },
  {
   "Flight": "AI8316",
@@ -21875,18 +21683,6 @@ let Gate_Info = `
   "display_time": "0110",
   "display_terminal": "3",
   "display_gate": "A17"
- },
- {
-  "Flight": "NZ3430",
-  "Dest": "KUL",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F56"
  },
  {
   "Flight": "TR442",
@@ -21923,6 +21719,18 @@ let Gate_Info = `
   "display_time": "2315",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "AI2381",
+  "Dest": "DEL",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0800",
+  "display_date": "2026-12-29",
+  "display_time": "0800",
+  "display_terminal": "2",
+  "display_gate": "E6"
  },
  {
   "Flight": "IB3501",
@@ -22007,18 +21815,6 @@ let Gate_Info = `
   "display_time": "1940",
   "display_terminal": "1",
   "display_gate": ""
- },
- {
-  "Flight": "SQ914",
-  "Dest": "MNL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "D42"
  },
  {
   "Flight": "EK5036",
@@ -22141,16 +21937,16 @@ let Gate_Info = `
   "display_gate": "A15"
  },
  {
-  "Flight": "SQ213",
-  "Dest": "PER",
+  "Flight": "SQ914",
+  "Dest": "MNL",
   "AirlineCode": "SQ",
-  "DTerm": "3",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0715",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "0715",
-  "display_terminal": "3",
-  "display_gate": "B5"
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "D42"
  },
  {
   "Flight": "NQ802",
@@ -22165,18 +21961,6 @@ let Gate_Info = `
   "display_gate": "E12"
  },
  {
-  "Flight": "3Y923",
-  "Dest": "CGK",
-  "AirlineCode": "3Y",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "1",
-  "display_gate": "A6F"
- },
- {
   "Flight": "CI756",
   "Dest": "TPE",
   "AirlineCode": "CI",
@@ -22187,18 +21971,6 @@ let Gate_Info = `
   "display_time": "0200",
   "display_terminal": "3",
   "display_gate": "A13"
- },
- {
-  "Flight": "GA9192",
-  "Dest": "BLR",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A20"
  },
  {
   "Flight": "NZ3476",
@@ -22213,112 +21985,40 @@ let Gate_Info = `
   "display_gate": "F52"
  },
  {
-  "Flight": "PG4718",
-  "Dest": "HKT",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0900",
-  "display_date": "2026-12-29",
-  "display_time": "0900",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
-  "Flight": "SQ154",
-  "Dest": "KTI",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "TR696",
-  "Dest": "CNX",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0900",
-  "display_date": "2026-12-29",
-  "display_time": "0900",
-  "display_terminal": "1",
-  "display_gate": "C19"
- },
- {
-  "Flight": "AC5907",
-  "Dest": "KTI",
+  "Flight": "AC5906",
+  "Dest": "PEN",
   "AirlineCode": "AC",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0740",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "0740",
+  "display_time": "0745",
   "display_terminal": "2",
-  "display_gate": "E10"
+  "display_gate": "F36"
  },
  {
-  "Flight": "AI8242",
-  "Dest": "KTI",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "LH9758",
-  "Dest": "KTI",
-  "AirlineCode": "LH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "NH6288",
-  "Dest": "KTI",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "SQ508",
-  "Dest": "BLR",
+  "Flight": "SQ4801",
+  "Dest": "DEL",
   "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0800",
+  "display_date": "2026-12-29",
+  "display_time": "0800",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
+  "Flight": "ET1332",
+  "Dest": "CAN",
+  "AirlineCode": "ET",
   "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0845",
+  "Time": "0805",
   "display_date": "2026-12-29",
-  "display_time": "0845",
+  "display_time": "0805",
   "display_terminal": "3",
-  "display_gate": "A20"
- },
- {
-  "Flight": "NZ3478",
-  "Dest": "KTI",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "E10"
+  "display_gate": "C20"
  },
  {
   "Flight": "6E1028",
@@ -22345,6 +22045,18 @@ let Gate_Info = `
   "display_gate": "B4"
  },
  {
+  "Flight": "SQ253",
+  "Dest": "DRW",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
   "Flight": "VA5634",
   "Dest": "AMD",
   "AirlineCode": "VA",
@@ -22355,6 +22067,18 @@ let Gate_Info = `
   "display_time": "1840",
   "display_terminal": "3",
   "display_gate": ""
+ },
+ {
+  "Flight": "PG4718",
+  "Dest": "HKT",
+  "AirlineCode": "PG",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0900",
+  "display_date": "2026-12-29",
+  "display_time": "0900",
+  "display_terminal": "2",
+  "display_gate": "F52"
  },
  {
   "Flight": "SK8077",
@@ -22405,42 +22129,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI8162",
-  "Dest": "HND",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0805",
-  "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "2",
-  "display_gate": "E8"
- },
- {
-  "Flight": "SQ223",
-  "Dest": "PER",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0930",
-  "display_date": "2026-12-29",
-  "display_time": "0930",
-  "display_terminal": "3",
-  "display_gate": "B1"
- },
- {
-  "Flight": "FJ5963",
-  "Dest": "HND",
-  "AirlineCode": "FJ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0805",
-  "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "2",
-  "display_gate": "E8"
- },
- {
   "Flight": "TR588",
   "Dest": "MNL",
   "AirlineCode": "TR",
@@ -22477,18 +22165,6 @@ let Gate_Info = `
   "display_gate": "F58"
  },
  {
-  "Flight": "SQ606",
-  "Dest": "ICN",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1435",
-  "display_date": "2026-12-29",
-  "display_time": "1435",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "KL836",
   "Dest": "AMS",
   "AirlineCode": "KL",
@@ -22513,6 +22189,30 @@ let Gate_Info = `
   "display_gate": "F54"
  },
  {
+  "Flight": "SQ952",
+  "Dest": "CGK",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "F40"
+ },
+ {
+  "Flight": "AI8284",
+  "Dest": "CGK",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "F40"
+ },
+ {
   "Flight": "BA15",
   "Dest": "SYD",
   "AirlineCode": "BA",
@@ -22523,6 +22223,18 @@ let Gate_Info = `
   "display_time": "2005",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "VA5822",
+  "Dest": "CGK",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "F40"
  },
  {
   "Flight": "AY5915",
@@ -22573,18 +22285,6 @@ let Gate_Info = `
   "display_gate": "F58"
  },
  {
-  "Flight": "SQ265",
-  "Dest": "BNE",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0705",
-  "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "3",
-  "display_gate": "B1"
- },
- {
   "Flight": "ET1492",
   "Dest": "BKK",
   "AirlineCode": "ET",
@@ -22607,18 +22307,6 @@ let Gate_Info = `
   "display_time": "1655",
   "display_terminal": "3",
   "display_gate": ""
- },
- {
-  "Flight": "TR248",
-  "Dest": "YIA",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0800",
-  "display_date": "2026-12-29",
-  "display_time": "0800",
-  "display_terminal": "1",
-  "display_gate": "D37"
  },
  {
   "Flight": "PG4808",
@@ -22681,6 +22369,18 @@ let Gate_Info = `
   "display_gate": "A2"
  },
  {
+  "Flight": "AI8162",
+  "Dest": "HND",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0805",
+  "display_date": "2026-12-29",
+  "display_time": "0805",
+  "display_terminal": "2",
+  "display_gate": "E8"
+ },
+ {
   "Flight": "SQ7848",
   "Dest": "PVG",
   "AirlineCode": "SQ",
@@ -22705,16 +22405,16 @@ let Gate_Info = `
   "display_gate": "F59"
  },
  {
-  "Flight": "SQ762",
-  "Dest": "RGN",
-  "AirlineCode": "SQ",
+  "Flight": "FJ5963",
+  "Dest": "HND",
+  "AirlineCode": "FJ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0725",
+  "Time": "0805",
   "display_date": "2026-12-29",
-  "display_time": "0725",
+  "display_time": "0805",
   "display_terminal": "2",
-  "display_gate": "F58"
+  "display_gate": "E8"
  },
  {
   "Flight": "ZH240",
@@ -22777,30 +22477,6 @@ let Gate_Info = `
   "display_gate": "F41"
  },
  {
-  "Flight": "SQ184",
-  "Dest": "SGN",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1355",
-  "display_date": "2026-12-29",
-  "display_time": "1355",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5494",
-  "Dest": "SGN",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1355",
-  "display_date": "2026-12-29",
-  "display_time": "1355",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "CI758",
   "Dest": "KHH",
   "AirlineCode": "CI",
@@ -22823,6 +22499,18 @@ let Gate_Info = `
   "display_time": "0245",
   "display_terminal": "3",
   "display_gate": "B3"
+ },
+ {
+  "Flight": "NH6250",
+  "Dest": "HND",
+  "AirlineCode": "NH",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0805",
+  "display_date": "2026-12-29",
+  "display_time": "0805",
+  "display_terminal": "2",
+  "display_gate": "E8"
  },
  {
   "Flight": "TR156",
@@ -22849,16 +22537,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR536",
-  "Dest": "SGN",
-  "AirlineCode": "TR",
-  "DTerm": "1",
+  "Flight": "AI8222",
+  "Dest": "PEN",
+  "AirlineCode": "AI",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0650",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "0650",
-  "display_terminal": "1",
-  "display_gate": "C23"
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F36"
  },
  {
   "Flight": "QF5979",
@@ -22897,30 +22585,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "VA5474",
-  "Dest": "KTI",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "E10"
- },
- {
-  "Flight": "SQ818",
-  "Dest": "CKG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "3",
-  "display_gate": "A21"
- },
- {
   "Flight": "PG4814",
   "Dest": "BKK",
   "AirlineCode": "PG",
@@ -22933,40 +22597,40 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "CA5255",
-  "Dest": "CKG",
-  "AirlineCode": "CA",
-  "DTerm": "3",
+  "Flight": "AA8413",
+  "Dest": "NRT",
+  "AirlineCode": "AA",
+  "DTerm": "1",
   "Date": "2026-12-29",
   "Time": "0815",
   "display_date": "2026-12-29",
   "display_time": "0815",
-  "display_terminal": "3",
-  "display_gate": "A21"
+  "display_terminal": "1",
+  "display_gate": "D36"
  },
  {
-  "Flight": "VA5768",
-  "Dest": "CKG",
-  "AirlineCode": "VA",
-  "DTerm": "3",
+  "Flight": "UL3354",
+  "Dest": "NRT",
+  "AirlineCode": "UL",
+  "DTerm": "1",
   "Date": "2026-12-29",
   "Time": "0815",
   "display_date": "2026-12-29",
   "display_time": "0815",
-  "display_terminal": "3",
-  "display_gate": "A21"
+  "display_terminal": "1",
+  "display_gate": "D36"
  },
  {
-  "Flight": "AI8260",
-  "Dest": "SUB",
-  "AirlineCode": "AI",
-  "DTerm": "2",
+  "Flight": "WS5933",
+  "Dest": "NRT",
+  "AirlineCode": "WS",
+  "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0745",
+  "Time": "0815",
   "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F59"
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D36"
  },
  {
   "Flight": "QF38",
@@ -22979,18 +22643,6 @@ let Gate_Info = `
   "display_time": "2340",
   "display_terminal": "1",
   "display_gate": ""
- },
- {
-  "Flight": "GA9904",
-  "Dest": "SUB",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F59"
  },
  {
   "Flight": "6E4606",
@@ -23089,18 +22741,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "LH7232",
-  "Dest": "SUB",
-  "AirlineCode": "LH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F59"
- },
- {
   "Flight": "FJ5327",
   "Dest": "MEL",
   "AirlineCode": "FJ",
@@ -23185,6 +22825,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "3Y923",
+  "Dest": "CGK",
+  "AirlineCode": "3Y",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "1",
+  "display_gate": "A6F"
+ },
+ {
   "Flight": "AI8142",
   "Dest": "DPS",
   "AirlineCode": "AI",
@@ -23195,6 +22847,18 @@ let Gate_Info = `
   "display_time": "0645",
   "display_terminal": "2",
   "display_gate": "F52"
+ },
+ {
+  "Flight": "SQ154",
+  "Dest": "KTI",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "E10"
  },
  {
   "Flight": "NZ3216",
@@ -23209,6 +22873,30 @@ let Gate_Info = `
   "display_gate": "A19"
  },
  {
+  "Flight": "AC5907",
+  "Dest": "KTI",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "AI8242",
+  "Dest": "KTI",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "E10"
+ },
+ {
   "Flight": "VA5478",
   "Dest": "KTI",
   "AirlineCode": "VA",
@@ -23221,16 +22909,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ934",
-  "Dest": "DPS",
-  "AirlineCode": "SQ",
+  "Flight": "LH9758",
+  "Dest": "KTI",
+  "AirlineCode": "LH",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0645",
+  "Time": "0740",
   "display_date": "2026-12-29",
-  "display_time": "0645",
+  "display_time": "0740",
   "display_terminal": "2",
-  "display_gate": "F52"
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "LX9084",
+  "Dest": "KTI",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "E10"
  },
  {
   "Flight": "SQ237",
@@ -23245,16 +22945,28 @@ let Gate_Info = `
   "display_gate": "A4"
  },
  {
-  "Flight": "SQ910",
-  "Dest": "MNL",
-  "AirlineCode": "SQ",
+  "Flight": "NH6288",
+  "Dest": "KTI",
+  "AirlineCode": "NH",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0905",
+  "Time": "0740",
   "display_date": "2026-12-29",
-  "display_time": "0905",
+  "display_time": "0740",
   "display_terminal": "2",
-  "display_gate": "E28"
+  "display_gate": "E10"
+ },
+ {
+  "Flight": "NZ3478",
+  "Dest": "KTI",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0740",
+  "display_date": "2026-12-29",
+  "display_time": "0740",
+  "display_terminal": "2",
+  "display_gate": "E10"
  },
  {
   "Flight": "SQ516",
@@ -23269,100 +22981,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "GA9740",
-  "Dest": "DPS",
-  "AirlineCode": "GA",
+  "Flight": "VA5474",
+  "Dest": "KTI",
+  "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0645",
+  "Time": "0740",
   "display_date": "2026-12-29",
-  "display_time": "0645",
+  "display_time": "0740",
   "display_terminal": "2",
-  "display_gate": "F52"
+  "display_gate": "E10"
  },
  {
-  "Flight": "LX9004",
-  "Dest": "KNO",
-  "AirlineCode": "LX",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0725",
-  "display_date": "2026-12-29",
-  "display_time": "0725",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "NZ3232",
-  "Dest": "PEN",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
+  "Flight": "SQ422",
+  "Dest": "BOM",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
   "Date": "2026-12-29",
   "Time": "0745",
   "display_date": "2026-12-29",
   "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "TG404",
-  "Dest": "BKK",
-  "AirlineCode": "TG",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1225",
-  "display_date": "2026-12-29",
-  "display_time": "1225",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "MH5738",
-  "Dest": "PEN",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "PG4804",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1225",
-  "display_date": "2026-12-29",
-  "display_time": "1225",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "LX9056",
-  "Dest": "PEN",
-  "AirlineCode": "LX",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "TR624",
-  "Dest": "BKK",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "1",
-  "display_gate": "C13"
+  "display_terminal": "3",
+  "display_gate": "B10"
  },
  {
   "Flight": "TG402",
@@ -23377,6 +23017,30 @@ let Gate_Info = `
   "display_gate": "E20"
  },
  {
+  "Flight": "KU6932",
+  "Dest": "BKK",
+  "AirlineCode": "KU",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "E20"
+ },
+ {
+  "Flight": "TG404",
+  "Dest": "BKK",
+  "AirlineCode": "TG",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1225",
+  "display_date": "2026-12-29",
+  "display_time": "1225",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
   "Flight": "OS8612",
   "Dest": "BKK",
   "AirlineCode": "OS",
@@ -23389,28 +23053,16 @@ let Gate_Info = `
   "display_gate": "E20"
  },
  {
-  "Flight": "SQ253",
-  "Dest": "DRW",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
+  "Flight": "PG4804",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0840",
+  "Time": "1225",
   "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "TR58",
-  "Dest": "MEL",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0145",
-  "display_date": "2026-12-29",
-  "display_time": "0145",
-  "display_terminal": "1",
-  "display_gate": "C15"
+  "display_time": "1225",
+  "display_terminal": "2",
+  "display_gate": "E24"
  },
  {
   "Flight": "PG4802",
@@ -23423,6 +23075,30 @@ let Gate_Info = `
   "display_time": "0815",
   "display_terminal": "2",
   "display_gate": "E20"
+ },
+ {
+  "Flight": "TR624",
+  "Dest": "BKK",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "1",
+  "display_gate": "C13"
+ },
+ {
+  "Flight": "TR58",
+  "Dest": "MEL",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0145",
+  "display_date": "2026-12-29",
+  "display_time": "0145",
+  "display_terminal": "1",
+  "display_gate": "C15"
  },
  {
   "Flight": "6E1008",
@@ -23449,18 +23125,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AC5881",
-  "Dest": "LAX",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0920",
-  "display_date": "2026-12-29",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "B4"
- },
- {
   "Flight": "EY7317",
   "Dest": "SGN",
   "AirlineCode": "EY",
@@ -23483,18 +23147,6 @@ let Gate_Info = `
   "display_time": "2045",
   "display_terminal": "3",
   "display_gate": ""
- },
- {
-  "Flight": "FJ5947",
-  "Dest": "LAX",
-  "AirlineCode": "FJ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0920",
-  "display_date": "2026-12-29",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "B4"
  },
  {
   "Flight": "K63656",
@@ -23521,18 +23173,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "NH842",
-  "Dest": "HND",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1045",
-  "display_date": "2026-12-29",
-  "display_time": "1045",
-  "display_terminal": "2",
-  "display_gate": "E12"
- },
- {
   "Flight": "SQ994",
   "Dest": "KNO",
   "AirlineCode": "SQ",
@@ -23557,28 +23197,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "NZ3486",
-  "Dest": "SAI",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1440",
-  "display_date": "2026-12-29",
-  "display_time": "1440",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ912",
-  "Dest": "MNL",
+  "Flight": "SQ203",
+  "Dest": "CNS",
   "AirlineCode": "SQ",
-  "DTerm": "2",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "1210",
+  "Time": "0835",
   "display_date": "2026-12-29",
-  "display_time": "1210",
-  "display_terminal": "2",
-  "display_gate": "E27"
+  "display_time": "0835",
+  "display_terminal": "3",
+  "display_gate": "A19"
  },
  {
   "Flight": "CA5271",
@@ -23641,18 +23269,6 @@ let Gate_Info = `
   "display_gate": "A21"
  },
  {
-  "Flight": "GA9880",
-  "Dest": "SUB",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1410",
-  "display_date": "2026-12-29",
-  "display_time": "1410",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "VA5694",
   "Dest": "KNO",
   "AirlineCode": "VA",
@@ -23665,16 +23281,40 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI8138",
-  "Dest": "DAD",
-  "AirlineCode": "AI",
-  "DTerm": "2",
+  "Flight": "SQ802",
+  "Dest": "PEK",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0910",
+  "Time": "0845",
   "display_date": "2026-12-29",
-  "display_time": "0910",
-  "display_terminal": "2",
-  "display_gate": "E24"
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "AI8318",
+  "Dest": "PEK",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "CA5284",
+  "Dest": "PEK",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A13"
  },
  {
   "Flight": "AK704",
@@ -23689,6 +23329,42 @@ let Gate_Info = `
   "display_gate": "G9"
  },
  {
+  "Flight": "VA5742",
+  "Dest": "PEK",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A13"
+ },
+ {
+  "Flight": "SQ108",
+  "Dest": "KUL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
+ },
+ {
+  "Flight": "MH5724",
+  "Dest": "KUL",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
+ },
+ {
   "Flight": "CA7984",
   "Dest": "SZX",
   "AirlineCode": "CA",
@@ -23699,6 +23375,18 @@ let Gate_Info = `
   "display_time": "1825",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "SK8053",
+  "Dest": "KUL",
+  "AirlineCode": "SK",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
  },
  {
   "Flight": "VJ812",
@@ -23749,18 +23437,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "VA5742",
-  "Dest": "PEK",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
   "Flight": "VN3142",
   "Dest": "DAD",
   "AirlineCode": "VN",
@@ -23770,19 +23446,19 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F50"
  },
  {
-  "Flight": "TR608",
-  "Dest": "BKK",
+  "Flight": "TR264",
+  "Dest": "SUB",
   "AirlineCode": "TR",
   "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0640",
+  "Time": "0730",
   "display_date": "2026-12-29",
-  "display_time": "0640",
+  "display_time": "0730",
   "display_terminal": "1",
-  "display_gate": "C17"
+  "display_gate": "D44"
  },
  {
   "Flight": "VJ984",
@@ -23797,6 +23473,18 @@ let Gate_Info = `
   "display_gate": "G9"
  },
  {
+  "Flight": "ID7156",
+  "Dest": "CGK",
+  "AirlineCode": "ID",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1445",
+  "display_date": "2026-12-29",
+  "display_time": "1445",
+  "display_terminal": "4",
+  "display_gate": "G16"
+ },
+ {
   "Flight": "SQ122",
   "Dest": "KUL",
   "AirlineCode": "SQ",
@@ -23807,6 +23495,18 @@ let Gate_Info = `
   "display_time": "1620",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "OD9112",
+  "Dest": "CGK",
+  "AirlineCode": "OD",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1445",
+  "display_date": "2026-12-29",
+  "display_time": "1445",
+  "display_terminal": "4",
+  "display_gate": "G16"
  },
  {
   "Flight": "AF181",
@@ -23857,6 +23557,42 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "AK700",
+  "Dest": "KUL",
+  "AirlineCode": "AK",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "0755",
+  "display_date": "2026-12-29",
+  "display_time": "0755",
+  "display_terminal": "4",
+  "display_gate": "G10"
+ },
+ {
+  "Flight": "SQ600",
+  "Dest": "ICN",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0830",
+  "display_date": "2026-12-29",
+  "display_time": "0830",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "VA5670",
+  "Dest": "ICN",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0830",
+  "display_date": "2026-12-29",
+  "display_time": "0830",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
   "Flight": "LH781",
   "Dest": "FRA",
   "AirlineCode": "LH",
@@ -23893,33 +23629,9 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ164",
-  "Dest": "SAI",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
   "Flight": "VA5482",
   "Dest": "SAI",
   "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
-  "Flight": "NZ3484",
-  "Dest": "SAI",
-  "AirlineCode": "NZ",
   "DTerm": "2",
   "Date": "2026-12-29",
   "Time": "0840",
@@ -23953,42 +23665,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ950",
-  "Dest": "CGK",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0650",
-  "display_date": "2026-12-29",
-  "display_time": "0650",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "NZ3462",
-  "Dest": "SGN",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1355",
-  "display_date": "2026-12-29",
-  "display_time": "1355",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "VN3418",
-  "Dest": "SGN",
-  "AirlineCode": "VN",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1355",
-  "display_date": "2026-12-29",
-  "display_time": "1355",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "IX657",
   "Dest": "TRZ",
   "AirlineCode": "IX",
@@ -24001,9 +23677,117 @@ let Gate_Info = `
   "display_gate": "F56"
  },
  {
+  "Flight": "FX6071",
+  "Dest": "PEN",
+  "AirlineCode": "FX",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1755",
+  "display_date": "2026-12-29",
+  "display_time": "1755",
+  "display_terminal": "1",
+  "display_gate": ""
+ },
+ {
+  "Flight": "FY7330",
+  "Dest": "KUL",
+  "AirlineCode": "FY",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1115",
+  "display_date": "2026-12-29",
+  "display_time": "1115",
+  "display_terminal": "2",
+  "display_gate": "F36"
+ },
+ {
+  "Flight": "8B142",
+  "Dest": "CGK",
+  "AirlineCode": "8B",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "2120",
+  "display_date": "2026-12-29",
+  "display_time": "2120",
+  "display_terminal": "4",
+  "display_gate": ""
+ },
+ {
+  "Flight": "TR484",
+  "Dest": "IPH",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1120",
+  "display_date": "2026-12-29",
+  "display_time": "1120",
+  "display_terminal": "1",
+  "display_gate": "C16"
+ },
+ {
+  "Flight": "GA8821",
+  "Dest": "XMN",
+  "AirlineCode": "GA",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0855",
+  "display_date": "2026-12-29",
+  "display_time": "0855",
+  "display_terminal": "1",
+  "display_gate": "C3"
+ },
+ {
+  "Flight": "MU4902",
+  "Dest": "XMN",
+  "AirlineCode": "MU",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0855",
+  "display_date": "2026-12-29",
+  "display_time": "0855",
+  "display_terminal": "1",
+  "display_gate": "C3"
+ },
+ {
+  "Flight": "SQ728",
+  "Dest": "HKT",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0900",
+  "display_date": "2026-12-29",
+  "display_time": "0900",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "VA5732",
+  "Dest": "HKT",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0900",
+  "display_date": "2026-12-29",
+  "display_time": "0900",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
   "Flight": "SQ172",
   "Dest": "DAD",
   "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0910",
+  "display_date": "2026-12-29",
+  "display_time": "0910",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
+  "Flight": "AI8138",
+  "Dest": "DAD",
+  "AirlineCode": "AI",
   "DTerm": "2",
   "Date": "2026-12-29",
   "Time": "0910",
@@ -24061,170 +23845,14 @@ let Gate_Info = `
   "display_gate": "E24"
  },
  {
-  "Flight": "AI8124",
-  "Dest": "CGK",
-  "AirlineCode": "AI",
+  "Flight": "VN3092",
+  "Dest": "DAD",
+  "AirlineCode": "VN",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0650",
+  "Time": "0910",
   "display_date": "2026-12-29",
-  "display_time": "0650",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "GA8950",
-  "Dest": "CGK",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0650",
-  "display_date": "2026-12-29",
-  "display_time": "0650",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "FX6071",
-  "Dest": "PEN",
-  "AirlineCode": "FX",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1755",
-  "display_date": "2026-12-29",
-  "display_time": "1755",
-  "display_terminal": "1",
-  "display_gate": ""
- },
- {
-  "Flight": "FY7330",
-  "Dest": "KUL",
-  "AirlineCode": "FY",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1115",
-  "display_date": "2026-12-29",
-  "display_time": "1115",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "VA5818",
-  "Dest": "CGK",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0650",
-  "display_date": "2026-12-29",
-  "display_time": "0650",
-  "display_terminal": "2",
-  "display_gate": "E28"
- },
- {
-  "Flight": "GA8952",
-  "Dest": "CGK",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "F40"
- },
- {
-  "Flight": "8B142",
-  "Dest": "CGK",
-  "AirlineCode": "8B",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "2120",
-  "display_date": "2026-12-29",
-  "display_time": "2120",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "TR484",
-  "Dest": "IPH",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1120",
-  "display_date": "2026-12-29",
-  "display_time": "1120",
-  "display_terminal": "1",
-  "display_gate": "C16"
- },
- {
-  "Flight": "PG4716",
-  "Dest": "HKT",
-  "AirlineCode": "PG",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
-  "Flight": "VA5730",
-  "Dest": "HKT",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
-  "Flight": "SQ106",
-  "Dest": "KUL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "VA5426",
-  "Dest": "KUL",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "SK8023",
-  "Dest": "KUL",
-  "AirlineCode": "SK",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "NZ3490",
-  "Dest": "HKT",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0655",
-  "display_date": "2026-12-29",
-  "display_time": "0655",
+  "display_time": "0910",
   "display_terminal": "2",
   "display_gate": "E24"
  },
@@ -24241,6 +23869,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "SQ726",
+  "Dest": "HKT",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
   "Flight": "TR626",
   "Dest": "BKK",
   "AirlineCode": "TR",
@@ -24251,6 +23891,18 @@ let Gate_Info = `
   "display_time": "1650",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "SQ706",
+  "Dest": "BKK",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0700",
+  "display_date": "2026-12-29",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "F50"
  },
  {
   "Flight": "TK9340",
@@ -24265,9 +23917,33 @@ let Gate_Info = `
   "display_gate": "F41"
  },
  {
-  "Flight": "SQ706",
+  "Flight": "AC5893",
+  "Dest": "HKT",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "JU8340",
+  "Dest": "DOH",
+  "AirlineCode": "JU",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0315",
+  "display_date": "2026-12-29",
+  "display_time": "0315",
+  "display_terminal": "1",
+  "display_gate": "D49"
+ },
+ {
+  "Flight": "NZ3446",
   "Dest": "BKK",
-  "AirlineCode": "SQ",
+  "AirlineCode": "NZ",
   "DTerm": "2",
   "Date": "2026-12-29",
   "Time": "0700",
@@ -24289,40 +23965,16 @@ let Gate_Info = `
   "display_gate": "F41"
  },
  {
-  "Flight": "NZ3446",
-  "Dest": "BKK",
-  "AirlineCode": "NZ",
+  "Flight": "PG4716",
+  "Dest": "HKT",
+  "AirlineCode": "PG",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0700",
+  "Time": "0815",
   "display_date": "2026-12-29",
-  "display_time": "0700",
+  "display_time": "0815",
   "display_terminal": "2",
-  "display_gate": "F50"
- },
- {
-  "Flight": "JU8340",
-  "Dest": "DOH",
-  "AirlineCode": "JU",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0315",
-  "display_date": "2026-12-29",
-  "display_time": "0315",
-  "display_terminal": "1",
-  "display_gate": "D49"
- },
- {
-  "Flight": "VN3646",
-  "Dest": "HAN",
-  "AirlineCode": "VN",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0905",
-  "display_date": "2026-12-29",
-  "display_time": "0905",
-  "display_terminal": "2",
-  "display_gate": "F41"
+  "display_gate": "F52"
  },
  {
   "Flight": "AC5887",
@@ -24337,6 +23989,30 @@ let Gate_Info = `
   "display_gate": "F50"
  },
  {
+  "Flight": "VN3646",
+  "Dest": "HAN",
+  "AirlineCode": "VN",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0905",
+  "display_date": "2026-12-29",
+  "display_time": "0905",
+  "display_terminal": "2",
+  "display_gate": "F41"
+ },
+ {
+  "Flight": "VA5730",
+  "Dest": "HKT",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
   "Flight": "BR216",
   "Dest": "TPE",
   "AirlineCode": "BR",
@@ -24349,16 +24025,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "PG4702",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
-  "DTerm": "2",
+  "Flight": "VA5764",
+  "Dest": "HKG",
+  "AirlineCode": "VA",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0700",
+  "Time": "0720",
   "display_date": "2026-12-29",
-  "display_time": "0700",
-  "display_terminal": "2",
-  "display_gate": "F50"
+  "display_time": "0720",
+  "display_terminal": "3",
+  "display_gate": "A14"
  },
  {
   "Flight": "AI7060",
@@ -24385,18 +24061,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "VA5758",
-  "Dest": "PVG",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0920",
-  "display_date": "2026-12-29",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "A10"
- },
- {
   "Flight": "VN3680",
   "Dest": "HAN",
   "AirlineCode": "VN",
@@ -24409,16 +24073,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "LX9066",
-  "Dest": "BKK",
-  "AirlineCode": "LX",
+  "Flight": "SQ106",
+  "Dest": "KUL",
+  "AirlineCode": "SQ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0700",
+  "Time": "0825",
   "display_date": "2026-12-29",
-  "display_time": "0700",
+  "display_time": "0825",
   "display_terminal": "2",
-  "display_gate": "F50"
+  "display_gate": "F56"
  },
  {
   "Flight": "TR186",
@@ -24433,16 +24097,16 @@ let Gate_Info = `
   "display_gate": "D42"
  },
  {
-  "Flight": "VA5734",
-  "Dest": "HKT",
+  "Flight": "VA5426",
+  "Dest": "KUL",
   "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0655",
+  "Time": "0825",
   "display_date": "2026-12-29",
-  "display_time": "0655",
+  "display_time": "0825",
   "display_terminal": "2",
-  "display_gate": "E24"
+  "display_gate": "F56"
  },
  {
   "Flight": "SQ8358",
@@ -24457,40 +24121,16 @@ let Gate_Info = `
   "display_gate": "D42"
  },
  {
-  "Flight": "JL712",
-  "Dest": "NRT",
-  "AirlineCode": "JL",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
-  "Flight": "LX9090",
-  "Dest": "HKT",
-  "AirlineCode": "LX",
+  "Flight": "SK8023",
+  "Dest": "KUL",
+  "AirlineCode": "SK",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0655",
+  "Time": "0825",
   "display_date": "2026-12-29",
-  "display_time": "0655",
+  "display_time": "0825",
   "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "AA8413",
-  "Dest": "NRT",
-  "AirlineCode": "AA",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
+  "display_gate": "F56"
  },
  {
   "Flight": "AY6454",
@@ -24529,16 +24169,16 @@ let Gate_Info = `
   "display_gate": "E12"
  },
  {
-  "Flight": "VA5716",
-  "Dest": "BKK",
-  "AirlineCode": "VA",
+  "Flight": "AI8188",
+  "Dest": "KUL",
+  "AirlineCode": "AI",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0700",
+  "Time": "0825",
   "display_date": "2026-12-29",
-  "display_time": "0700",
+  "display_time": "0825",
   "display_terminal": "2",
-  "display_gate": "F50"
+  "display_gate": "F56"
  },
  {
   "Flight": "QF5486",
@@ -24577,6 +24217,18 @@ let Gate_Info = `
   "display_gate": "A19"
  },
  {
+  "Flight": "MH5854",
+  "Dest": "KUL",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0825",
+  "display_date": "2026-12-29",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
   "Flight": "AC5905",
   "Dest": "KUL",
   "AirlineCode": "AC",
@@ -24589,16 +24241,16 @@ let Gate_Info = `
   "display_gate": "F35"
  },
  {
-  "Flight": "SQ990",
-  "Dest": "KNO",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
+  "Flight": "TR874",
+  "Dest": "NRT",
+  "AirlineCode": "TR",
+  "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0725",
+  "Time": "0830",
   "display_date": "2026-12-29",
-  "display_time": "0725",
-  "display_terminal": "2",
-  "display_gate": "E24"
+  "display_time": "0830",
+  "display_terminal": "1",
+  "display_gate": "D46"
  },
  {
   "Flight": "QF82",
@@ -24613,30 +24265,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI8182",
-  "Dest": "KNO",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0725",
-  "display_date": "2026-12-29",
-  "display_time": "0725",
-  "display_terminal": "2",
-  "display_gate": "E24"
- },
- {
-  "Flight": "AI8284",
-  "Dest": "CGK",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "F40"
- },
- {
   "Flight": "JL38",
   "Dest": "HND",
   "AirlineCode": "JL",
@@ -24649,16 +24277,16 @@ let Gate_Info = `
   "display_gate": "D48"
  },
  {
-  "Flight": "NH6250",
-  "Dest": "HND",
-  "AirlineCode": "NH",
+  "Flight": "VA5452",
+  "Dest": "PEN",
+  "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0805",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "0805",
+  "display_time": "0745",
   "display_terminal": "2",
-  "display_gate": "E8"
+  "display_gate": "F36"
  },
  {
   "Flight": "OD808",
@@ -24683,6 +24311,18 @@ let Gate_Info = `
   "display_time": "1700",
   "display_terminal": "3",
   "display_gate": ""
+ },
+ {
+  "Flight": "MH5738",
+  "Dest": "PEN",
+  "AirlineCode": "MH",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0745",
+  "display_date": "2026-12-29",
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F36"
  },
  {
   "Flight": "FJ5949",
@@ -24733,28 +24373,28 @@ let Gate_Info = `
   "display_gate": "G7"
  },
  {
-  "Flight": "AC5857",
-  "Dest": "BKK",
-  "AirlineCode": "AC",
+  "Flight": "LX9056",
+  "Dest": "PEN",
+  "AirlineCode": "LX",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0915",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "0915",
+  "display_time": "0745",
   "display_terminal": "2",
-  "display_gate": "E11"
+  "display_gate": "F36"
  },
  {
-  "Flight": "VA5718",
-  "Dest": "BKK",
-  "AirlineCode": "VA",
-  "DTerm": "2",
+  "Flight": "TR42",
+  "Dest": "SYD",
+  "AirlineCode": "TR",
+  "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0915",
+  "Time": "0755",
   "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "E11"
+  "display_time": "0755",
+  "display_terminal": "1",
+  "display_gate": "C26"
  },
  {
   "Flight": "SQ221",
@@ -24793,6 +24433,18 @@ let Gate_Info = `
   "display_gate": "B2"
  },
  {
+  "Flight": "NZ4341",
+  "Dest": "DEL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0800",
+  "display_date": "2026-12-29",
+  "display_time": "0800",
+  "display_terminal": "2",
+  "display_gate": "E6"
+ },
+ {
   "Flight": "NZ3382",
   "Dest": "DEL",
   "AirlineCode": "NZ",
@@ -24829,16 +24481,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "NZ3470",
-  "Dest": "DAD",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
+  "Flight": "SQ508",
+  "Dest": "BLR",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "1410",
+  "Time": "0845",
   "display_date": "2026-12-29",
-  "display_time": "1410",
-  "display_terminal": "2",
-  "display_gate": ""
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A20"
  },
  {
   "Flight": "TP8400",
@@ -24853,6 +24505,18 @@ let Gate_Info = `
   "display_gate": "B2"
  },
  {
+  "Flight": "VA5638",
+  "Dest": "BLR",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A20"
+ },
+ {
   "Flight": "TR694",
   "Dest": "USM",
   "AirlineCode": "TR",
@@ -24863,6 +24527,30 @@ let Gate_Info = `
   "display_time": "1630",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "NZ3214",
+  "Dest": "BLR",
+  "AirlineCode": "NZ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A20"
+ },
+ {
+  "Flight": "GA9192",
+  "Dest": "BLR",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A20"
  },
  {
   "Flight": "GA9836",
@@ -24877,16 +24565,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR570",
-  "Dest": "CEB",
-  "AirlineCode": "TR",
-  "DTerm": "1",
+  "Flight": "AC5843",
+  "Dest": "BLR",
+  "AirlineCode": "AC",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0820",
+  "Time": "0845",
   "display_date": "2026-12-29",
-  "display_time": "0820",
-  "display_terminal": "1",
-  "display_gate": "D47"
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A20"
+ },
+ {
+  "Flight": "AI8280",
+  "Dest": "BLR",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0845",
+  "display_date": "2026-12-29",
+  "display_time": "0845",
+  "display_terminal": "3",
+  "display_gate": "A20"
  },
  {
   "Flight": "SQ632",
@@ -24901,6 +24601,42 @@ let Gate_Info = `
   "display_gate": "E8"
  },
  {
+  "Flight": "AI8326",
+  "Dest": "PVG",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0920",
+  "display_date": "2026-12-29",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "A10"
+ },
+ {
+  "Flight": "SQ818",
+  "Dest": "CKG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "3",
+  "display_gate": "A21"
+ },
+ {
+  "Flight": "VA5768",
+  "Dest": "CKG",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "3",
+  "display_gate": "A21"
+ },
+ {
   "Flight": "SQ114",
   "Dest": "KUL",
   "AirlineCode": "SQ",
@@ -24913,16 +24649,16 @@ let Gate_Info = `
   "display_gate": "E10"
  },
  {
-  "Flight": "SQ724",
-  "Dest": "HKT",
-  "AirlineCode": "SQ",
+  "Flight": "UA7992",
+  "Dest": "HND",
+  "AirlineCode": "UA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0655",
+  "Time": "1045",
   "display_date": "2026-12-29",
-  "display_time": "0655",
+  "display_time": "1045",
   "display_terminal": "2",
-  "display_gate": "E24"
+  "display_gate": "E12"
  },
  {
   "Flight": "SQ26",
@@ -24973,6 +24709,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "BS308",
+  "Dest": "DAC",
+  "AirlineCode": "BS",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0530",
+  "display_date": "2026-12-29",
+  "display_time": "0715",
+  "display_terminal": "3",
+  "display_gate": "A7"
+ },
+ {
   "Flight": "LH9763",
   "Dest": "JFK",
   "AirlineCode": "LH",
@@ -24995,6 +24743,18 @@ let Gate_Info = `
   "display_time": "2000",
   "display_terminal": "3",
   "display_gate": ""
+ },
+ {
+  "Flight": "SQ874",
+  "Dest": "HKG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0720",
+  "display_date": "2026-12-29",
+  "display_time": "0720",
+  "display_terminal": "3",
+  "display_gate": "A14"
  },
  {
   "Flight": "OD811",
@@ -25021,16 +24781,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AK1722",
-  "Dest": "PEN",
-  "AirlineCode": "AK",
-  "DTerm": "4",
+  "Flight": "SQ922",
+  "Dest": "SUB",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1350",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "1350",
-  "display_terminal": "4",
-  "display_gate": ""
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "AI8260",
+  "Dest": "SUB",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0745",
+  "display_date": "2026-12-29",
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F59"
  },
  {
   "Flight": "KL4892",
@@ -25057,16 +24829,40 @@ let Gate_Info = `
   "display_gate": "G8"
  },
  {
-  "Flight": "5X167",
-  "Dest": "HKG",
-  "AirlineCode": "5X",
-  "DTerm": "1",
+  "Flight": "GA9904",
+  "Dest": "SUB",
+  "AirlineCode": "GA",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0845",
+  "Time": "0745",
   "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "1",
-  "display_gate": "A6F"
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "AK1722",
+  "Dest": "PEN",
+  "AirlineCode": "AK",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1350",
+  "display_date": "2026-12-29",
+  "display_time": "1350",
+  "display_terminal": "4",
+  "display_gate": "G10"
+ },
+ {
+  "Flight": "LH7232",
+  "Dest": "SUB",
+  "AirlineCode": "LH",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0745",
+  "display_date": "2026-12-29",
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F59"
  },
  {
   "Flight": "AI8306",
@@ -25117,6 +24913,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "LX9240",
+  "Dest": "SUB",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0745",
+  "display_date": "2026-12-29",
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F59"
+ },
+ {
   "Flight": "PG4724",
   "Dest": "HKT",
   "AirlineCode": "PG",
@@ -25139,6 +24947,30 @@ let Gate_Info = `
   "display_time": "1835",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "CZ352",
+  "Dest": "CAN",
+  "AirlineCode": "CZ",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0800",
+  "display_date": "2026-12-29",
+  "display_time": "0800",
+  "display_terminal": "1",
+  "display_gate": "D43"
+ },
+ {
+  "Flight": "SQ620",
+  "Dest": "KIX",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0825",
+  "display_date": "2026-12-29",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "F60"
  },
  {
   "Flight": "SQ322",
@@ -25189,6 +25021,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "TR696",
+  "Dest": "CNX",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0900",
+  "display_date": "2026-12-29",
+  "display_time": "0900",
+  "display_terminal": "1",
+  "display_gate": "C19"
+ },
+ {
   "Flight": "MH5806",
   "Dest": "ZRH",
   "AirlineCode": "MH",
@@ -25201,6 +25045,18 @@ let Gate_Info = `
   "display_gate": "A14"
  },
  {
+  "Flight": "TR462",
+  "Dest": "IPH",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0645",
+  "display_date": "2026-12-29",
+  "display_time": "0645",
+  "display_terminal": "1",
+  "display_gate": "D41"
+ },
+ {
   "Flight": "VA5476",
   "Dest": "KTI",
   "AirlineCode": "VA",
@@ -25210,7 +25066,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1245",
   "display_terminal": "2",
-  "display_gate": "F56"
+  "display_gate": "F52"
  },
  {
   "Flight": "AC7611",
@@ -25309,18 +25165,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "KE363",
-  "Dest": "PEN",
-  "AirlineCode": "KE",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "0755",
-  "display_date": "2026-12-29",
-  "display_time": "1745",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
   "Flight": "OQ2096",
   "Dest": "CKG",
   "AirlineCode": "OQ",
@@ -25330,7 +25174,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1435",
   "display_terminal": "1",
-  "display_gate": ""
+  "display_gate": "D41"
  },
  {
   "Flight": "GA9206",
@@ -25345,18 +25189,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TK55",
-  "Dest": "IST",
-  "AirlineCode": "TK",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "2315",
-  "display_date": "2026-12-29",
-  "display_time": "2315",
-  "display_terminal": "1",
-  "display_gate": ""
- },
- {
   "Flight": "CZ2096",
   "Dest": "CKG",
   "AirlineCode": "CZ",
@@ -25365,6 +25197,18 @@ let Gate_Info = `
   "Time": "1435",
   "display_date": "2026-12-29",
   "display_time": "1435",
+  "display_terminal": "1",
+  "display_gate": "D41"
+ },
+ {
+  "Flight": "TK55",
+  "Dest": "IST",
+  "AirlineCode": "TK",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "2315",
+  "display_date": "2026-12-29",
+  "display_time": "2315",
   "display_terminal": "1",
   "display_gate": ""
  },
@@ -25417,6 +25261,18 @@ let Gate_Info = `
   "display_gate": "F36"
  },
  {
+  "Flight": "AC5857",
+  "Dest": "BKK",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
   "Flight": "UL3304",
   "Dest": "RGN",
   "AirlineCode": "UL",
@@ -25427,18 +25283,6 @@ let Gate_Info = `
   "display_time": "1345",
   "display_terminal": "2",
   "display_gate": "F36"
- },
- {
-  "Flight": "TR590",
-  "Dest": "MNL",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1435",
-  "display_date": "2026-12-29",
-  "display_time": "1435",
-  "display_terminal": "1",
-  "display_gate": ""
  },
  {
   "Flight": "VN662",
@@ -25489,6 +25333,18 @@ let Gate_Info = `
   "display_gate": "C20"
  },
  {
+  "Flight": "VA5734",
+  "Dest": "HKT",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0655",
+  "display_date": "2026-12-29",
+  "display_time": "0655",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
   "Flight": "JX772",
   "Dest": "TPE",
   "AirlineCode": "JX",
@@ -25498,7 +25354,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1445",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E27"
  },
  {
   "Flight": "SQ297",
@@ -25681,6 +25537,30 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "VA5718",
+  "Dest": "BKK",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "TR608",
+  "Dest": "BKK",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0640",
+  "display_date": "2026-12-29",
+  "display_time": "0640",
+  "display_terminal": "1",
+  "display_gate": "C17"
+ },
+ {
   "Flight": "TG7335",
   "Dest": "USM",
   "AirlineCode": "TG",
@@ -25705,16 +25585,28 @@ let Gate_Info = `
   "display_gate": "C17"
  },
  {
-  "Flight": "LX9084",
-  "Dest": "KTI",
-  "AirlineCode": "LX",
+  "Flight": "SQ184",
+  "Dest": "SGN",
+  "AirlineCode": "SQ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0740",
+  "Time": "1355",
   "display_date": "2026-12-29",
-  "display_time": "0740",
+  "display_time": "1355",
   "display_terminal": "2",
-  "display_gate": "E10"
+  "display_gate": "F59"
+ },
+ {
+  "Flight": "AI8256",
+  "Dest": "SGN",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1355",
+  "display_date": "2026-12-29",
+  "display_time": "1355",
+  "display_terminal": "2",
+  "display_gate": "F59"
  },
  {
   "Flight": "FM844",
@@ -25729,40 +25621,28 @@ let Gate_Info = `
   "display_gate": "B2"
  },
  {
-  "Flight": "AC5865",
-  "Dest": "KUL",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "D41"
- },
- {
-  "Flight": "NZ3408",
-  "Dest": "KUL",
+  "Flight": "NZ3462",
+  "Dest": "SGN",
   "AirlineCode": "NZ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0915",
+  "Time": "1355",
   "display_date": "2026-12-29",
-  "display_time": "0915",
+  "display_time": "1355",
   "display_terminal": "2",
-  "display_gate": "D41"
+  "display_gate": "F59"
  },
  {
-  "Flight": "SK8053",
-  "Dest": "KUL",
-  "AirlineCode": "SK",
+  "Flight": "VA5494",
+  "Dest": "SGN",
+  "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0915",
+  "Time": "1355",
   "display_date": "2026-12-29",
-  "display_time": "0915",
+  "display_time": "1355",
   "display_terminal": "2",
-  "display_gate": "D41"
+  "display_gate": "F59"
  },
  {
   "Flight": "8B154",
@@ -25789,28 +25669,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "UA7700",
-  "Dest": "KUL",
-  "AirlineCode": "UA",
+  "Flight": "VN3418",
+  "Dest": "SGN",
+  "AirlineCode": "VN",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0915",
+  "Time": "1355",
   "display_date": "2026-12-29",
-  "display_time": "0915",
+  "display_time": "1355",
   "display_terminal": "2",
-  "display_gate": "D41"
- },
- {
-  "Flight": "VA5428",
-  "Dest": "KUL",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "D41"
+  "display_gate": "F59"
  },
  {
   "Flight": "AF9665",
@@ -25906,30 +25774,6 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1905",
   "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "9G720",
-  "Dest": "PQC",
-  "AirlineCode": "9G",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1420",
-  "display_date": "2026-12-29",
-  "display_time": "1420",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "MF8686",
-  "Dest": "NKG",
-  "AirlineCode": "MF",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1415",
-  "display_date": "2026-12-29",
-  "display_time": "1415",
-  "display_terminal": "1",
   "display_gate": ""
  },
  {
@@ -26089,16 +25933,28 @@ let Gate_Info = `
   "display_gate": "G12"
  },
  {
-  "Flight": "GF165",
-  "Dest": "KUL",
-  "AirlineCode": "GF",
-  "DTerm": "3",
+  "Flight": "SQ934",
+  "Dest": "DPS",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1420",
+  "Time": "0645",
   "display_date": "2026-12-29",
-  "display_time": "1420",
-  "display_terminal": "3",
-  "display_gate": ""
+  "display_time": "0645",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "GA9740",
+  "Dest": "DPS",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0645",
+  "display_date": "2026-12-29",
+  "display_time": "0645",
+  "display_terminal": "2",
+  "display_gate": "F52"
  },
  {
   "Flight": "GA839",
@@ -26158,7 +26014,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1400",
   "display_terminal": "0",
-  "display_gate": ""
+  "display_gate": "A6F"
  },
  {
   "Flight": "AT5731",
@@ -26353,6 +26209,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "SQ950",
+  "Dest": "CGK",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0650",
+  "display_date": "2026-12-29",
+  "display_time": "0650",
+  "display_terminal": "2",
+  "display_gate": "E28"
+ },
+ {
   "Flight": "CZ1549",
   "Dest": "TFU",
   "AirlineCode": "CZ",
@@ -26363,6 +26231,18 @@ let Gate_Info = `
   "display_time": "0110",
   "display_terminal": "2",
   "display_gate": "F50"
+ },
+ {
+  "Flight": "AI8124",
+  "Dest": "CGK",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0650",
+  "display_date": "2026-12-29",
+  "display_time": "0650",
+  "display_terminal": "2",
+  "display_gate": "E28"
  },
  {
   "Flight": "RJ3807",
@@ -26377,40 +26257,28 @@ let Gate_Info = `
   "display_gate": "D49"
  },
  {
-  "Flight": "SQ174",
-  "Dest": "DAD",
-  "AirlineCode": "SQ",
+  "Flight": "GA8950",
+  "Dest": "CGK",
+  "AirlineCode": "GA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1410",
+  "Time": "0650",
   "display_date": "2026-12-29",
-  "display_time": "1410",
+  "display_time": "0650",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E28"
  },
  {
-  "Flight": "AI8140",
-  "Dest": "DAD",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1410",
-  "display_date": "2026-12-29",
-  "display_time": "1410",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5488",
-  "Dest": "DAD",
+  "Flight": "VA5818",
+  "Dest": "CGK",
   "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1410",
+  "Time": "0650",
   "display_date": "2026-12-29",
-  "display_time": "1410",
+  "display_time": "0650",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E28"
  },
  {
   "Flight": "WB1117",
@@ -26425,18 +26293,6 @@ let Gate_Info = `
   "display_gate": "D49"
  },
  {
-  "Flight": "PR3830",
-  "Dest": "CDG",
-  "AirlineCode": "PR",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1400",
-  "display_date": "2026-12-29",
-  "display_time": "1400",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
   "Flight": "EK315",
   "Dest": "DXB",
   "AirlineCode": "EK",
@@ -26446,7 +26302,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1030",
   "display_terminal": "1",
-  "display_gate": "C15"
+  "display_gate": "C23"
  },
  {
   "Flight": "CZ3040",
@@ -26509,18 +26365,6 @@ let Gate_Info = `
   "display_gate": "E22"
  },
  {
-  "Flight": "NZ3466",
-  "Dest": "MNL",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1400",
-  "display_date": "2026-12-29",
-  "display_time": "1400",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "PR3854",
   "Dest": "MNL",
   "AirlineCode": "PR",
@@ -26530,7 +26374,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1400",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E20"
  },
  {
   "Flight": "WY5922",
@@ -26605,16 +26449,16 @@ let Gate_Info = `
   "display_gate": "F51F"
  },
  {
-  "Flight": "VA5690",
-  "Dest": "KNO",
-  "AirlineCode": "VA",
+  "Flight": "NH842",
+  "Dest": "HND",
+  "AirlineCode": "NH",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0725",
+  "Time": "1045",
   "display_date": "2026-12-29",
-  "display_time": "0725",
+  "display_time": "1045",
   "display_terminal": "2",
-  "display_gate": "E24"
+  "display_gate": "E12"
  },
  {
   "Flight": "TR180",
@@ -26629,6 +26473,18 @@ let Gate_Info = `
   "display_gate": "D46"
  },
  {
+  "Flight": "NZ3466",
+  "Dest": "MNL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1400",
+  "display_date": "2026-12-29",
+  "display_time": "1400",
+  "display_terminal": "2",
+  "display_gate": "E20"
+ },
+ {
   "Flight": "SQ442",
   "Dest": "KTM",
   "AirlineCode": "SQ",
@@ -26639,6 +26495,42 @@ let Gate_Info = `
   "display_time": "1900",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "ID7146",
+  "Dest": "KNO",
+  "AirlineCode": "ID",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1400",
+  "display_date": "2026-12-29",
+  "display_time": "1400",
+  "display_terminal": "4",
+  "display_gate": "G13"
+ },
+ {
+  "Flight": "OD9118",
+  "Dest": "KNO",
+  "AirlineCode": "OD",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1400",
+  "display_date": "2026-12-29",
+  "display_time": "1400",
+  "display_terminal": "4",
+  "display_gate": "G13"
+ },
+ {
+  "Flight": "SQ338",
+  "Dest": "CDG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1400",
+  "display_date": "2026-12-29",
+  "display_time": "1400",
+  "display_terminal": "3",
+  "display_gate": "B1"
  },
  {
   "Flight": "5J284",
@@ -26663,6 +26555,18 @@ let Gate_Info = `
   "display_time": "1250",
   "display_terminal": "2",
   "display_gate": "F37"
+ },
+ {
+  "Flight": "PR3830",
+  "Dest": "CDG",
+  "AirlineCode": "PR",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1400",
+  "display_date": "2026-12-29",
+  "display_time": "1400",
+  "display_terminal": "3",
+  "display_gate": "B1"
  },
  {
   "Flight": "TR766",
@@ -26701,18 +26605,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "ID7156",
-  "Dest": "CGK",
-  "AirlineCode": "ID",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1445",
-  "display_date": "2026-12-29",
-  "display_time": "1445",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
   "Flight": "AI8312",
   "Dest": "CAN",
   "AirlineCode": "AI",
@@ -26737,6 +26629,30 @@ let Gate_Info = `
   "display_gate": "F35"
  },
  {
+  "Flight": "AC5881",
+  "Dest": "LAX",
+  "AirlineCode": "AC",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0920",
+  "display_date": "2026-12-29",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "B4"
+ },
+ {
+  "Flight": "FJ5947",
+  "Dest": "LAX",
+  "AirlineCode": "FJ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0920",
+  "display_date": "2026-12-29",
+  "display_time": "0920",
+  "display_terminal": "3",
+  "display_gate": "B4"
+ },
+ {
   "Flight": "NZ3210",
   "Dest": "CCU",
   "AirlineCode": "NZ",
@@ -26749,6 +26665,30 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "SQ892",
+  "Dest": "HKG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0955",
+  "display_date": "2026-12-29",
+  "display_time": "0955",
+  "display_terminal": "3",
+  "display_gate": "B7"
+ },
+ {
+  "Flight": "AC5888",
+  "Dest": "HKG",
+  "AirlineCode": "AC",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0955",
+  "display_date": "2026-12-29",
+  "display_time": "0955",
+  "display_terminal": "3",
+  "display_gate": "B7"
+ },
+ {
   "Flight": "GA9006",
   "Dest": "CCU",
   "AirlineCode": "GA",
@@ -26758,42 +26698,6 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "2040",
   "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "OD9112",
-  "Dest": "CGK",
-  "AirlineCode": "OD",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1445",
-  "display_date": "2026-12-29",
-  "display_time": "1445",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ166",
-  "Dest": "SAI",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1440",
-  "display_date": "2026-12-29",
-  "display_time": "1440",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5484",
-  "Dest": "SAI",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1440",
-  "display_date": "2026-12-29",
-  "display_time": "1440",
-  "display_terminal": "2",
   "display_gate": ""
  },
  {
@@ -26818,19 +26722,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1440",
   "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8252",
-  "Dest": "SAI",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1440",
-  "display_date": "2026-12-29",
-  "display_time": "1440",
-  "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E6"
  },
  {
   "Flight": "GA9194",
@@ -27241,18 +27133,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ203",
-  "Dest": "CNS",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0835",
-  "display_date": "2026-12-29",
-  "display_time": "0835",
-  "display_terminal": "3",
-  "display_gate": "A19"
- },
- {
   "Flight": "NZ3492",
   "Dest": "HKT",
   "AirlineCode": "NZ",
@@ -27433,6 +27313,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "N8886",
+  "Dest": "ICN",
+  "AirlineCode": "N8",
+  "DTerm": "0",
+  "Date": "2026-12-29",
+  "Time": "1230",
+  "display_date": "2026-12-29",
+  "display_time": "1230",
+  "display_terminal": "0",
+  "display_gate": "F51F"
+ },
+ {
   "Flight": "TR282",
   "Dest": "DPS",
   "AirlineCode": "TR",
@@ -27527,18 +27419,6 @@ let Gate_Info = `
   "display_time": "0325",
   "display_terminal": "0",
   "display_gate": "A6F"
- },
- {
-  "Flight": "TR874",
-  "Dest": "NRT",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0830",
-  "display_date": "2026-12-29",
-  "display_time": "0830",
-  "display_terminal": "1",
-  "display_gate": "D46"
  },
  {
   "Flight": "VA5664",
@@ -27637,40 +27517,40 @@ let Gate_Info = `
   "display_gate": "D30"
  },
  {
-  "Flight": "SQ600",
-  "Dest": "ICN",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0830",
-  "display_date": "2026-12-29",
-  "display_time": "0830",
-  "display_terminal": "2",
-  "display_gate": "E22"
- },
- {
-  "Flight": "VA5670",
-  "Dest": "ICN",
+  "Flight": "VA5716",
+  "Dest": "BKK",
   "AirlineCode": "VA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0830",
+  "Time": "0700",
   "display_date": "2026-12-29",
-  "display_time": "0830",
+  "display_time": "0700",
   "display_terminal": "2",
-  "display_gate": "E22"
+  "display_gate": "F50"
  },
  {
-  "Flight": "VA5822",
-  "Dest": "CGK",
-  "AirlineCode": "VA",
+  "Flight": "PG4702",
+  "Dest": "BKK",
+  "AirlineCode": "PG",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0740",
+  "Time": "0700",
   "display_date": "2026-12-29",
-  "display_time": "0740",
+  "display_time": "0700",
   "display_terminal": "2",
-  "display_gate": "F40"
+  "display_gate": "F50"
+ },
+ {
+  "Flight": "LX9066",
+  "Dest": "BKK",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0700",
+  "display_date": "2026-12-29",
+  "display_time": "0700",
+  "display_terminal": "2",
+  "display_gate": "F50"
  },
  {
   "Flight": "AC5879",
@@ -27709,16 +27589,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI8144",
-  "Dest": "DPS",
-  "AirlineCode": "AI",
-  "DTerm": "2",
+  "Flight": "SQ868",
+  "Dest": "XMN",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0820",
+  "Time": "0805",
   "display_date": "2026-12-29",
-  "display_time": "0820",
-  "display_terminal": "2",
-  "display_gate": "A16"
+  "display_time": "0805",
+  "display_terminal": "3",
+  "display_gate": "A9"
+ },
+ {
+  "Flight": "AI8336",
+  "Dest": "XMN",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0805",
+  "display_date": "2026-12-29",
+  "display_time": "0805",
+  "display_terminal": "3",
+  "display_gate": "A9"
  },
  {
   "Flight": "SQ5904",
@@ -27733,6 +27625,18 @@ let Gate_Info = `
   "display_gate": "E12"
  },
  {
+  "Flight": "VA5788",
+  "Dest": "XMN",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0805",
+  "display_date": "2026-12-29",
+  "display_time": "0805",
+  "display_terminal": "3",
+  "display_gate": "A9"
+ },
+ {
   "Flight": "QF8383",
   "Dest": "DXB",
   "AirlineCode": "QF",
@@ -27742,7 +27646,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1030",
   "display_terminal": "1",
-  "display_gate": "C15"
+  "display_gate": "C23"
  },
  {
   "Flight": "GA843",
@@ -27769,6 +27673,30 @@ let Gate_Info = `
   "display_gate": "C26"
  },
  {
+  "Flight": "AC20",
+  "Dest": "YVR",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "2",
+  "display_gate": "E26"
+ },
+ {
+  "Flight": "UA7677",
+  "Dest": "CGK",
+  "AirlineCode": "UA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0920",
+  "display_date": "2026-12-29",
+  "display_time": "0920",
+  "display_terminal": "2",
+  "display_gate": "D40"
+ },
+ {
   "Flight": "ET1307",
   "Dest": "BKK",
   "AirlineCode": "ET",
@@ -27779,6 +27707,30 @@ let Gate_Info = `
   "display_time": "1835",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "CX758",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1405",
+  "display_date": "2026-12-29",
+  "display_time": "1405",
+  "display_terminal": "4",
+  "display_gate": "G19"
+ },
+ {
+  "Flight": "FJ5953",
+  "Dest": "HND",
+  "AirlineCode": "FJ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1405",
+  "display_date": "2026-12-29",
+  "display_time": "1405",
+  "display_terminal": "2",
+  "display_gate": "E11"
  },
  {
   "Flight": "8M9514",
@@ -27841,6 +27793,18 @@ let Gate_Info = `
   "display_gate": "G10"
  },
  {
+  "Flight": "JL712",
+  "Dest": "NRT",
+  "AirlineCode": "JL",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D36"
+ },
+ {
   "Flight": "TG7337",
   "Dest": "USM",
   "AirlineCode": "TG",
@@ -27851,6 +27815,30 @@ let Gate_Info = `
   "display_time": "1720",
   "display_terminal": "1",
   "display_gate": ""
+ },
+ {
+  "Flight": "6E3815",
+  "Dest": "NRT",
+  "AirlineCode": "6E",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D36"
+ },
+ {
+  "Flight": "CA5260",
+  "Dest": "DPS",
+  "AirlineCode": "CA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0820",
+  "display_date": "2026-12-29",
+  "display_time": "0820",
+  "display_terminal": "2",
+  "display_gate": "A16"
  },
  {
   "Flight": "VA5736",
@@ -28105,18 +28093,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR42",
-  "Dest": "SYD",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0755",
-  "display_date": "2026-12-29",
-  "display_time": "0755",
-  "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
   "Flight": "SQ245",
   "Dest": "BNE",
   "AirlineCode": "SQ",
@@ -28141,16 +28117,16 @@ let Gate_Info = `
   "display_gate": "F54"
  },
  {
-  "Flight": "LX9240",
-  "Dest": "SUB",
-  "AirlineCode": "LX",
-  "DTerm": "2",
+  "Flight": "AS7348",
+  "Dest": "HND",
+  "AirlineCode": "AS",
+  "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0745",
+  "Time": "0220",
   "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F59"
+  "display_time": "0220",
+  "display_terminal": "1",
+  "display_gate": "D48"
  },
  {
   "Flight": "VA5692",
@@ -28163,18 +28139,6 @@ let Gate_Info = `
   "display_time": "0745",
   "display_terminal": "2",
   "display_gate": "F59"
- },
- {
-  "Flight": "AS7348",
-  "Dest": "HND",
-  "AirlineCode": "AS",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0220",
-  "display_date": "2026-12-29",
-  "display_time": "0220",
-  "display_terminal": "1",
-  "display_gate": "D48"
  },
  {
   "Flight": "LH7218",
@@ -28235,6 +28199,18 @@ let Gate_Info = `
   "display_time": "2045",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "TR644",
+  "Dest": "HKT",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1200",
+  "display_date": "2026-12-29",
+  "display_time": "1200",
+  "display_terminal": "1",
+  "display_gate": "D30"
  },
  {
   "Flight": "FX6067",
@@ -28309,30 +28285,6 @@ let Gate_Info = `
   "display_gate": "G9"
  },
  {
-  "Flight": "SQ620",
-  "Dest": "KIX",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F60"
- },
- {
-  "Flight": "AI8178",
-  "Dest": "KIX",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F60"
- },
- {
   "Flight": "FJ5965",
   "Dest": "KIX",
   "AirlineCode": "FJ",
@@ -28381,42 +28333,6 @@ let Gate_Info = `
   "display_gate": "A13"
  },
  {
-  "Flight": "VA5696",
-  "Dest": "SUB",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1410",
-  "display_date": "2026-12-29",
-  "display_time": "1410",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ622",
-  "Dest": "KIX",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1425",
-  "display_date": "2026-12-29",
-  "display_time": "1425",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ936",
-  "Dest": "DPS",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0820",
-  "display_date": "2026-12-29",
-  "display_time": "0820",
-  "display_terminal": "2",
-  "display_gate": "A16"
- },
- {
   "Flight": "FJ5951",
   "Dest": "KIX",
   "AirlineCode": "FJ",
@@ -28426,7 +28342,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1425",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E22"
  },
  {
   "Flight": "NH6260",
@@ -28438,19 +28354,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1425",
   "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "TR658",
-  "Dest": "HKT",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "1",
-  "display_gate": "D49"
+  "display_gate": "E22"
  },
  {
   "Flight": "8B152",
@@ -28498,7 +28402,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1405",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E11"
  },
  {
   "Flight": "MI369",
@@ -28511,30 +28415,6 @@ let Gate_Info = `
   "display_time": "0425",
   "display_terminal": "1",
   "display_gate": "A6F"
- },
- {
-  "Flight": "FJ5953",
-  "Dest": "HND",
-  "AirlineCode": "FJ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1405",
-  "display_date": "2026-12-29",
-  "display_time": "1405",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ922",
-  "Dest": "SUB",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F59"
  },
  {
   "Flight": "3S531",
@@ -28621,6 +28501,30 @@ let Gate_Info = `
   "display_gate": "C1"
  },
  {
+  "Flight": "SQ912",
+  "Dest": "MNL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1210",
+  "display_date": "2026-12-29",
+  "display_time": "1210",
+  "display_terminal": "2",
+  "display_gate": "E27"
+ },
+ {
+  "Flight": "CI5878",
+  "Dest": "TPE",
+  "AirlineCode": "CI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0640",
+  "display_date": "2026-12-29",
+  "display_time": "2205",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
   "Flight": "TR456",
   "Dest": "KUL",
   "AirlineCode": "TR",
@@ -28655,6 +28559,18 @@ let Gate_Info = `
   "display_time": "1840",
   "display_terminal": "3",
   "display_gate": ""
+ },
+ {
+  "Flight": "TR366",
+  "Dest": "LOP",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0655",
+  "display_date": "2026-12-29",
+  "display_time": "0655",
+  "display_terminal": "1",
+  "display_gate": "D33"
  },
  {
   "Flight": "TR476",
@@ -28715,6 +28631,18 @@ let Gate_Info = `
   "display_time": "0955",
   "display_terminal": "2",
   "display_gate": "F36"
+ },
+ {
+  "Flight": "FD350",
+  "Dest": "DMK",
+  "AirlineCode": "FD",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "2045",
+  "display_date": "2026-12-29",
+  "display_time": "2140",
+  "display_terminal": "4",
+  "display_gate": ""
  },
  {
   "Flight": "AY6741",
@@ -28837,6 +28765,18 @@ let Gate_Info = `
   "display_gate": "F41"
  },
  {
+  "Flight": "GA9880",
+  "Dest": "SUB",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1410",
+  "display_date": "2026-12-29",
+  "display_time": "1410",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
   "Flight": "PG4710",
   "Dest": "BKK",
   "AirlineCode": "PG",
@@ -28847,6 +28787,30 @@ let Gate_Info = `
   "display_time": "1710",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "VA5696",
+  "Dest": "SUB",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1410",
+  "display_date": "2026-12-29",
+  "display_time": "1410",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
+  "Flight": "SQ174",
+  "Dest": "DAD",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1410",
+  "display_date": "2026-12-29",
+  "display_time": "1410",
+  "display_terminal": "2",
+  "display_gate": "F50"
  },
  {
   "Flight": "TR526",
@@ -28861,28 +28825,40 @@ let Gate_Info = `
   "display_gate": "D43"
  },
  {
-  "Flight": "SQ192",
-  "Dest": "HAN",
-  "AirlineCode": "SQ",
+  "Flight": "AI8140",
+  "Dest": "DAD",
+  "AirlineCode": "AI",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0905",
+  "Time": "1410",
   "display_date": "2026-12-29",
-  "display_time": "0905",
+  "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": "F41"
+  "display_gate": "F50"
  },
  {
-  "Flight": "PG4704",
-  "Dest": "BKK",
-  "AirlineCode": "PG",
+  "Flight": "NZ3470",
+  "Dest": "DAD",
+  "AirlineCode": "NZ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0915",
+  "Time": "1410",
   "display_date": "2026-12-29",
-  "display_time": "0915",
+  "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": "E11"
+  "display_gate": "F50"
+ },
+ {
+  "Flight": "VA5488",
+  "Dest": "DAD",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1410",
+  "display_date": "2026-12-29",
+  "display_time": "1410",
+  "display_terminal": "2",
+  "display_gate": "F50"
  },
  {
   "Flight": "AC5891",
@@ -28897,28 +28873,28 @@ let Gate_Info = `
   "display_gate": "F41"
  },
  {
-  "Flight": "LX9036",
-  "Dest": "HAN",
-  "AirlineCode": "LX",
-  "DTerm": "2",
+  "Flight": "MU6056",
+  "Dest": "FOC",
+  "AirlineCode": "MU",
+  "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0905",
+  "Time": "1410",
   "display_date": "2026-12-29",
-  "display_time": "0905",
-  "display_terminal": "2",
-  "display_gate": "F41"
+  "display_time": "1410",
+  "display_terminal": "3",
+  "display_gate": "A21"
  },
  {
-  "Flight": "NZ3458",
-  "Dest": "HAN",
-  "AirlineCode": "NZ",
+  "Flight": "UA2",
+  "Dest": "SFO",
+  "AirlineCode": "UA",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0905",
+  "Time": "1010",
   "display_date": "2026-12-29",
-  "display_time": "0905",
+  "display_time": "1035",
   "display_terminal": "2",
-  "display_gate": "F41"
+  "display_gate": "F50"
  },
  {
   "Flight": "8M9535",
@@ -28957,18 +28933,6 @@ let Gate_Info = `
   "display_gate": "F36"
  },
  {
-  "Flight": "NZ3448",
-  "Dest": "BKK",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0915",
-  "display_date": "2026-12-29",
-  "display_time": "0915",
-  "display_terminal": "2",
-  "display_gate": "E11"
- },
- {
   "Flight": "AY6617",
   "Dest": "KUL",
   "AirlineCode": "AY",
@@ -29003,18 +28967,6 @@ let Gate_Info = `
   "display_time": "0855",
   "display_terminal": "3",
   "display_gate": "A15"
- },
- {
-  "Flight": "QF5981",
-  "Dest": "BOM",
-  "AirlineCode": "QF",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1115",
-  "display_date": "2026-12-29",
-  "display_time": "1115",
-  "display_terminal": "2",
-  "display_gate": "F52"
  },
  {
   "Flight": "BA7902",
@@ -29085,18 +29037,6 @@ let Gate_Info = `
   "Time": "1450",
   "display_date": "2026-12-29",
   "display_time": "1450",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8180",
-  "Dest": "KIX",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1425",
-  "display_date": "2026-12-29",
-  "display_time": "1425",
   "display_terminal": "2",
   "display_gate": ""
  },
@@ -29209,18 +29149,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR644",
-  "Dest": "HKT",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1200",
-  "display_date": "2026-12-29",
-  "display_time": "1200",
-  "display_terminal": "1",
-  "display_gate": "D37"
- },
- {
   "Flight": "SQ8458",
   "Dest": "SWA",
   "AirlineCode": "SQ",
@@ -29281,16 +29209,16 @@ let Gate_Info = `
   "display_gate": "F56"
  },
  {
-  "Flight": "TR462",
-  "Dest": "IPH",
+  "Flight": "TR536",
+  "Dest": "SGN",
   "AirlineCode": "TR",
   "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0645",
+  "Time": "0650",
   "display_date": "2026-12-29",
-  "display_time": "0645",
+  "display_time": "0650",
   "display_terminal": "1",
-  "display_gate": "D41"
+  "display_gate": "C23"
  },
  {
   "Flight": "AK1794",
@@ -29317,16 +29245,16 @@ let Gate_Info = `
   "display_gate": "F37"
  },
  {
-  "Flight": "SQ728",
-  "Dest": "HKT",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
+  "Flight": "KE363",
+  "Dest": "PEN",
+  "AirlineCode": "KE",
+  "DTerm": "4",
   "Date": "2026-12-29",
-  "Time": "0900",
+  "Time": "0755",
   "display_date": "2026-12-29",
-  "display_time": "0900",
-  "display_terminal": "2",
-  "display_gate": "F52"
+  "display_time": "1825",
+  "display_terminal": "4",
+  "display_gate": ""
  },
  {
   "Flight": "SQ616",
@@ -29401,16 +29329,16 @@ let Gate_Info = `
   "display_gate": "F41"
  },
  {
-  "Flight": "6E1340",
-  "Dest": "BOM",
-  "AirlineCode": "6E",
+  "Flight": "SQ724",
+  "Dest": "HKT",
+  "AirlineCode": "SQ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1115",
+  "Time": "0655",
   "display_date": "2026-12-29",
-  "display_time": "1115",
+  "display_time": "0655",
   "display_terminal": "2",
-  "display_gate": "F52"
+  "display_gate": "E24"
  },
  {
   "Flight": "EK5052",
@@ -29437,6 +29365,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "NZ3490",
+  "Dest": "HKT",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0655",
+  "display_date": "2026-12-29",
+  "display_time": "0655",
+  "display_terminal": "2",
+  "display_gate": "E24"
+ },
+ {
   "Flight": "GJ8998",
   "Dest": "HGH",
   "AirlineCode": "GJ",
@@ -29449,28 +29389,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "RH372",
-  "Dest": "HKG",
-  "AirlineCode": "RH",
-  "DTerm": "1",
+  "Flight": "LX9090",
+  "Dest": "HKT",
+  "AirlineCode": "LX",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1325",
+  "Time": "0655",
   "display_date": "2026-12-29",
-  "display_time": "1430",
-  "display_terminal": "1",
-  "display_gate": ""
+  "display_time": "0655",
+  "display_terminal": "2",
+  "display_gate": "E24"
  },
  {
-  "Flight": "CA5284",
-  "Dest": "PEK",
-  "AirlineCode": "CA",
+  "Flight": "SQ213",
+  "Dest": "PER",
+  "AirlineCode": "SQ",
   "DTerm": "3",
   "Date": "2026-12-29",
-  "Time": "0845",
+  "Time": "0715",
   "display_date": "2026-12-29",
-  "display_time": "0845",
+  "display_time": "0715",
   "display_terminal": "3",
-  "display_gate": "A13"
+  "display_gate": "B5"
  },
  {
   "Flight": "NH5488",
@@ -29533,18 +29473,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "VA5788",
-  "Dest": "XMN",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0805",
-  "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "3",
-  "display_gate": "A9"
- },
- {
   "Flight": "SQ5058",
   "Dest": "MNL",
   "AirlineCode": "SQ",
@@ -29569,6 +29497,18 @@ let Gate_Info = `
   "display_gate": "G8"
  },
  {
+  "Flight": "SQ936",
+  "Dest": "DPS",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0820",
+  "display_date": "2026-12-29",
+  "display_time": "0820",
+  "display_terminal": "2",
+  "display_gate": "A16"
+ },
+ {
   "Flight": "ID7152",
   "Dest": "CGK",
   "AirlineCode": "ID",
@@ -29579,6 +29519,18 @@ let Gate_Info = `
   "display_time": "2130",
   "display_terminal": "4",
   "display_gate": ""
+ },
+ {
+  "Flight": "AI8178",
+  "Dest": "KIX",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0825",
+  "display_date": "2026-12-29",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "F60"
  },
  {
   "Flight": "AC5849",
@@ -29617,16 +29569,64 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI8326",
-  "Dest": "PVG",
-  "AirlineCode": "AI",
-  "DTerm": "3",
+  "Flight": "6E1340",
+  "Dest": "BOM",
+  "AirlineCode": "6E",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0920",
+  "Time": "1115",
   "display_date": "2026-12-29",
-  "display_time": "0920",
-  "display_terminal": "3",
-  "display_gate": "A10"
+  "display_time": "1115",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "QF5981",
+  "Dest": "BOM",
+  "AirlineCode": "QF",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1115",
+  "display_date": "2026-12-29",
+  "display_time": "1115",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "SQ156",
+  "Dest": "KTI",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1245",
+  "display_date": "2026-12-29",
+  "display_time": "1245",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "AI8244",
+  "Dest": "KTI",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1245",
+  "display_date": "2026-12-29",
+  "display_time": "1245",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "MF8686",
+  "Dest": "NKG",
+  "AirlineCode": "MF",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1415",
+  "display_date": "2026-12-29",
+  "display_time": "1415",
+  "display_terminal": "1",
+  "display_gate": "D37"
  },
  {
   "Flight": "TR120",
@@ -29665,16 +29665,28 @@ let Gate_Info = `
   "display_gate": "G13"
  },
  {
-  "Flight": "SQ338",
-  "Dest": "CDG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
+  "Flight": "UA7698",
+  "Dest": "MLE",
+  "AirlineCode": "UA",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "1400",
+  "Time": "1005",
   "display_date": "2026-12-29",
-  "display_time": "1400",
-  "display_terminal": "3",
-  "display_gate": ""
+  "display_time": "1005",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "AI8144",
+  "Dest": "DPS",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0820",
+  "display_date": "2026-12-29",
+  "display_time": "0820",
+  "display_terminal": "2",
+  "display_gate": "A16"
  },
  {
   "Flight": "SQ842",
@@ -29687,6 +29699,30 @@ let Gate_Info = `
   "display_time": "1135",
   "display_terminal": "3",
   "display_gate": "A13"
+ },
+ {
+  "Flight": "AI8168",
+  "Dest": "ICN",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0830",
+  "display_date": "2026-12-29",
+  "display_time": "0830",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "TR430",
+  "Dest": "PEN",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0650",
+  "display_date": "2026-12-29",
+  "display_time": "0650",
+  "display_terminal": "1",
+  "display_gate": "C13"
  },
  {
   "Flight": "SQ898",
@@ -29735,30 +29771,6 @@ let Gate_Info = `
   "display_time": "0125",
   "display_terminal": "1",
   "display_gate": "C11"
- },
- {
-  "Flight": "AC20",
-  "Dest": "YVR",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "2",
-  "display_gate": "E26"
- },
- {
-  "Flight": "SQ1050",
-  "Dest": "YVR",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "2",
-  "display_gate": "E26"
  },
  {
   "Flight": "SQ918",
@@ -29845,18 +29857,6 @@ let Gate_Info = `
   "display_gate": "C25"
  },
  {
-  "Flight": "AI8336",
-  "Dest": "XMN",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0805",
-  "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "3",
-  "display_gate": "A9"
- },
- {
   "Flight": "SQ196",
   "Dest": "HAN",
   "AirlineCode": "SQ",
@@ -29869,16 +29869,16 @@ let Gate_Info = `
   "display_gate": "F35"
  },
  {
-  "Flight": "ET1332",
-  "Dest": "CAN",
-  "AirlineCode": "ET",
-  "DTerm": "3",
+  "Flight": "LX9036",
+  "Dest": "HAN",
+  "AirlineCode": "LX",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0805",
+  "Time": "0905",
   "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "3",
-  "display_gate": "C20"
+  "display_time": "0905",
+  "display_terminal": "2",
+  "display_gate": "F41"
  },
  {
   "Flight": "TK9360",
@@ -29891,6 +29891,18 @@ let Gate_Info = `
   "display_time": "1230",
   "display_terminal": "2",
   "display_gate": "F35"
+ },
+ {
+  "Flight": "NZ3458",
+  "Dest": "HAN",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0905",
+  "display_date": "2026-12-29",
+  "display_time": "0905",
+  "display_terminal": "2",
+  "display_gate": "F41"
  },
  {
   "Flight": "VN3304",
@@ -29989,18 +30001,6 @@ let Gate_Info = `
   "display_gate": "A9"
  },
  {
-  "Flight": "N8886",
-  "Dest": "ICN",
-  "AirlineCode": "N8",
-  "DTerm": "0",
-  "Date": "2026-12-29",
-  "Time": "1230",
-  "display_date": "2026-12-29",
-  "display_time": "1230",
-  "display_terminal": "0",
-  "display_gate": "F51F"
- },
- {
   "Flight": "TR434",
   "Dest": "KCH",
   "AirlineCode": "TR",
@@ -30049,16 +30049,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ868",
-  "Dest": "XMN",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
+  "Flight": "UA7700",
+  "Dest": "KUL",
+  "AirlineCode": "UA",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0805",
+  "Time": "0915",
   "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "3",
-  "display_gate": "A9"
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
  },
  {
   "Flight": "NZ3454",
@@ -30083,18 +30083,6 @@ let Gate_Info = `
   "display_time": "1135",
   "display_terminal": "1",
   "display_gate": "C19"
- },
- {
-  "Flight": "VA5452",
-  "Dest": "PEN",
-  "AirlineCode": "VA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F36"
  },
  {
   "Flight": "SQ720",
@@ -30131,6 +30119,54 @@ let Gate_Info = `
   "display_time": "1835",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "AI2116",
+  "Dest": "DEL",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1310",
+  "display_date": "2026-12-29",
+  "display_time": "1310",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "SQ4806",
+  "Dest": "DEL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1310",
+  "display_date": "2026-12-29",
+  "display_time": "1310",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "NZ4316",
+  "Dest": "DEL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1310",
+  "display_date": "2026-12-29",
+  "display_time": "1310",
+  "display_terminal": "2",
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "BR3711",
+  "Dest": "DEL",
+  "AirlineCode": "BR",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1310",
+  "display_date": "2026-12-29",
+  "display_time": "1310",
+  "display_terminal": "2",
+  "display_gate": "F52"
  },
  {
   "Flight": "TR558",
@@ -30217,28 +30253,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "CI5878",
-  "Dest": "TPE",
-  "AirlineCode": "CI",
-  "DTerm": "3",
+  "Flight": "SQ104",
+  "Dest": "KUL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0640",
+  "Time": "0705",
   "display_date": "2026-12-29",
-  "display_time": "1805",
-  "display_terminal": "3",
-  "display_gate": ""
+  "display_time": "0705",
+  "display_terminal": "2",
+  "display_gate": "F35"
  },
  {
-  "Flight": "VA5750",
-  "Dest": "CAN",
-  "AirlineCode": "VA",
-  "DTerm": "3",
+  "Flight": "NZ3404",
+  "Dest": "KUL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0805",
+  "Time": "0705",
   "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "3",
-  "display_gate": "C20"
+  "display_time": "0705",
+  "display_terminal": "2",
+  "display_gate": "F35"
  },
  {
   "Flight": "SQ32",
@@ -30265,38 +30301,26 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "LX9092",
-  "Dest": "SAI",
-  "AirlineCode": "LX",
+  "Flight": "VA5424",
+  "Dest": "KUL",
+  "AirlineCode": "VA",
   "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
-  "Flight": "SQ241",
-  "Dest": "SYD",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
   "Date": "2026-12-29",
   "Time": "0705",
   "display_date": "2026-12-29",
   "display_time": "0705",
-  "display_terminal": "3",
-  "display_gate": "A5"
+  "display_terminal": "2",
+  "display_gate": "F35"
  },
  {
-  "Flight": "LH9794",
-  "Dest": "SAI",
-  "AirlineCode": "LH",
+  "Flight": "MH5722",
+  "Dest": "KUL",
+  "AirlineCode": "MH",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0840",
+  "Time": "0705",
   "display_date": "2026-12-29",
-  "display_time": "0840",
+  "display_time": "0705",
   "display_terminal": "2",
   "display_gate": "F35"
  },
@@ -30313,18 +30337,6 @@ let Gate_Info = `
   "display_gate": "E8"
  },
  {
-  "Flight": "AI8250",
-  "Dest": "SAI",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0840",
-  "display_date": "2026-12-29",
-  "display_time": "0840",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
   "Flight": "GA9517",
   "Dest": "KMG",
   "AirlineCode": "GA",
@@ -30337,28 +30349,28 @@ let Gate_Info = `
   "display_gate": "A20"
  },
  {
-  "Flight": "AI8188",
+  "Flight": "LX9044",
+  "Dest": "KUL",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0705",
+  "display_date": "2026-12-29",
+  "display_time": "0705",
+  "display_terminal": "2",
+  "display_gate": "F35"
+ },
+ {
+  "Flight": "AI8186",
   "Dest": "KUL",
   "AirlineCode": "AI",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0825",
+  "Time": "0705",
   "display_date": "2026-12-29",
-  "display_time": "0825",
+  "display_time": "0705",
   "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
-  "Flight": "MH5854",
-  "Dest": "KUL",
-  "AirlineCode": "MH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0825",
-  "display_date": "2026-12-29",
-  "display_time": "0825",
-  "display_terminal": "2",
-  "display_gate": "F56"
+  "display_gate": "F35"
  },
  {
   "Flight": "AF5014",
@@ -30371,18 +30383,6 @@ let Gate_Info = `
   "display_time": "1245",
   "display_terminal": "2",
   "display_gate": "E10"
- },
- {
-  "Flight": "TR280",
-  "Dest": "DPS",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0715",
-  "display_date": "2026-12-29",
-  "display_time": "0715",
-  "display_terminal": "1",
-  "display_gate": "D34"
  },
  {
   "Flight": "SQ878",
@@ -30445,18 +30445,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ156",
-  "Dest": "KTI",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1245",
-  "display_date": "2026-12-29",
-  "display_time": "1245",
-  "display_terminal": "2",
-  "display_gate": "F56"
- },
- {
   "Flight": "AC5868",
   "Dest": "KTI",
   "AirlineCode": "AC",
@@ -30466,7 +30454,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1245",
   "display_terminal": "2",
-  "display_gate": "F56"
+  "display_gate": "F52"
  },
  {
   "Flight": "FJ5901",
@@ -30479,18 +30467,6 @@ let Gate_Info = `
   "display_time": "2325",
   "display_terminal": "3",
   "display_gate": ""
- },
- {
-  "Flight": "AI8244",
-  "Dest": "KTI",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1245",
-  "display_date": "2026-12-29",
-  "display_time": "1245",
-  "display_terminal": "2",
-  "display_gate": "F56"
  },
  {
   "Flight": "AI8192",
@@ -30721,6 +30697,30 @@ let Gate_Info = `
   "display_gate": "A15"
  },
  {
+  "Flight": "GF165",
+  "Dest": "KUL",
+  "AirlineCode": "GF",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1420",
+  "display_date": "2026-12-29",
+  "display_time": "1420",
+  "display_terminal": "3",
+  "display_gate": "A14"
+ },
+ {
+  "Flight": "9G720",
+  "Dest": "PQC",
+  "AirlineCode": "9G",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1420",
+  "display_date": "2026-12-29",
+  "display_time": "1420",
+  "display_terminal": "4",
+  "display_gate": "G15"
+ },
+ {
   "Flight": "GA8970",
   "Dest": "LHR",
   "AirlineCode": "GA",
@@ -30772,18 +30772,6 @@ let Gate_Info = `
   "Flight": "GA8956",
   "Dest": "CGK",
   "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0920",
-  "display_date": "2026-12-29",
-  "display_time": "0920",
-  "display_terminal": "2",
-  "display_gate": "D40"
- },
- {
-  "Flight": "UA7677",
-  "Dest": "CGK",
-  "AirlineCode": "UA",
   "DTerm": "2",
   "Date": "2026-12-29",
   "Time": "0920",
@@ -31261,16 +31249,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ850",
-  "Dest": "CAN",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
+  "Flight": "AI8190",
+  "Dest": "KUL",
+  "AirlineCode": "AI",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0805",
+  "Time": "0915",
   "display_date": "2026-12-29",
-  "display_time": "0805",
-  "display_terminal": "3",
-  "display_gate": "C20"
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
+ },
+ {
+  "Flight": "NZ3408",
+  "Dest": "KUL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
  },
  {
   "Flight": "SQ928",
@@ -31283,6 +31283,18 @@ let Gate_Info = `
   "display_time": "1640",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "VA5428",
+  "Dest": "KUL",
+  "AirlineCode": "VA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
  },
  {
   "Flight": "AI8264",
@@ -31333,6 +31345,30 @@ let Gate_Info = `
   "display_gate": "E8"
  },
  {
+  "Flight": "NZ3430",
+  "Dest": "KUL",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0825",
+  "display_date": "2026-12-29",
+  "display_time": "0825",
+  "display_terminal": "2",
+  "display_gate": "F56"
+ },
+ {
+  "Flight": "SQ265",
+  "Dest": "BNE",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0705",
+  "display_date": "2026-12-29",
+  "display_time": "0705",
+  "display_terminal": "3",
+  "display_gate": "B1"
+ },
+ {
   "Flight": "HU748",
   "Dest": "HAK",
   "AirlineCode": "HU",
@@ -31367,6 +31403,18 @@ let Gate_Info = `
   "display_time": "0620",
   "display_terminal": "2",
   "display_gate": "E6"
+ },
+ {
+  "Flight": "NZ3232",
+  "Dest": "PEN",
+  "AirlineCode": "NZ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0745",
+  "display_date": "2026-12-29",
+  "display_time": "0745",
+  "display_terminal": "2",
+  "display_gate": "F36"
  },
  {
   "Flight": "MU7728",
@@ -31441,6 +31489,18 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "CA5255",
+  "Dest": "CKG",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "3",
+  "display_gate": "A21"
+ },
+ {
   "Flight": "5X166",
   "Dest": "CRK",
   "AirlineCode": "5X",
@@ -31475,6 +31535,18 @@ let Gate_Info = `
   "display_time": "0845",
   "display_terminal": "3",
   "display_gate": "A4"
+ },
+ {
+  "Flight": "SQ241",
+  "Dest": "SYD",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0705",
+  "display_date": "2026-12-29",
+  "display_time": "0705",
+  "display_terminal": "3",
+  "display_gate": "A5"
  },
  {
   "Flight": "SQ524",
@@ -31609,18 +31681,6 @@ let Gate_Info = `
   "display_gate": "F58"
  },
  {
-  "Flight": "SQ726",
-  "Dest": "HKT",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "F52"
- },
- {
   "Flight": "CA404",
   "Dest": "TFU",
   "AirlineCode": "CA",
@@ -31633,30 +31693,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "WS5933",
-  "Dest": "NRT",
-  "AirlineCode": "WS",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
-  "Flight": "KU6932",
-  "Dest": "BKK",
-  "AirlineCode": "KU",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "2",
-  "display_gate": "E20"
- },
- {
   "Flight": "3Y223",
   "Dest": "KNO",
   "AirlineCode": "3Y",
@@ -31667,18 +31703,6 @@ let Gate_Info = `
   "display_time": "0545",
   "display_terminal": "1",
   "display_gate": "A6F"
- },
- {
-  "Flight": "SQ952",
-  "Dest": "CGK",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0740",
-  "display_date": "2026-12-29",
-  "display_time": "0740",
-  "display_terminal": "2",
-  "display_gate": "F40"
  },
  {
   "Flight": "CX714",
@@ -31813,18 +31837,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "SQ104",
-  "Dest": "KUL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0705",
-  "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
   "Flight": "SK8000",
   "Dest": "CPH",
   "AirlineCode": "SK",
@@ -31873,18 +31885,6 @@ let Gate_Info = `
   "display_gate": "D40"
  },
  {
-  "Flight": "NZ3404",
-  "Dest": "KUL",
-  "AirlineCode": "NZ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0705",
-  "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
   "Flight": "SQ207",
   "Dest": "MEL",
   "AirlineCode": "SQ",
@@ -31921,16 +31921,28 @@ let Gate_Info = `
   "display_gate": "E12"
  },
  {
-  "Flight": "BS308",
-  "Dest": "DAC",
-  "AirlineCode": "BS",
-  "DTerm": "3",
+  "Flight": "SQ622",
+  "Dest": "KIX",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0530",
+  "Time": "1425",
   "display_date": "2026-12-29",
-  "display_time": "0715",
-  "display_terminal": "3",
-  "display_gate": "A7"
+  "display_time": "1425",
+  "display_terminal": "2",
+  "display_gate": "E22"
+ },
+ {
+  "Flight": "AI8180",
+  "Dest": "KIX",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1425",
+  "display_date": "2026-12-29",
+  "display_time": "1425",
+  "display_terminal": "2",
+  "display_gate": "E22"
  },
  {
   "Flight": "TR40",
@@ -31943,6 +31955,18 @@ let Gate_Info = `
   "display_time": "0115",
   "display_terminal": "1",
   "display_gate": "C25"
+ },
+ {
+  "Flight": "TR640",
+  "Dest": "USM",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0700",
+  "display_date": "2026-12-29",
+  "display_time": "0700",
+  "display_terminal": "1",
+  "display_gate": "C3"
  },
  {
   "Flight": "SQ318",
@@ -32029,6 +32053,18 @@ let Gate_Info = `
   "display_gate": "B5"
  },
  {
+  "Flight": "CI754",
+  "Dest": "TPE",
+  "AirlineCode": "CI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1425",
+  "display_date": "2026-12-29",
+  "display_time": "1425",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
   "Flight": "SQ534",
   "Dest": "COK",
   "AirlineCode": "SQ",
@@ -32089,18 +32125,6 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "AI8256",
-  "Dest": "SGN",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1355",
-  "display_date": "2026-12-29",
-  "display_time": "1355",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "NZ3482",
   "Dest": "KTI",
   "AirlineCode": "NZ",
@@ -32110,7 +32134,19 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1245",
   "display_terminal": "2",
-  "display_gate": "F56"
+  "display_gate": "F52"
+ },
+ {
+  "Flight": "TR892",
+  "Dest": "CTS",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0610",
+  "display_date": "2026-12-29",
+  "display_time": "0705",
+  "display_terminal": "1",
+  "display_gate": "D32"
  },
  {
   "Flight": "VA5498",
@@ -32123,6 +32159,18 @@ let Gate_Info = `
   "display_time": "1450",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "AI8324",
+  "Dest": "PVG",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0720",
+  "display_date": "2026-12-29",
+  "display_time": "0720",
+  "display_terminal": "3",
+  "display_gate": "A12"
  },
  {
   "Flight": "SQ136",
@@ -32281,6 +32329,30 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
+  "Flight": "SQ850",
+  "Dest": "CAN",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0805",
+  "display_date": "2026-12-29",
+  "display_time": "0805",
+  "display_terminal": "3",
+  "display_gate": "C20"
+ },
+ {
+  "Flight": "VA5750",
+  "Dest": "CAN",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0805",
+  "display_date": "2026-12-29",
+  "display_time": "0805",
+  "display_terminal": "3",
+  "display_gate": "C20"
+ },
+ {
   "Flight": "DL7822",
   "Dest": "ICN",
   "AirlineCode": "DL",
@@ -32326,7 +32398,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "4",
-  "display_gate": ""
+  "display_gate": "G9"
  },
  {
   "Flight": "AK706",
@@ -32339,6 +32411,30 @@ let Gate_Info = `
   "display_time": "1210",
   "display_terminal": "4",
   "display_gate": "G5"
+ },
+ {
+  "Flight": "AC5870",
+  "Dest": "KTI",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1730",
+  "display_date": "2026-12-29",
+  "display_time": "1730",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AI8246",
+  "Dest": "KTI",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1730",
+  "display_date": "2026-12-29",
+  "display_time": "1730",
+  "display_terminal": "2",
+  "display_gate": ""
  },
  {
   "Flight": "PR3840",
@@ -32399,6 +32495,18 @@ let Gate_Info = `
   "display_time": "1230",
   "display_terminal": "2",
   "display_gate": "F35"
+ },
+ {
+  "Flight": "TR658",
+  "Dest": "HKT",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0840",
+  "display_date": "2026-12-29",
+  "display_time": "0840",
+  "display_terminal": "1",
+  "display_gate": "D49"
  },
  {
   "Flight": "AI2106",
@@ -32485,6 +32593,18 @@ let Gate_Info = `
   "display_gate": "C13"
  },
  {
+  "Flight": "SQ910",
+  "Dest": "MNL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0905",
+  "display_date": "2026-12-29",
+  "display_time": "0905",
+  "display_terminal": "2",
+  "display_gate": "E28"
+ },
+ {
   "Flight": "SQ5880",
   "Dest": "TFU",
   "AirlineCode": "SQ",
@@ -32518,7 +32638,19 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1405",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "AC5865",
+  "Dest": "KUL",
+  "AirlineCode": "AC",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0915",
+  "display_date": "2026-12-29",
+  "display_time": "0915",
+  "display_terminal": "2",
+  "display_gate": "D41"
  },
  {
   "Flight": "CA826",
@@ -32554,7 +32686,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1405",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "E11"
  },
  {
   "Flight": "AC5877",
@@ -32567,42 +32699,6 @@ let Gate_Info = `
   "display_time": "1310",
   "display_terminal": "3",
   "display_gate": "A15"
- },
- {
-  "Flight": "AI8280",
-  "Dest": "BLR",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A20"
- },
- {
-  "Flight": "SQ802",
-  "Dest": "PEK",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A13"
- },
- {
-  "Flight": "AI8318",
-  "Dest": "PEK",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0845",
-  "display_date": "2026-12-29",
-  "display_time": "0845",
-  "display_terminal": "3",
-  "display_gate": "A13"
  },
  {
   "Flight": "SQ346",
@@ -32677,100 +32773,16 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "ET638",
-  "Dest": "KUL",
-  "AirlineCode": "ET",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1550",
-  "display_date": "2026-12-29",
-  "display_time": "1550",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "CX636",
+  "Flight": "RH372",
   "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "2020",
-  "display_date": "2026-12-29",
-  "display_time": "2020",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "CX716",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1800",
-  "display_date": "2026-12-29",
-  "display_time": "1800",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "QF8381",
-  "Dest": "DXB",
-  "AirlineCode": "QF",
+  "AirlineCode": "RH",
   "DTerm": "1",
   "Date": "2026-12-29",
-  "Time": "0230",
+  "Time": "1325",
   "display_date": "2026-12-29",
-  "display_time": "0230",
+  "display_time": "1430",
   "display_terminal": "1",
-  "display_gate": "C26"
- },
- {
-  "Flight": "SQ916",
-  "Dest": "MNL",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1400",
-  "display_date": "2026-12-29",
-  "display_time": "1400",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "CX734",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1645",
-  "display_date": "2026-12-29",
-  "display_time": "1645",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "CX758",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1405",
-  "display_date": "2026-12-29",
-  "display_time": "1405",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
-  "Flight": "CX658",
-  "Dest": "HKG",
-  "AirlineCode": "CX",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "1000",
-  "display_date": "2026-12-29",
-  "display_time": "1000",
-  "display_terminal": "4",
-  "display_gate": "G18"
+  "display_gate": "A6F"
  },
  {
   "Flight": "TR562",
@@ -32785,18 +32797,6 @@ let Gate_Info = `
   "display_gate": "C11"
  },
  {
-  "Flight": "FD350",
-  "Dest": "DMK",
-  "AirlineCode": "FD",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "2045",
-  "display_date": "2026-12-29",
-  "display_time": "2045",
-  "display_terminal": "4",
-  "display_gate": ""
- },
- {
   "Flight": "TR904",
   "Dest": "MFM",
   "AirlineCode": "TR",
@@ -32806,7 +32806,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1355",
   "display_terminal": "1",
-  "display_gate": ""
+  "display_gate": "B9"
  },
  {
   "Flight": "SQ608",
@@ -32819,174 +32819,6 @@ let Gate_Info = `
   "display_time": "0010",
   "display_terminal": "2",
   "display_gate": "F41"
- },
- {
-  "Flight": "TR8",
-  "Dest": "PER",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1125",
-  "display_date": "2026-12-29",
-  "display_time": "1125",
-  "display_terminal": "1",
-  "display_gate": "C24"
- },
- {
-  "Flight": "TR496",
-  "Dest": "KUL",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "1945",
-  "display_date": "2026-12-29",
-  "display_time": "1945",
-  "display_terminal": "1",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8186",
-  "Dest": "KUL",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0705",
-  "display_date": "2026-12-29",
-  "display_time": "0705",
-  "display_terminal": "2",
-  "display_gate": "F35"
- },
- {
-  "Flight": "SQ946",
-  "Dest": "DPS",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1740",
-  "display_date": "2026-12-29",
-  "display_time": "1740",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "GA9074",
-  "Dest": "DPS",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1740",
-  "display_date": "2026-12-29",
-  "display_time": "1740",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SK8047",
-  "Dest": "DPS",
-  "AirlineCode": "SK",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1740",
-  "display_date": "2026-12-29",
-  "display_time": "1740",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8150",
-  "Dest": "DPS",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1740",
-  "display_date": "2026-12-29",
-  "display_time": "1740",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ406",
-  "Dest": "DEL",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "AC5899",
-  "Dest": "DEL",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8304",
-  "Dest": "DEL",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "GA9176",
-  "Dest": "DEL",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "NH6286",
-  "Dest": "DEL",
-  "AirlineCode": "NH",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "NZ3386",
-  "Dest": "DEL",
-  "AirlineCode": "NZ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5604",
-  "Dest": "DEL",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "1640",
-  "display_date": "2026-12-29",
-  "display_time": "1640",
-  "display_terminal": "3",
-  "display_gate": ""
  },
  {
   "Flight": "GN572",
@@ -33058,7 +32890,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F35"
  },
  {
   "Flight": "CA5258",
@@ -33070,7 +32902,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F35"
  },
  {
   "Flight": "SQ8374",
@@ -33094,7 +32926,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F35"
  },
  {
   "Flight": "AI8262",
@@ -33106,7 +32938,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F35"
  },
  {
   "Flight": "UA7674",
@@ -33118,7 +32950,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1410",
   "display_terminal": "2",
-  "display_gate": ""
+  "display_gate": "F35"
  },
  {
   "Flight": "TR288",
@@ -33301,54 +33133,6 @@ let Gate_Info = `
   "display_gate": "F37"
  },
  {
-  "Flight": "SK8095",
-  "Dest": "KUL",
-  "AirlineCode": "SK",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1505",
-  "display_date": "2026-12-29",
-  "display_time": "1505",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ158",
-  "Dest": "KTI",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1730",
-  "display_date": "2026-12-29",
-  "display_time": "1730",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "AC5870",
-  "Dest": "KTI",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1730",
-  "display_date": "2026-12-29",
-  "display_time": "1730",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8246",
-  "Dest": "KTI",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "1730",
-  "display_date": "2026-12-29",
-  "display_time": "1730",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
   "Flight": "NZ3440",
   "Dest": "KTI",
   "AirlineCode": "NZ",
@@ -33395,30 +33179,6 @@ let Gate_Info = `
   "display_time": "1505",
   "display_terminal": "2",
   "display_gate": ""
- },
- {
-  "Flight": "SQ874",
-  "Dest": "HKG",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0720",
-  "display_date": "2026-12-29",
-  "display_time": "0720",
-  "display_terminal": "3",
-  "display_gate": "A14"
- },
- {
-  "Flight": "VA5764",
-  "Dest": "HKG",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0720",
-  "display_date": "2026-12-29",
-  "display_time": "0720",
-  "display_terminal": "3",
-  "display_gate": "A14"
  },
  {
   "Flight": "SQ116",
@@ -33517,18 +33277,6 @@ let Gate_Info = `
   "display_gate": "D35"
  },
  {
-  "Flight": "TR430",
-  "Dest": "PEN",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0650",
-  "display_date": "2026-12-29",
-  "display_time": "0650",
-  "display_terminal": "1",
-  "display_gate": "C13"
- },
- {
   "Flight": "TR688",
   "Dest": "BKK",
   "AirlineCode": "TR",
@@ -33538,7 +33286,7 @@ let Gate_Info = `
   "display_date": "2026-12-29",
   "display_time": "1425",
   "display_terminal": "1",
-  "display_gate": ""
+  "display_gate": "C17"
  },
  {
   "Flight": "VA5686",
@@ -33649,18 +33397,6 @@ let Gate_Info = `
   "display_gate": "F54"
  },
  {
-  "Flight": "NH6296",
-  "Dest": "RGN",
-  "AirlineCode": "NH",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0725",
-  "display_date": "2026-12-29",
-  "display_time": "0725",
-  "display_terminal": "2",
-  "display_gate": "F58"
- },
- {
   "Flight": "TR312",
   "Dest": "SRG",
   "AirlineCode": "TR",
@@ -33673,256 +33409,28 @@ let Gate_Info = `
   "display_gate": ""
  },
  {
-  "Flight": "TR264",
-  "Dest": "SUB",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0730",
-  "display_date": "2026-12-29",
-  "display_time": "0730",
-  "display_terminal": "1",
-  "display_gate": "D44"
- },
- {
-  "Flight": "AQ1276",
-  "Dest": "INC",
-  "AirlineCode": "AQ",
-  "DTerm": "4",
-  "Date": "2026-12-29",
-  "Time": "0110",
-  "display_date": "2026-12-29",
-  "display_time": "0110",
-  "display_terminal": "4",
-  "display_gate": "G10"
- },
- {
-  "Flight": "LX177",
-  "Dest": "ZRH",
-  "AirlineCode": "LX",
+  "Flight": "SK8095",
+  "Dest": "KUL",
+  "AirlineCode": "SK",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0005",
+  "Time": "1505",
   "display_date": "2026-12-29",
-  "display_time": "0005",
+  "display_time": "1505",
   "display_terminal": "2",
-  "display_gate": "E11"
+  "display_gate": ""
  },
  {
-  "Flight": "SQ2929",
-  "Dest": "ZRH",
+  "Flight": "SQ158",
+  "Dest": "KTI",
   "AirlineCode": "SQ",
   "DTerm": "2",
   "Date": "2026-12-29",
-  "Time": "0005",
+  "Time": "1730",
   "display_date": "2026-12-29",
-  "display_time": "0005",
-  "display_terminal": "2",
-  "display_gate": "E11"
- },
- {
-  "Flight": "GA9027",
-  "Dest": "PVG",
-  "AirlineCode": "GA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0025",
-  "display_date": "2026-12-29",
-  "display_time": "0025",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "AS7352",
-  "Dest": "NRT",
-  "AirlineCode": "AS",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
-  "Flight": "QF4021",
-  "Dest": "NRT",
-  "AirlineCode": "QF",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0815",
-  "display_date": "2026-12-29",
-  "display_time": "0815",
-  "display_terminal": "1",
-  "display_gate": "D36"
- },
- {
-  "Flight": "QF4092",
-  "Dest": "PVG",
-  "AirlineCode": "QF",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0025",
-  "display_date": "2026-12-29",
-  "display_time": "0025",
-  "display_terminal": "3",
-  "display_gate": "B3"
- },
- {
-  "Flight": "OU5815",
-  "Dest": "ZRH",
-  "AirlineCode": "OU",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0130",
-  "display_date": "2026-12-29",
-  "display_time": "0130",
-  "display_terminal": "3",
-  "display_gate": "A14"
- },
- {
-  "Flight": "SQ438",
-  "Dest": "MLE",
-  "AirlineCode": "SQ",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
+  "display_time": "1730",
   "display_terminal": "2",
   "display_gate": ""
- },
- {
-  "Flight": "GA9884",
-  "Dest": "MLE",
-  "AirlineCode": "GA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "UA7696",
-  "Dest": "MLE",
-  "AirlineCode": "UA",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
-  "display_terminal": "2",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5646",
-  "Dest": "CCU",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "NH6290",
-  "Dest": "CCU",
-  "AirlineCode": "NH",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "AC5851",
-  "Dest": "CCU",
-  "AirlineCode": "AC",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "AI8300",
-  "Dest": "CCU",
-  "AirlineCode": "AI",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "2040",
-  "display_date": "2026-12-29",
-  "display_time": "2040",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "SQ536",
-  "Dest": "COK",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "2150",
-  "display_date": "2026-12-29",
-  "display_time": "2150",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "VA5666",
-  "Dest": "COK",
-  "AirlineCode": "VA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "2150",
-  "display_date": "2026-12-29",
-  "display_time": "2150",
-  "display_terminal": "3",
-  "display_gate": ""
- },
- {
-  "Flight": "CA5286",
-  "Dest": "PEK",
-  "AirlineCode": "CA",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0110",
-  "display_date": "2026-12-29",
-  "display_time": "0110",
-  "display_terminal": "3",
-  "display_gate": "A17"
- },
- {
-  "Flight": "NZ287",
-  "Dest": "AKL",
-  "AirlineCode": "NZ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0030",
-  "display_date": "2026-12-29",
-  "display_time": "0030",
-  "display_terminal": "3",
-  "display_gate": "A18"
- },
- {
-  "Flight": "TR138",
-  "Dest": "TSN",
-  "AirlineCode": "TR",
-  "DTerm": "1",
-  "Date": "2026-12-29",
-  "Time": "0145",
-  "display_date": "2026-12-29",
-  "display_time": "0145",
-  "display_terminal": "1",
-  "display_gate": "D44"
  },
  {
   "Flight": "SQ302",
@@ -34019,42 +33527,6 @@ let Gate_Info = `
   "display_time": "0745",
   "display_terminal": "2",
   "display_gate": "D42"
- },
- {
-  "Flight": "AI8222",
-  "Dest": "PEN",
-  "AirlineCode": "AI",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "AC5906",
-  "Dest": "PEN",
-  "AirlineCode": "AC",
-  "DTerm": "2",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "2",
-  "display_gate": "F36"
- },
- {
-  "Flight": "SQ422",
-  "Dest": "BOM",
-  "AirlineCode": "SQ",
-  "DTerm": "3",
-  "Date": "2026-12-29",
-  "Time": "0745",
-  "display_date": "2026-12-29",
-  "display_time": "0745",
-  "display_terminal": "3",
-  "display_gate": "B10"
  },
  {
   "Flight": "NH6272",
@@ -34319,6 +33791,534 @@ let Gate_Info = `
   "display_time": "2040",
   "display_terminal": "2",
   "display_gate": ""
+ },
+ {
+  "Flight": "ET638",
+  "Dest": "KUL",
+  "AirlineCode": "ET",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1550",
+  "display_date": "2026-12-29",
+  "display_time": "1550",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "CX636",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "2020",
+  "display_date": "2026-12-29",
+  "display_time": "2020",
+  "display_terminal": "4",
+  "display_gate": ""
+ },
+ {
+  "Flight": "CX716",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1800",
+  "display_date": "2026-12-29",
+  "display_time": "1800",
+  "display_terminal": "4",
+  "display_gate": ""
+ },
+ {
+  "Flight": "QF8381",
+  "Dest": "DXB",
+  "AirlineCode": "QF",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0230",
+  "display_date": "2026-12-29",
+  "display_time": "0230",
+  "display_terminal": "1",
+  "display_gate": "C26"
+ },
+ {
+  "Flight": "TR248",
+  "Dest": "YIA",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0800",
+  "display_date": "2026-12-29",
+  "display_time": "0800",
+  "display_terminal": "1",
+  "display_gate": "D37"
+ },
+ {
+  "Flight": "SQ828",
+  "Dest": "PVG",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0720",
+  "display_date": "2026-12-29",
+  "display_time": "0720",
+  "display_terminal": "3",
+  "display_gate": "A12"
+ },
+ {
+  "Flight": "CA5299",
+  "Dest": "PVG",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0720",
+  "display_date": "2026-12-29",
+  "display_time": "0720",
+  "display_terminal": "3",
+  "display_gate": "A12"
+ },
+ {
+  "Flight": "VA5748",
+  "Dest": "PVG",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0720",
+  "display_date": "2026-12-29",
+  "display_time": "0720",
+  "display_terminal": "3",
+  "display_gate": "A12"
+ },
+ {
+  "Flight": "SQ916",
+  "Dest": "MNL",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1400",
+  "display_date": "2026-12-29",
+  "display_time": "1400",
+  "display_terminal": "2",
+  "display_gate": "E20"
+ },
+ {
+  "Flight": "CX734",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1645",
+  "display_date": "2026-12-29",
+  "display_time": "1645",
+  "display_terminal": "4",
+  "display_gate": ""
+ },
+ {
+  "Flight": "CX658",
+  "Dest": "HKG",
+  "AirlineCode": "CX",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "1000",
+  "display_date": "2026-12-29",
+  "display_time": "1000",
+  "display_terminal": "4",
+  "display_gate": "G18"
+ },
+ {
+  "Flight": "TR8",
+  "Dest": "PER",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1125",
+  "display_date": "2026-12-29",
+  "display_time": "1125",
+  "display_terminal": "1",
+  "display_gate": "C24"
+ },
+ {
+  "Flight": "TR496",
+  "Dest": "KUL",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "1945",
+  "display_date": "2026-12-29",
+  "display_time": "1945",
+  "display_terminal": "1",
+  "display_gate": ""
+ },
+ {
+  "Flight": "SQ946",
+  "Dest": "DPS",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1740",
+  "display_date": "2026-12-29",
+  "display_time": "1740",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "GA9074",
+  "Dest": "DPS",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1740",
+  "display_date": "2026-12-29",
+  "display_time": "1740",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "SK8047",
+  "Dest": "DPS",
+  "AirlineCode": "SK",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1740",
+  "display_date": "2026-12-29",
+  "display_time": "1740",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AI8150",
+  "Dest": "DPS",
+  "AirlineCode": "AI",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "1740",
+  "display_date": "2026-12-29",
+  "display_time": "1740",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "SQ406",
+  "Dest": "DEL",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AC5899",
+  "Dest": "DEL",
+  "AirlineCode": "AC",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AI8304",
+  "Dest": "DEL",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "GA9176",
+  "Dest": "DEL",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "NH6286",
+  "Dest": "DEL",
+  "AirlineCode": "NH",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "NZ3386",
+  "Dest": "DEL",
+  "AirlineCode": "NZ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "VA5604",
+  "Dest": "DEL",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "1640",
+  "display_date": "2026-12-29",
+  "display_time": "1640",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AQ1276",
+  "Dest": "INC",
+  "AirlineCode": "AQ",
+  "DTerm": "4",
+  "Date": "2026-12-29",
+  "Time": "0110",
+  "display_date": "2026-12-29",
+  "display_time": "0110",
+  "display_terminal": "4",
+  "display_gate": "G10"
+ },
+ {
+  "Flight": "LX177",
+  "Dest": "ZRH",
+  "AirlineCode": "LX",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0005",
+  "display_date": "2026-12-29",
+  "display_time": "0005",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "SQ2929",
+  "Dest": "ZRH",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "0005",
+  "display_date": "2026-12-29",
+  "display_time": "0005",
+  "display_terminal": "2",
+  "display_gate": "E11"
+ },
+ {
+  "Flight": "GA9027",
+  "Dest": "PVG",
+  "AirlineCode": "GA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0025",
+  "display_date": "2026-12-29",
+  "display_time": "0025",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "AS7352",
+  "Dest": "NRT",
+  "AirlineCode": "AS",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D36"
+ },
+ {
+  "Flight": "QF4021",
+  "Dest": "NRT",
+  "AirlineCode": "QF",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0815",
+  "display_date": "2026-12-29",
+  "display_time": "0815",
+  "display_terminal": "1",
+  "display_gate": "D36"
+ },
+ {
+  "Flight": "QF4092",
+  "Dest": "PVG",
+  "AirlineCode": "QF",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0025",
+  "display_date": "2026-12-29",
+  "display_time": "0025",
+  "display_terminal": "3",
+  "display_gate": "B3"
+ },
+ {
+  "Flight": "OU5815",
+  "Dest": "ZRH",
+  "AirlineCode": "OU",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0130",
+  "display_date": "2026-12-29",
+  "display_time": "0130",
+  "display_terminal": "3",
+  "display_gate": "A14"
+ },
+ {
+  "Flight": "SQ438",
+  "Dest": "MLE",
+  "AirlineCode": "SQ",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "GA9884",
+  "Dest": "MLE",
+  "AirlineCode": "GA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "UA7696",
+  "Dest": "MLE",
+  "AirlineCode": "UA",
+  "DTerm": "2",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "2",
+  "display_gate": ""
+ },
+ {
+  "Flight": "VA5646",
+  "Dest": "CCU",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "NH6290",
+  "Dest": "CCU",
+  "AirlineCode": "NH",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AC5851",
+  "Dest": "CCU",
+  "AirlineCode": "AC",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "AI8300",
+  "Dest": "CCU",
+  "AirlineCode": "AI",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "2040",
+  "display_date": "2026-12-29",
+  "display_time": "2040",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "SQ536",
+  "Dest": "COK",
+  "AirlineCode": "SQ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "2150",
+  "display_date": "2026-12-29",
+  "display_time": "2150",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "VA5666",
+  "Dest": "COK",
+  "AirlineCode": "VA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "2150",
+  "display_date": "2026-12-29",
+  "display_time": "2150",
+  "display_terminal": "3",
+  "display_gate": ""
+ },
+ {
+  "Flight": "CA5286",
+  "Dest": "PEK",
+  "AirlineCode": "CA",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0110",
+  "display_date": "2026-12-29",
+  "display_time": "0110",
+  "display_terminal": "3",
+  "display_gate": "A17"
+ },
+ {
+  "Flight": "NZ287",
+  "Dest": "AKL",
+  "AirlineCode": "NZ",
+  "DTerm": "3",
+  "Date": "2026-12-29",
+  "Time": "0030",
+  "display_date": "2026-12-29",
+  "display_time": "0030",
+  "display_terminal": "3",
+  "display_gate": "A18"
+ },
+ {
+  "Flight": "TR138",
+  "Dest": "TSN",
+  "AirlineCode": "TR",
+  "DTerm": "1",
+  "Date": "2026-12-29",
+  "Time": "0145",
+  "display_date": "2026-12-29",
+  "display_time": "0145",
+  "display_terminal": "1",
+  "display_gate": "D44"
  },
  {
   "Flight": "SQ636",
